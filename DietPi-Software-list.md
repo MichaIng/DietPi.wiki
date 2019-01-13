@@ -7,6 +7,7 @@ Collect useful information for developers:
 - ToDo:
   - Install method: APT, APT (custom repo), dpkg (outside of repo), binary download, source build
   - Reinstall handling: Overwrite, Merge, config/data backup, Skip, ask user
+  - Update method (relevant for non-package installs only): Internal UI/CLI updater, external updater, re-download/install
 
 | ID  | Title                          | Version                                  | Source                                                                                    | Reinstall | 
 |-----|--------------------------------|------------------------------------------|-------------------------------------------------------------------------------------------|-----------| 
@@ -17,7 +18,7 @@ Collect useful information for developers:
 | 4   | ViFM                           |                                          |                                                                                           | 6.19      | 
 | 5   | ALSA                           |                                          |                                                                                           |           | 
 | 6   | Xserver                        |                                          |                                                                                           |           | 
-| 7   | FFmpeg                         | 3.2.4                                    | https://github.com/FFmpeg/FFmpeg/releases                                                 |           | 
+| 7   | FFmpeg                         | 3.2.4 (RPi)                              | https://github.com/FFmpeg/FFmpeg/releases                                                 |           | 
 | 8   | Java                           |                                          |                                                                                           |           | 
 | 9   | Node.js                        |                                          |                                                                                           |           | 
 | 10  | iftop                          |                                          |                                                                                           |           | 
@@ -110,7 +111,7 @@ Collect useful information for developers:
 | 96  | Samba Server                   |                                          | APT                                                                                       | 6.20      | 
 | 97  | OpenVPN                        |                                          |                                                                                           |           | 
 | 98  | HAProxy                        | 1.8.8                                    | https://www.haproxy.org/download/                                                         |           | 
-| 99  | emonHub/EmonPi                 | RC 1.2                                   | https://github.com/emonhub/emonhub/releases / https://github.com/openenergymonitor/emonpi |           | 
+| 99  | emonHub/EmonPi                 | RC 1.2                                   | https://github.com/emonhub/emonhub/releases<br>https://github.com/openenergymonitor/emonpi |           | 
 | 100 | PiJuice                        |                                          |                                                                                           |           | 
 | 101 | Log Rotate                     |                                          |                                                                                           |           | 
 | 102 | Rsyslog                        |                                          |                                                                                           |           | 

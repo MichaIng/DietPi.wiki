@@ -49,7 +49,7 @@ The identity of the communication partner is verified, using a **[public key cer
 
 ### Implementation
 On **Debian** based systems (and most other UNIX systems), thus **DietPi** as well, TLS is implemented via OpenSSL:
-- Debian APT package: https://packages.debian.org/stretch/openssl
+- Debian [APT](https://github.com/Fourdee/DietPi/wiki/APT) package: https://packages.debian.org/stretch/openssl
 - Debian man page: https://manpages.debian.org/stretch/openssl/openssl.1ssl.en.html
 
 The list of trusted CAs is provided by the [ca-certificates](https://packages.debian.org/stretch/ca-certificates) APT package, which is practically required to allow TLS/HTTPS requests, thus a core dependency of DietPi.

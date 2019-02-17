@@ -11,5 +11,5 @@ It invokes the **[TLS/SSL](https://github.com/Fourdee/DietPi/wiki/TLS-SSL)** pro
 
 #### Client side
 - Very most web browsers and download tools offered by **Debian** based systems support HTTPS, e.g. **Firefox**, **Chromium**, **wget** and **curl**.
-- Debians **[APT (Advanced Package Tool)](https://en.wikipedia.org/wiki/APT_(Debian))** as well allows HTTPS/TLS encrypted package downloads, using the [apt-transport-https](https://packages.debian.org/stretch/apt-transport-https) package.
+- Debians **[APT (Advanced Package Tool)](https://github.com/Fourdee/DietPi/wiki/APT)** as well allows HTTPS/TLS encrypted package downloads, using the [apt-transport-https](https://packages.debian.org/stretch/apt-transport-https) package.
 - **DietPi** aims to use HTTPS connections for downloads wherever available.

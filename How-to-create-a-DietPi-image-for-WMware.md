@@ -3,46 +3,61 @@
 
 ### Create and prepare the VM from WMware GUI
 - Create new machine: Installer disc image file, select use the downloaded mini.iso
-- Manually choose `Linux` + `Debian 9.x 64-bit` disc image.
+- Manually choose `Linux` > `Debian 9.x 64-bit` disc image.
 - Name: `DietPi_VMware-x86_64-Stretch`
-- Disk: `8G` single file (This is our default and can be adjusted afterwards.)
-- Customize hardware: `1G` RAM, Network: `bridged`, select your hosts internet network adapter, remove audio, <s>USB`</s> (https://github.com/Fourdee/DietPi/issues/2093#issuecomment-423964511) and printer, to have a most clean image. Everything can be re-added/changed at any time later.
+- Disk: `8G` single file, our default which be adjusted afterwards
+- Customize hardware:
+  - Memory: `1 GB`
+  - Processors: `Virtualize Intel VT-x/EPT or AMD-V/RVI`: `[x]` check 
+  - Network: `bridged`, select your hosts internet network adapter
+  - USB: `USB compatibility` > `USB 3.0`
+  - Remove `Sound Card` and `Printer` to have a most light VM. Everything can be re-added/changed at any time later.
+- `Close` > `Finish`
 
 ### Debian installer
 - NB: The following steps can be automated, however the effort on netboot installers is too high to have any benefit over manually going through the installation for a single VM: https://www.debian.org/releases/stable/amd64/apbs01.html.en#preseed-methods
 - `Advanced options` > `Expert install`
-- `Language: Englisch > UK > en_GB.UTF-8` only, choose no `Additional locales`
-- `Keyboard: British` as well
-- Allow network auto detection
+- `Choose language` > `Englisch` > `United Kingdom` > `en_GB.UTF-8` > `continue` (select NO additional locales)
+- `Configure the keyboard` > `British English`
+- `Detect network hardware`
+- **De**select any `Modules to load` as we don't require them.
+- `Configure the network` > `Yes` (auto-configure)
 - `Hostname: DietPi`
-- `Domain name: leave empty`
-- APT mirror: Just use one near to you, or deb.debian.org, will be anyway overwritten by DietPi-PREP, as actually most other settings as well 😉.
-- Download installer components: **de**select everything, continue
-- Setup users > enable shadow passwords > allow root login > password: `dietpi`
-- Do **not** create normal user account.
-- Clock: Use NTP, leave default mirror 0.debian.pool.ntp.org, time zone: `Europe/London`
-- `Detect disks` > `Partition discs` > `Guided - use entire disc` > select the one available disk > `All files in one partition` > delete all created partitions again > select free space > `create new partition` > `partition size: max` > `Primary`
+- `Domain name: <leave empty>`
+- APT mirror: Just use one near to your location or `deb.debian.org`. It will be overwritten anyway by DietPi-PREP, as actually most other settings as well 😉.
+- Debian version to install: `stretch - stable`
+- `Download installer components`: **De**select everything > `continue`
+- `Set up users` > Enable shadow passwords? `Yes` > Allow root login? `Yes` > password: `dietpi`
+- Create a normal user account now? **`No`**
+- `Configure the clock` > Use NTP? `Yes` > leave default mirror `0.debian.pool.ntp.org` > time zone: `UTC`
+- `Detect disks` > **De**select any `Modules to load` > `Partition discs` > `Manuel` > Select the drive > Create new empty partition table? `Yes` > `msdos` > Select the partition > `Create a new partition` > New partition size: `max` > `Primary`
 - Verify: `ext4` and mount point `/` > Done setting up the partition > Finish partitioning > `No` return due to missing swap partition > `Yes` write to disk
-- Install the base system
+- `Install the base system`
 - Select kernel package: `linux-image-amd64`
-- Select `targeted`, since no generic driver installation is required for VM
-- Package manager: nonfree/contrib not necessary so far, will be anyway added by DietPi-PREP
-- `No` sources!
-- Select `security updates` and `release updates`, but actually on my VMs (bridged via WLAN, IPv6 available on network but not actively used) security repo mostly times out on some IPv6 connection attempt. So I deselect them. DietPi-PREP will add them but forces IPv4 as default for APT.
-- Select and install software: `No` survey (user should decide this by oneself later)
-- `De`select all additional software
-- Install grub boot loader: `Yes` to master boot record, to only available partition, `Not` to the EFI removable media part, actually no idea why it detects EFI, as it was not selected on machine and is definitely not available afterwards...
-- Finish installation > set to UTC
-- Unplug (context menu on disc symbol at button, Remove disc, Force removal!) disk, to prevent reboot into installation again, before > Continue
+- Select `targeted` since no generic driver installation is required for virtual machines.
+- `Configure the package manager` > `No` nonfree, contrib and especially **`No`** source repository!
+- **De**select `security updates`, `release updates` and `backported software` for now. These will be re-added by DietPi-PREP later.
+- `Select and install software` > `No` virtualbox-guest extension and `No` survey (user should decide this oneself later)
+- **De**select all additional software
+- `Install the GRUB boot loader` > `Yes` to master boot record > to the only available partition (`/dev/sda`) > **`Not`** to the EFI removable media path, actually no idea why it detects EFI, as it was not selected on machine and is definitely not available afterwards...
+- `Finish the installation` > set to UTC? `Yes`
+- **BEFORE** `Continue`: Unplug the optical drive (`Player` > `Removable Devices` > `CD/DVD` > `Disconnect` > override lock), to prevent reboot into installer > `Continue`
 
 ### DietPi-PREP
+- Login as root:dietpi
 - apt update; apt install -y ca-certificates curl dropbear-run
-- Connect via SSH (IP: `ip a s`) for easier copy&paste etc.
+- Connect via SSH (IP: `ip a`) for easier copy&paste etc.
 ```
-bash -c "$(curl -sSL https://raw.githubusercontent.com/Fourdee/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"
+bash -c "$(curl -sSL https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"
 ```
-- Deselect WLAN functionality for VMs, as they virtualise Ethernet adapters for network only.
-- Purge all old kernel packages, e.g. `linux-image-4.9.0-4-amd64`, or manually remove them from `/lib/modules/`, and mentioned by the last script output as well.
+- Git branch: `master`
+- Enter your name to be shown as image creator within DietPi banner credits.
+- Enter `Debian mini.iso` as this was our base image above.
+- Device: `20 : x86_64 VM`
+- **De**select WLAN functionality for VMs as they virtualise Ethernet adapters for network only.
+- Distro version: `4: Stretch`
+- In case purge old kernel packages, e.g. `linux-image-4.9.0-4-amd64`, or manually remove them from `/lib/modules/` as mentioned by the last script `[ INFO ]` output as well.
+- `shutdown now`
 
 ### Image export and packaging
 - Mount virtual drive (vmdk) to another VM or machine, use `zerofree -v /dev/sdx` to reduce final image size. In case: `apt -y install zerofree`

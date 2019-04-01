@@ -61,5 +61,7 @@ bash -c "$(curl -sSL https://raw.githubusercontent.com/MichaIng/DietPi/master/PR
 
 ### Image export and packaging
 - Mount virtual drive (vmdk) to another VM or machine, use `zerofree -v /dev/sdx` to reduce final image size. In case: `apt -y install zerofree`
-- Create hashes, e.g. using [HashMyFiles](https://www.nirsoft.net/utils/hash_my_files.html), saving the report to `hash.txt`.
-- Pack only the VMs `.vmdk` and `.vmx` files + hash.txt with [7zip](https://www.7-zip.org/) for high compression rate.
+- Compact the image size e.g. with `vmware-vdiskmanager.exe -k /path/to/DietPi_VMware-x86_64-Stretch.vmdk`, part of [WMware Virtual Disk Development Kit (VDDK)](https://code.vmware.com/web/sdk/6.7/vddk).
+- Remove all files but the `.vmdk` and `.vmx`.
+- Create hashes of those two, e.g. using [HashMyFiles](https://www.nirsoft.net/utils/hash_my_files.html), saving the report to `hash.txt`.
+- Pack the `.vmdk`, `.vmx` + `hash.txt` with [7zip](https://www.7-zip.org/) for high compression rate.

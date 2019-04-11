@@ -6,11 +6,12 @@
 - `VDI` default native VirtualBox format, as this can be enlarged, compacted and converted better with VirtualBox tools
 - `Dynamically allocated` to reduce initial disk size. For best performance it could be beneficial to choose _Fixed size_ on end machine. But especially when sharing the image through the web, for transfer, packing and unpacking this is not recommended. => `Create`
 - Select the new machine and `Settings` > `System` > `Motherboard`
-- Deselect `Floppy`, who needs this?
+- Deselect `Floppy`
 - Chipset: `ICH9`, the modern one, supporting USB2+3, I never had issues with it
 - `Pointing device: PS/2 Mouse`, which allows disabling USB, although leave USB enabled to allow live mounting on first boot
 - Switch to `Acceleration` and assure `VT-x/AMD-V + Nested Paging` is enabled.
 - `Display` > `Display Memory: 16 MB` as default for initial headless server.
+- Graphics Controller: `VBoxVGA` since the (on VBox 6) default `VMSVGA` (emulates VMware VGA) causes a crash on boot when selecting certain fixed GFXPAYLOAD (resolution), regardless of memory. `VBoxVGA` has less features but is sufficient for default server setup. When using any video features the display options need to be tweaked anyway.
 - Disable `Audio` <s>and `USB`</s> (https://github.com/Fourdee/DietPi/issues/2093#issuecomment-423964511) as default.
 - `Network` > `Attached to: Bridged Adapter` to allow local SSH, `Advanced` > `Adapter Type: virtio-net`, for best performance.
 

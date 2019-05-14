@@ -22,4 +22,10 @@
 ### Image creation
 - Plug the SDcard into an external Linux system.
 - **WIP: https://github.com/MichaIng/DietPi/pull/2693**
-...
+```
+cd /tmp
+wget https://raw.githubusercontent.com/MichaIng/DietPi/dietpi-image/.meta/dietpi-image
+chmod +x dietpi-image`
+./dietpi-image <mount_dev> 2 DietPi_RPi-ARMv6-Stretch
+```
+- The image will be created as `/root/DietPi_RPi-ARMv6-Stretch.img` and a 7zip archive with hash file and README.md included at: `/root/DietPi_RPi-ARMv6-Stretch.7z`

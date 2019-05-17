@@ -24,7 +24,7 @@
 - **WIP: https://github.com/MichaIng/DietPi/pull/2693**
 ```
 cd /tmp
-wget https://raw.githubusercontent.com/MichaIng/DietPi/dietpi-image/.meta/dietpi-image
+wget https://raw.githubusercontent.com/MichaIng/DietPi/dietpi-image/.meta/dietpi-image -O dietpi-image
 chmod +x dietpi-image
 ./dietpi-image <mount_dev> 2 DietPi_RPi-ARMv6-Stretch
 ```

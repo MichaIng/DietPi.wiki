@@ -1,4 +1,3 @@
-## Let's Encrypt / Certbot
 **[Let's Encrypt](https://en.wikipedia.org/wiki/Let%27s_Encrypt)** is an certificate authority that provides free-of-charge **[TLS/SSL](https://github.com/Fourdee/DietPi/wiki/TLS-SSL)** certificates to enable encrypted access to your server, e.g. to your webserver or web application via **[HTTPS](https://github.com/Fourdee/DietPi/wiki/HTTPS)**.
 
 ### Implementation

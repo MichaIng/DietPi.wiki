@@ -1,4 +1,3 @@
-## TLS/SSL
 **[TLS (Transport Layer Security)](https://en.wikipedia.org/wiki/Transport_Layer_Security)** is a cryptographic protocol to provide secure communication in computer networks.
 **SSL (Secure Sockets Layer)** is the now-deprecated predecessor. It should not be used any longer, but might be required to support old OS or browser versions. The term `SSL` is still widely used as alias for TLS as well, but we will use `TLS` here as sort of looking forward :wink:.
 
@@ -48,10 +47,10 @@ The identity of the communication partner is verified, using a **[public key cer
 #### So finally verifying the identity of your communication partner and sending messages only this one can read is the result that enables secure network communication.
 
 ### Implementation
-On **Debian** based systems (and most other UNIX systems), thus **DietPi** as well, TLS is implemented via OpenSSL:
+On **Debian**-based systems (and most other UNIX systems), thus **DietPi** as well, TLS is implemented via OpenSSL:
 - Debian [APT](https://github.com/Fourdee/DietPi/wiki/APT) package: https://packages.debian.org/stretch/openssl
 - Debian man page: https://manpages.debian.org/stretch/openssl/openssl.1ssl.en.html
 
 The list of trusted CAs is provided by the [ca-certificates](https://packages.debian.org/stretch/ca-certificates) APT package, which is practically required to allow TLS/HTTPS requests, thus a core dependency of DietPi.
 
-To generate an own key pair with trusted certificate, DietPi offers the free-of-charge solution via **[Let's Encrypt and Certbot](https://github.com/Fourdee/DietPi/wiki/Let's-Encrypt---Certbot)**: **DietPi-LetsEncrypt**
+To generate an own key pair with trusted certificate, DietPi offers the free-of-charge solution via **[Let's Encrypt and Certbot](https://github.com/Fourdee/DietPi/wiki/Let's-Encrypt---Certbot)**: **dietpi-letsencrypt**

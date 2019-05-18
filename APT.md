@@ -1,4 +1,3 @@
-## APT
 _NB: Work in progress!_ 😉
 
 **[APT (Advanced Package Tool)](https://en.wikipedia.org/wiki/APT_(Debian))** is **Debians** software provisioning and packaging solution and somehow one of the main features and identifies of Debian-based Linux distributions.

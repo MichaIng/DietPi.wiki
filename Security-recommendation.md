@@ -25,7 +25,7 @@ Attackers can access your machine via network protocols and ports that are opene
 - Second secure solution is, when having key authentication enabled, to not forward external port 22, but use a different random port and forward it to internal port 22 by the router. The reason is that port 22 is a typical target for brute-force attacks. So you would face many failing SSH connection attempts, done by bots that randomly try to connect with often used user account names (especially **root**) with a list of commonly/most used passwords.
 - Anything below the above security is not recommended, when opening SSH to the web!
 
-#### HTTPS/TLS
+## HTTPS/TLS
 - When you need to access a website or web application from outside your local network (outside of VPN), always enable and force [HTTPS](https://github.com/MichaIng/DietPi/wiki/HTTPS) respectively [TLS](https://github.com/MichaIng/DietPi/wiki/TLS-SSL) connections.
 - For webserver-based websites (accessible via port 80), use e.g. [dietpi-letsencrypt](https://github.com/MichaIng/DietPi/wiki/Let's-Encrypt---Certbot) to have HTTPS enabled on your webserver. Configure HTTPS redirection and at best HSTS as well.
 - For other web applications that run their own internal web interface (accessible via different port than 80), read it's documentation about how to enable HTTPS. You can use the same certificate that is used with the webserver. But note that you rely on the security of their HTTPS implementation which is at least not as well proven as it is for commonly used webservers like Apache, Nginx or Lighttpd.

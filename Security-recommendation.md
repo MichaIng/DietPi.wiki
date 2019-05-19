@@ -1,4 +1,4 @@
-Running an own server implies strictly stat you inform your self about general security vulnerabilities and options to protect your network, server and data.
+Running an own server implies strictly stat you inform yourself about general security vulnerabilities and options to protect your network, server and data.
 
 ### General
 Attackers can access your machine via network protocols and ports that are opened or forwarded to your server machine. Most users will have a router to access the www through. In such case it is about the router and it's internal firewall to block incoming connections and forward them to the internal network machines. When your server is attached to the www directly, then it MUST have an own firewall active to handle this.

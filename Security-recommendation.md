@@ -24,6 +24,7 @@ Attackers can access your machine via network protocols and ports that are opene
 - Most secure solution is to not forward the SSH port directly from your router. Instead use a VPN server (OpenVPN or WireGuard) on your machine. Forward incoming VPN connections and connect to SSH only via VPN.
 - Second secure solution is, when having key authentication enabled, to not forward external port 22, but use a different random port and forward it to internal port 22 by the router. The reason is that port 22 is a typical target for brute-force attacks. So you would face many failing SSH connection attempts, done by bots that randomly try to connect with often used user account names (especially **root**) with a list of commonly/most used passwords.
 - Anything below the above security is not recommended, when opening SSH to the web!
+- It is advised as well to disable root user login for your SSH server (optionally for the whole system, if you are okay to use `sudo` as regular basis for maintenance tasks). Similar to how port 22 is the most used brute-force attack target, **root** us the most attempted login user.
 
 ## HTTPS/TLS
 - When you need to access a website or web application from outside your local network (outside of VPN), always enable and force [HTTPS](https://github.com/MichaIng/DietPi/wiki/HTTPS) respectively [TLS](https://github.com/MichaIng/DietPi/wiki/TLS-SSL) connections.

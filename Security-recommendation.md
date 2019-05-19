@@ -1,6 +1,6 @@
 Running an own server implies strictly stat you inform yourself about general security vulnerabilities and options to protect your network, server and data.
 
-### General
+## General
 Attackers can access your machine via network protocols and ports that are opened or forwarded to your server machine. Most users will have a router to access the www through. In such case it is about the router and it's internal firewall to block incoming connections and forward them to the internal network machines. When your server is attached to the www directly, then it MUST have an own firewall active to handle this.
 
 #### When having a router in front of your local network
@@ -12,7 +12,7 @@ Attackers can access your machine via network protocols and ports that are opene
 - Use it to block all incoming connections by default. Allow connections only on required ports and protocols.
 - Avoid using any software based firewalls. iptables/nftables will use the Linux kernel internal mechanism, which is strongly recommended.
 
-### SSH
+## SSH
 - SSH is enabled by default on DietPi systems on port 22 with root user login permissions.
 - It is strongly advised to change the root user password, as you are asked to on first boot/first run setup.
 - Use a strong password far away from any of the most used passwords: https://en.wikipedia.org/wiki/List_of_the_most_common_passwords
@@ -30,6 +30,6 @@ Attackers can access your machine via network protocols and ports that are opene
 - For webserver-based websites (accessible via port 80), use e.g. [dietpi-letsencrypt](https://github.com/MichaIng/DietPi/wiki/Let's-Encrypt---Certbot) to have HTTPS enabled on your webserver. Configure HTTPS redirection and at best HSTS as well.
 - For other web applications that run their own internal web interface (accessible via different port than 80), read it's documentation about how to enable HTTPS. You can use the same certificate that is used with the webserver. But note that you rely on the security of their HTTPS implementation which is at least not as well proven as it is for commonly used webservers like Apache, Nginx or Lighttpd.
 
-### System updates
+## System updates
 - Keep your system up-to-date by regularly updating DietPi and your APT packages: `G_AGUP && G_AGUG` (error handled and non-interactive wrappers for: `apt update && apt upgrade`)
 - Also regularly update your kernel packages. In most cases that requires: `apt full-upgrade` (or `G_AGDUG`, but be careful since this will not ask you to confirm, even if incompatible packages are purged!)

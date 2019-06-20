@@ -3,7 +3,7 @@ _(WIP)_
 - [ ] Verify version strings
   - https://raw.githubusercontent.com/MichaIng/DietPi/master/dietpi/server_version-6
   - Defaults: https://github.com/MichaIng/DietPi/blob/master/dietpi/func/dietpi-globals
-- [ ] Update CHANGELOG.md: Release date + Known/Outstanding Issues + file changes link
+- [ ] Update CHANGELOG.txt: Release date + Known/Outstanding Issues + file changes link
 #### After merging into master
 - [ ] Update dietpi.com update mirror
   ```

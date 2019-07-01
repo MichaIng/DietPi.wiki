@@ -39,14 +39,14 @@
 - `Set up users` > Enable shadow passwords? `Yes` > Allow root login? `Yes` > password: `dietpi`
 - Create a normal user account now? **`No`**
 - `Configure the clock` > Use NTP? `Yes` > leave default mirror `0.debian.pool.ntp.org` > time zone: `UTC`
-- `Detect disks` > **De**select any `Modules to load` > `Partition discs` > Select the drive > Create new empty partition table? `Yes` > `msdos` > Select the partition > `Create a new partition` > New partition size: `max` > `Primary`
+- `Detect disks` > **De**select any `Modules to load` > `Partition discs` > `Manuel` > Select the drive > Create new empty partition table? `Yes` > `msdos` > Select the partition > `Create a new partition` > New partition size: `max` > `Primary`
 - Verify: `ext4` and mount point `/` > Done setting up the partition > Finish partitioning > `No` return due to missing swap partition > `Yes` write to disk
 - `Install the base system`
 - Select kernel package: `linux-image-amd64`
 - Select `targeted` since no generic driver installation is required for virtual machines.
 - `Configure the package manager` > `No` nonfree, contrib and especially `No` source repository!
 - **De**select `security updates`, `release updates` and `backported software` for now. These will be re-added by DietPi-PREP later.
-- `Select and install software` > `No` virtualbox-guest extension and `No` survey (user should decide this oneself later)
+- `Select and install software` > `No automatic updates` > `No` virtualbox-guest extension and `No` survey (user should decide this oneself later)
 - **De**select all additional software
 - `Install the GRUB boot loader` > `Yes` to master boot record > to the only available partition (`/dev/sda`) > **`Not`** to the EFI removable media path, actually no idea why it detects EFI, as it was not selected on machine and is definitely not available afterwards...
 - `Finish the installation` > set to UTC? `Yes`

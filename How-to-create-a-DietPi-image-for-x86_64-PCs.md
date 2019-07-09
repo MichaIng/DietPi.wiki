@@ -1,5 +1,5 @@
 ### Download base image
-- Debian netboot/mini.iso: https://deb.debian.org/debian/dists/stretch/main/installer-amd64/current/images/netboot/mini.iso
+- Debian netboot/mini.iso: https://deb.debian.org/debian/dists/buster/main/installer-amd64/current/images/netboot/mini.iso
 
 ### Flash and boot
 - Flash the image onto a USB flash drive, using e.g. [Rufus](https://rufus.ie/) or [Etcher](https://www.balena.io/etcher/).
@@ -16,7 +16,7 @@
 - `Hostname: DietPi`
 - `Domain name: <leave empty>`
 - APT mirror: Just use one near to your location or `deb.debian.org`. It will be overwritten anyway by DietPi-PREP, as actually most other settings as well 😉.
-- Debian version to install: `stretch - stable`
+- Debian version to install: `buster`
 - `Download installer components`: **de**select everything > `continue`
 - `Set up users` > Enable shadow passwords? `Yes` > Allow root login? `Yes` > password: `dietpi`
 - Create a normal user account now? **`No`**
@@ -48,7 +48,7 @@ bash -c "$(curl -sSL https://raw.githubusercontent.com/MichaIng/DietPi/master/PR
 - Enter `Debian mini.iso` as this was our base image above.
 - Device: `21 : x86_64 Native PC`
 - Select WLAN functionality, to be most compatible.
-- Distro version: `4: Stretch`
+- Distro version: `5: Buster`
 - In case purge old kernel packages, e.g. `linux-image-4.9.0-4-amd64`, or manually remove them from `/lib/modules/` as mentioned by the last script `[ INFO ]` output as well.
 - `shutdown now`
 

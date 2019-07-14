@@ -16,16 +16,12 @@
 - Pre-image name: `Raspbian Lite`
 - Device: `0 : Raspberry Pi (all models)`
 - WiFi: `1 : I require WiFi`
-- Distro: `4 : Stretch`
+- Distro: `5 : Buster`
 - `sudo shutdown now`
 
 ### Image creation
 - Plug the SDcard into an external Linux system.
-- **WIP: https://github.com/MichaIng/DietPi/pull/2693**
+- Run [DietPi-Imager](https://github.com/MichaIng/DietPi/blob/master/.meta/dietpi-imager)
 ```
-cd /tmp
-wget https://raw.githubusercontent.com/MichaIng/DietPi/dietpi-image/.meta/dietpi-image -O dietpi-image
-chmod +x dietpi-image
-./dietpi-image <mount_dev> 2 DietPi_RPi-ARMv6-Stretch
+bash -c "$(curl -sSL https://raw.githubusercontent.com/MichaIng/DietPi/master/.meta/dietpi-imager)"
 ```
-- The image will be created as `/root/DietPi_RPi-ARMv6-Stretch.img` and a 7zip archive with hash file and README.md included at: `/root/DietPi_RPi-ARMv6-Stretch.7z`

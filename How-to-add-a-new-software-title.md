@@ -7,8 +7,8 @@
 #------------------ Desktops: LXDE ------------------
 software_id=23
 
-aSOFTWARE_WHIP_NAME[$software_id]='LXDE'
-aSOFTWARE_WHIP_DESC[$software_id]='ultra lightweight desktop'
+aSOFTWARE_NAME[$software_id]='LXDE'
+aSOFTWARE_DESC[$software_id]='ultra lightweight desktop'
 aSOFTWARE_TYPE[$software_id]=0
 aSOFTWARE_CATEGORY_INDEX[$software_id]=0
 aSOFTWARE_ONLINEDOC_URL[$software_id]='p=42#p42'
@@ -20,10 +20,10 @@ aSOFTWARE_REQUIRES_XSERVERXORG[$software_id]=1
 Choose a free unique software ID. On a current DietPi system run `dietpi-software free` to list currently unused IDs.
 Run `dietpi-software list` to list all software titles with their ID.
 
-#### aSOFTWARE_WHIP_NAME[$software_id]
+#### aSOFTWARE_NAME[$software_id]
 Add the name to be displayed in the DietPi-Software install menu.
 
-#### aSOFTWARE_WHIP_DESC[$software_id]
+#### aSOFTWARE_DESC[$software_id]
 Add a short description to be displayed next to the software name.
 
 #### aSOFTWARE_TYPE[$software_id]

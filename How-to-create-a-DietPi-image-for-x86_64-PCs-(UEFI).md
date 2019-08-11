@@ -78,7 +78,8 @@
   - Participate in the package usage survey?: `No` (user should decide this oneself later)
   - **De**select all additional software > `Continue`
 - `Install the GRUB boot loader on a hard disk`
-  - Force GRUB installation to the EFI removable media path?: `No`
+  - Force GRUB installation to the EFI removable media path?: `Yes`
+    - This is the default location for EFI boot files `/efi/boot/bootx64.efi`. Most systems don't require the bootloader there, as they are able to scan other directories for EFI boot files as well, but some do, e.g. VirtualBox VM. Since we create a full disk image here, including a fresh ESP (EFI System Partition), it makes sense to create a copy of the bootloader on this default path to assure best compatibility. This is not done by default, to avoid overwriting the default boot loader of other operating systems, installed on the same drive, which is not the case here.
 - `Finish the installation`
   - Is the system clock set to UTC? `Yes`
   - Installation complete: `Continue`

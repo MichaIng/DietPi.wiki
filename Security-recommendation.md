@@ -8,7 +8,7 @@ Attackers can access your machine via network protocols and ports that are opene
 - Enable all firewall and security features. This should be the case by default on modern routers + their OS.
 
 #### When having your machine attached directly to the www
-- Install [iptables](https://packages.debian.org/stretch/iptables) (or [nftables](https://packages.debian.org/stretch/nftables) as the modern replacement)
+- Install [iptables](https://packages.debian.org/stretch/iptables) (or [nftables](https://packages.debian.org/stretch/nftables) as the modern replacement, or [BPFilter](https://linux-audit.com/bpfilter-next-generation-linux-firewall/) as the upcoming most modern firewall implementation)
 - Use it to block all incoming connections by default. Allow connections only on required ports and protocols.
 - Avoid using any software based firewalls. iptables/nftables will use the Linux kernel internal mechanism, which is strongly recommended.
 

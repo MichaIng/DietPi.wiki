@@ -1,9 +1,9 @@
 #### BEFORE merging into master
 - [ ] Verify version strings
-  - https://github.com/MichaIng/DietPi/blob/master/dietpi/server_version-6
-  - Defaults: https://github.com/MichaIng/DietPi/blob/master/dietpi/func/dietpi-globals
+  - https://github.com/MichaIng/DietPi/blob/beta/dietpi/server_version-6
+  - Defaults: https://github.com/MichaIng/DietPi/blob/beta/dietpi/func/dietpi-globals
 - [ ] Verify CHANGELOG.txt: Release date + Known/Outstanding Issues + release PR link
-  - https://github.com/MichaIng/DietPi/blob/master/CHANGELOG.txt
+  - https://github.com/MichaIng/DietPi/blob/beta/CHANGELOG.txt
 #### AFTER merging into master
 - [ ] Update dietpi.com update mirror
   ```

@@ -3,7 +3,7 @@
 ### Creating DietPi
 Prior to be shipped, the script PREP_SYSTEM_FOR_DIETPI.sh is executed on every imagefile. 
 
-## Frist boot
+## First boot
 On the first boot of a fresh install of DietPi. The systemd services are launched in the following order :
 
 0. DietPi-FS_partition_resize (inflate root partition to 100% of the disk space available)

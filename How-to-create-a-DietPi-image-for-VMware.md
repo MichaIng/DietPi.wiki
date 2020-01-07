@@ -5,7 +5,7 @@
 - Create new machine: Installer disc image file, select use the downloaded mini.iso
 - Manually choose `Linux` > `Debian 9.x 64-bit` disc image.
 - Name: `DietPi_VMware-x86_64-Buster`
-- Disk: `8G` single file, our default which be adjusted afterwards
+- Disk: `8G` single file, the default which can be adjusted afterwards
 - Customize hardware:
   - Memory: `1 GB`
   - Processors: `Virtualize Intel VT-x/EPT or AMD-V/RVI`: `[x]` check 

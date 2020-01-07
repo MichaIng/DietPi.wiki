@@ -74,9 +74,9 @@ bash -c "$(curl -sSL https://raw.githubusercontent.com/MichaIng/DietPi/master/PR
   ```
   VBoxManage modifyhd --compact "[drive]:\[path_to_image_file]\DietPi_VirtualBox-x86_64-Buster.vdi"
   ```
-- Additionally might want to remove your default Bridged Network host adapter. For this, close VirtualBox, open `DietPi_VirtualBox-x86_64-Stretch.vbox` (and to be sure as well `DietPi_VirtualBox-x86_64-Stretch.vbox-prev`) and change the similar line to `<BridgedInterface name="eth0"/>`. As there is no way to keep the bridged networking setting without saving a certain interface name as well, and `eth0` is at least the most general one that will fit for most Linux hosts. All others will face an error message and the option to adjust the interface to an available one. No bid deal, no better way to handle this. After editing the files, you MUST NOT open the VMs settings any more, otherwise it will insert your available interface again. Directly open the top menu to export the appliance first.
+- Additionally might want to remove your default Bridged Network host adapter. For this, close VirtualBox, open `DietPi_VirtualBox-x86_64-Buster.vbox` (and to be sure as well `DietPi_VirtualBox-x86_64-Buster.vbox-prev`) and change the similar line to `<BridgedInterface name="eth0"/>`. As there is no way to keep the bridged networking setting without saving a certain interface name as well, and `eth0` is at least the most general one that will fit for most Linux hosts. All others will face an error message and the option to adjust the interface to an available one. No bid deal, no better way to handle this. After editing the files, you MUST NOT open the VMs settings any more, otherwise it will insert your available interface again. Directly open the top menu to export the appliance first.
 - Export the whole appliance with OVF 1.0 format for compatibility reasons.
 - MAC Address Policy: `Strip all network adapter MAC addresses`
 - Create hashes, e.g. using [HashMyFiles](https://www.nirsoft.net/utils/hash_my_files.html), saving the report to `hash.txt`.
-- Download the current README.md
+- Download the current [README.md](https://raw.githubusercontent.com/MichaIng/DietPi/master/README.md)
 - Pack VM export file(s) + hash.txt + README.md with [7zip](https://www.7-zip.org/) for high compression rate to `DietPi_VirtualBox-x86_64-Buster.7z`.

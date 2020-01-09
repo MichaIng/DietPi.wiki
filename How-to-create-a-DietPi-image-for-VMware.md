@@ -3,11 +3,11 @@
 
 ### Create and prepare the VM from VMware GUI
 - Create new machine: Installer disc image file, select use the downloaded mini.iso
-- Manually choose `Linux` > `Debian 9.x 64-bit` disc image.
+- Manually choose `Linux` > `Debian 10.x 64-bit` disc image.
 - Name: `DietPi_VMware-x86_64-Buster`
-- Disk: `8G` single file, the default which can be adjusted afterwards
+- Disk: `8G` single file, our default which can be adjusted afterwards
 - Customize hardware:
-  - Memory: `1 GB`
+  - Memory: `1024 MB`
   - Processors: `Virtualize Intel VT-x/EPT or AMD-V/RVI`: `[x]` check 
   - Network: `bridged`, select your hosts internet network adapter
   - USB: `USB compatibility` > `USB 3.0`

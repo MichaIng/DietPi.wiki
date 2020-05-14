@@ -10,7 +10,7 @@
 - The default hostname is `raspberrypi` which you can use to get the local IP for SSH: `ping raspberrypi`
 
 ### DietPi-PREP
-- `sudo bash -c "$(curl -sSL https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"`
+- `sudo bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"`
 - Git branch: `master`
 - Enter your name
 - Pre-image name: `Raspbian Lite`

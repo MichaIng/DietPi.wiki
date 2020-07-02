@@ -29,7 +29,7 @@ Once you have confirmed all the details are correct, proceed to flash the SD car
 
 If you’re using a cable connection, then you can skip this step and go to step 12.
 
-To setup Wifi, open the SD card folder and open the file named dietpi.txt
+To setup Wifi, open the SD card folder and open the file named `dietpi.txt`
 
 
 

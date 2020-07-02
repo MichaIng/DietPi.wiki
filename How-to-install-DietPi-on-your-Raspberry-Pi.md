@@ -25,7 +25,11 @@ Next, ensure that the SD card selected is the correct one. It will wipe the driv
 
 Once you have confirmed all the details are correct, proceed to flash the SD card. This process may take a while.
 
-## 5. Pre-configure WiFi details
+## 5. Pre-configure WiFi details (optional)
+
+If you’re using a cable connection, then you can skip this step and go to step 12.
+
+To setup Wifi, open the SD card folder and open the file named dietpi.txt
 
 
 

@@ -29,7 +29,12 @@ Once you have confirmed all the details are correct, proceed to flash the SD car
 
 If you’re using a cable connection, then you can skip this step and go to step 12.
 
-To setup Wifi, open the SD card folder and open the file named `dietpi.txt`
+To setup Wifi, open the SD card folder, and update next two files using a text editor of your choice:
+1. open the file named `dietpi.txt`. Find `AUTO_SETUP_NET_WIFI_ENABLED` and set to value 1.
+    * `AUTO_SETUP_NET_WIFI_ENABLED=1`
 
-
+2. open the file `dietpi-wifi.txt` and set `aWIFI_SSID[0]` to your name of the WiFi network. Set the connection password to WiFi in the next parameter `aWIFI_KEY[0]`
+Example:
+    * `aWIFI_SSID[0]="My WiFi network"`
+    * `aWIFI_KEY[0]="My password"`
 

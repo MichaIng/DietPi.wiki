@@ -27,7 +27,7 @@
 ### Debian installer
 - NB: The following steps can be automated, however the effort on netboot installers is too high to have any benefit over manually going through the installation for a single VM: https://www.debian.org/releases/stable/amd64/apbs01.html.en#preseed-methods
 - `Advanced options` > `Expert install`
-- `Choose language` > `Englisch` > `United Kingdom` > `en_GB.UTF-8` > `continue` (select NO additional locales)
+- `Choose language` > `English` > `United Kingdom` > `en_GB.UTF-8` > `continue` (select NO additional locales)
 - `Configure the keyboard` > `British English`
 - `Detect network hardware`
 - **De**select any `Modules to load` as we don't require them.

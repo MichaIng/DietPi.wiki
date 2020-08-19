@@ -1,4 +1,4 @@
-## Welcome to the DietPi wiki!
+## Welcome to the DietPi wiki! or new
 _NB: Work in progress!_ 😉
 
 ### This wiki aims to:
@@ -7,3 +7,5 @@ _NB: Work in progress!_ 😉
 - Give a rough overview of the DietPi bash code, coding style and e.g. how to implement additional software install option.
 
 This is mainly addressed to developers, contributors and interested power users. More end user related information and guides about DietPi programs and software install options can be found in the DietPi forums `Releases` section: https://dietpi.com/phpbb/viewforum.php?f=8
+
+Or visit our new documentation website https://dietpi.com/docs/

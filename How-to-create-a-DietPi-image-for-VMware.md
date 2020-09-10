@@ -64,9 +64,10 @@ bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/P
 ### Image export and packaging
 - Mount virtual drive (vmdk) to another VM or machine, use `zerofree -v /dev/sdx1` to reduce final image size. In case: `apt -y install zerofree`
 - Compact the image size e.g. with `vmware-vdiskmanager.exe -k /path/to/DietPi_VMware-x86_64-Buster.vmdk`, part of [VMware Virtual Disk Development Kit (VDDK)](https://code.vmware.com/web/sdk/6.7/vddk).
-  - Compacting the image from VMware player (Select VM > `Edit virtual machine settings` > `Hard Disk` > `Defragment` > `Compact`) does not reduce the file size somehow...
+  - Compacting the image from VMware player (Select VM > `Edit virtual machine settings` > `Hard Disk` > `Defragment` > `Compact`) should do the same but did not work until the most recent VMware version.
 - Remove all files but the `.vmdk` and `.vmx`.
-- You might want to edit the `.vmx` to remove things like the path of the mounted installer `.iso` and such.
+- Edit the `.vmx` to lower the hardware revision to `virtualhw.version = "10"` to make it compatible with older VMware/ESXi versions: https://github.com/MichaIng/DietPi/issues/3637
+    - Additionally remove local system related info like the path of the mounted installer `.iso` and such.
 - Create hashes of those two, e.g. using [HashMyFiles](https://www.nirsoft.net/utils/hash_my_files.html), saving the report to `hash.txt`.
 - Download the current README.md: https://raw.githubusercontent.com/MichaIng/DietPi/master/README.md
 - Pack the `.vmdk`, `.vmx` + `README.md` + `hash.txt` with [7zip](https://www.7-zip.org/) for high compression rate.

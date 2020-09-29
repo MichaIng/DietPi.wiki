@@ -13,13 +13,13 @@
 - **Update method** (relevant for non-package installs only): E.g. Internal UI/CLI updater, external updater, re-download/install
 - **Reinstall handling**: E.g. Overwrite, Merge, config/data backup, Skip, ask user
 
-| ID  | Title                   | Install method                                 | Version                                      | Source                                                                                    | Update method | Reinstall | 
-|-----|-------------------------|------------------------------------------------|-----------------------------------------|-------------------------------------------------------------------------------------------|---------------|-----------| 
-| 0   | OpenSSH Client          | APT                                            |                                              |                                                                                           |               |           | 
-| 1   | Samba Client            | APT                                            |                                              |                                                                                           |               |           | 
-| 2   | Folding@Home            | DPKG (official)                                | 7.6                                          | https://download.foldingathome.org/releases/public/release/fahclient/debian-stable-64bit/ |               | 6.31      | 
-| 3   | MC                      |                                                |                                              |                                                                                           |               |           | 
-| 4   | ViFM                    |                                                |                                              |                                                                                           |               | 6.19      | 
+| ID  | Title | Install method | Version | Source | Update method | Reinstall |
+|-----|-------|----------------|---------|--------|---------------|-----------|
+| 0   | OpenSSH Client | APT | | | | |
+| 1   | Samba Client | APT | | | | |
+| 2   | Folding@Home | DEB | 7.6 | https://download.foldingathome.org/releases/public/release/fahclient/debian-stable-64bit/ | | 6.31 |
+| 3   | MC | APT | | | | |
+| 4   | ViFM | APT | | | | 6.19 |
 | 5   | ALSA                    |                                                |                                              |                                                                                           |               |           | 
 | 6   | Xserver                 | APT                                            |                                              |                                                                                           |               |           | 
 | 7   | FFmpeg                  | APT                                            |                                         |                                                                                           |               |           | 
@@ -197,3 +197,5 @@
 | 176 | Mycroft AI              | Git clone                                      | master                                  | https://github.com/MycroftAI/mycroft-core.git                                             |               |           |
 | 177 | Firefox Sync Server     | tar (official)                                 | master                                  | https://github.com/mozilla-services/syncserver/archive/master.tar.gz                                                 |               |           |
 | 178 | Jellyfin                | APT (official)                                 |                                         | https://repo.jellyfin.org/debian/                                                         |               |           |
+| 179 | Komga                   | jar                                            | latest                                  | https://github.com/gotson/komga/releases                                                  |               |           |
+| 180 | Bazarr                  | Git clone                                      | master                                  | https://github.com/morpheus65535/bazarr                                                   |               |           |

@@ -199,3 +199,5 @@
 | 178 | Jellyfin                | APT (official)                                 |                                         | https://repo.jellyfin.org/debian/                                                         |               |           |
 | 179 | Komga                   | jar                                            | latest                                  | https://github.com/gotson/komga/releases                                                  |               |           |
 | 180 | Bazarr                  | Git clone                                      | master                                  | https://github.com/morpheus65535/bazarr.git                                               |               |           |
+| 181 | PaperMC                 | jar (official)                                 | latest                                  | https://papermc.io/ci/      
+|               |           |

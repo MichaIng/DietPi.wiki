@@ -201,3 +201,4 @@
 | 180 | Bazarr                  | Git clone                                      | master                                  | https://github.com/morpheus65535/bazarr.git                                               |               |           |
 | 181 | PaperMC                 | jar (official)                                 | latest                                  | https://papermc.io/ci/      
 |               |           |
+| 182 | Unbound                 | APT                                            |                                         |                                                                                           |               |           |

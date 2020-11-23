@@ -17,10 +17,10 @@
 |-----|-------|----------------|---------|--------|---------------|-----------|
 | 0   | OpenSSH Client | APT | | | | |
 | 1   | Samba Client | APT | | | | |
-| 2   | Folding@Home | DEB | 7.6 | https://download.foldingathome.org/releases/public/release/fahclient/debian-stable-64bit/ | | 6.31 |
+| 2   | Folding@Home | DEB | latest 7.6 | https://download.foldingathome.org/releases/public/release/fahclient/debian-stable-64bit/ | | 6.31 |
 | 3   | MC | APT | | | | |
 | 4   | ViFM | APT | | | | 6.19 |
-| 5   | ALSA                    |                                                |                                              |                                                                                           |               |           | 
+| 5   | ALSA | | | | |
 | 6   | Xserver                 | APT                                            |                                              |                                                                                           |               |           | 
 | 7   | FFmpeg                  | APT                                            |                                         |                                                                                           |               |           | 
 | 8   | Java                    | APT                                            |                                              |                                                                                           |               |           | 

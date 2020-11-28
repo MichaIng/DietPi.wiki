@@ -197,7 +197,7 @@
 | 177 | Firefox Sync Server     | tar (official)                                 | master                                  | https://github.com/mozilla-services/syncserver/archive/master.tar.gz                                                 |               |           |
 | 178 | Jellyfin                | APT (official)                                 |                                         | https://repo.jellyfin.org/debian/                                                         |               |           |
 | 179 | Komga                   | jar                                            | latest                                  | https://github.com/gotson/komga/releases                                                  |               |           |
-| 180 | Bazarr                  | Git clone                                      | master                                  | https://github.com/morpheus65535/bazarr.git                                               |               |           |
-| 181 | PaperMC                 | jar (official)                                 | latest                                  | https://papermc.io/ci/      
-|               |           |
-| 182 | Unbound                 | APT                                            |                                         |                                                                                           |               |           |
+| 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |
+| 181 | PaperMC | jar | latest | https://papermc.io/ci/ | | |
+| 182 | Unbound | APT | | | | |
+| 183 | Bitwarden_RS | tarball | latest| https://api.github.com/repos/dani-garcia/bitwarden_rs/releases/latest | | |

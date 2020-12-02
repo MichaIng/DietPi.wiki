@@ -17,7 +17,7 @@
 |-----|-------|----------------|---------|--------|---------------|-----------|
 | 0   | OpenSSH Client | APT | | | | |
 | 1   | Samba Client | APT | | | | |
-| 2   | Folding@Home | DEB | latest 7.6 | https://download.foldingathome.org/releases/public/release/fahclient/debian-stable-64bit/ | | 6.31 |
+| 2   | Folding@Home | DEB | latest 7.6 | https://download.foldingathome.org/releases/public/release/fahclient/debian-stable-64bit/ | manual | 6.31 |
 | 3   | MC | APT | | | | |
 | 4   | ViFM | APT | | | | 6.19 |
 | 5   | ALSA | | | | |
@@ -160,7 +160,7 @@
 | 142 | CouchPotato             | GitHub archive                                 | master                                       | https://github.com/CouchPotato/CouchPotatoServer                                          |               |           | 
 | 143 | Koel                    | GitHub archive                                 | 3.7.2                                        | https://github.com/phanan/koel/releases                                                   |               | 6.12      | 
 | 144 | Sonarr                  | APT (official)<br>ARMv8: tar (official)        |                                              | http://apt.sonarr.tv/dists/develop/<br>http://download.sonarr.tv/v2/develop/mono/         |               | 6.18      | 
-| 145 | Radarr                  | tar (official)                                 | latest                                       | https://api.github.com/repos/Radarr/Radarr/releases                                       |               | 6.18      | 
+| 145 | Radarr | tarball | latest | https://api.github.com/repos/Radarr/Radarr/releases/latest | web UI updater | 3.34 |
 | 146 | Tautulli                | Git clone                                      | master                                       | https://github.com/Tautulli/Tautulli                                                      |               | 6.33      | 
 | 147 | Jackett                 | tar (official)                                 | latest                                       | https://api.github.com/repos/Jackett/Jackett/releases/latest                              |               | 6.27      | 
 | 148 | myMPD                   | GitHub installer                               | master                                  | https://github.com/jcorporation/myMPD                                                     |               | 6.25      | 
@@ -200,4 +200,4 @@
 | 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |
 | 181 | PaperMC | jar | latest | https://papermc.io/ci/ | | |
 | 182 | Unbound | APT | | | | |
-| 183 | Bitwarden_RS | tarball | latest| https://api.github.com/repos/dani-garcia/bitwarden_rs/releases/latest | | |
+| 183 | Bitwarden_RS | tarball | latest | https://api.github.com/repos/dani-garcia/bitwarden_rs/releases/latest | | |

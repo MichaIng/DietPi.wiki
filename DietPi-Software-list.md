@@ -20,44 +20,44 @@
 | 2   | Folding@Home | DEB | latest 7.6 | https://download.foldingathome.org/releases/public/release/fahclient/debian-stable-64bit/ | manual | 6.31 |
 | 3   | MC | APT | | | | |
 | 4   | ViFM | APT | | | | 6.19 |
-| 5   | ALSA | | | | |
-| 6   | Xserver                 | APT                                            |                                              |                                                                                           |               |           | 
-| 7   | FFmpeg                  | APT                                            |                                         |                                                                                           |               |           | 
-| 8   | Java                    | APT                                            |                                              |                                                                                           |               |           |                                                             
-| 9   | Node.js | | latest | https://github.com/MichaIng/nodejs-linux-installer | | |
-| 10  | iftop                   |                                                |                                              |                                                                                           |               |           | 
-| 11  | IPTraf                  |                                                |                                              |                                                                                           |               |           | 
-| 12  | Iperf                   |                                                |                                              |                                                                                           |               |           | 
-| 13  | MTR-Tiny                |                                                |                                              |                                                                                           |               |           | 
-| 14  | nLoad                   |                                                |                                              |                                                                                           |               |           | 
-| 15  | tcpdump                 |                                                |                                              |                                                                                           |               |           | 
-| 16  | Build-Essentials        |                                                |                                              |                                                                                           |               |           | 
-| 17  | Git Client              |                                                |                                              |                                                                                           |               |           | 
-| 18  | Emacs                   |                                                |                                              |                                                                                           |               |           | 
-| 19  | Jed                     |                                                |                                              |                                                                                           |               |           | 
-| 20  | Vim                     |                                                |                                              |                                                                                           |               |           | 
-| 21  | Vim-Tiny                |                                                |                                              |                                                                                           |               |           | 
-| 22  | QuiteRSS                |                                                |                                              |                                                                                           |               |           | 
-| 23  | LXDE                    | APT                                            |                                              |                                                                                           |               | 6.9       | 
-| 24  | MATE                    | APT                                            |                                              |                                                                                           |               |           | 
-| 25  | XFCE                    | APT                                            |                                              |                                                                                           |               |           | 
-| 26  | GNUStep                 | APT                                            |                                         |                                                                                           |               |           | 
-| 27  | TasmoAdmin              | GitHub archive                                 | master                                  | https://github.com/reloxx13/TasmoAdmin                                                    | internal      | skip      | 
-| 28  | TigerVNC Server         | APT                                            |                                              |                                                                                           |               | 6.9       | 
-| 29  | XRDP                    | APT                                            |                                              |                                                                                           |               | 6.8       | 
-| 30  | NoMachine               | DPKG (official)                                | 6.11.2                                       | https://www.nomachine.com/download                                                        |               |           | 
-| 31  | Kodi                    | APT                                            |                                              |                                                                                           |               | 6.1       | 
-| 32  | ympd                    | Own build                                      | 1.2.3                                        | https://github.com/notandy/ympd/releases                                                  |               | 6.12      | 
-| 32  | LibSSL1.1               |                                                | 1.1.0f                                       | https://packages.debian.org/de/stretch/libssl1.1                                          |               |           | 
-| 33  | Airsonic                | Binary (official)                              | latest                                       | https://api.github.com/repos/airsonic/airsonic/releases/latest                            |               | 6.12      | 
-| 34  | Subsonic| DEB (official, placed on our server) | 6.1.6 | http://www.subsonic.org/pages/download.jsp | reinstall | 6.23 | 
-| 35  | SqueezeBox/LMS          | DPKG (official)                                | 7.9.1                                        | http://downloads.slimdevices.com/                                                         |               | 6.5       | 
-| 36  | Squeezelite             | DPKG (own)                                     | 1.9.8                                        | https://github.com/ralph-irving/squeezelite                                   |               | 6.31      | 
-| 37  | Shairport Sync          | DPKG (own)                                     | 3.3.6                                        | https://github.com/mikebrady/shairport-sync/releases                                      |               | 6.20      | 
-| 38  | FreshRSS                | GitHub archive                                 | master                                       |                                                                                           |               |           | 
-| 39  | ReadyMedia/minidlna     | APT                                            |                                              |                                                                                           |               | 6.12      | 
-| 40  | Ampache | GitHub archive | master | https://github.com/ampache/ampache | reinstall | |
-| 41  | Emby Server             | DPKG (official)                                | latest                                       | https://api.github.com/repos/MediaBrowser/Emby.Releases/releases/latest                   |               |           | 
+| 5   | ALSA | APT | | | |
+| 6   | Xserver | APT | | | | |
+| 7   | FFmpeg | APT | | | | |
+| 8   | Java | APT | | | | |
+| 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | | |
+| 10  | iftop | APT | | | | |
+| 11  | IPTraf | APT | | | | |
+| 12  | Iperf | APT | | | | |
+| 13  | MTR-Tiny | APT | | | | |
+| 14  | nLoad | APT | | | | |
+| 15  | tcpdump | APT | | | | |
+| 16  | Build-Essentials | APT | | | | |
+| 17  | Git | APT | | | | |
+| 18  | Emacs | APT | | | | |
+| 19  | Jed | APT | | | | |
+| 20  | Vim | APT | | | | |
+| 21  | Vim-Tiny | APT | | | | |
+| 22  | QuiteRSS | APT | | | | |
+| 23  | LXDE | APT | | | | |
+| 24  | MATE | APT | | | | |
+| 25  | Xfce | APT | | | | |
+| 26  | GNUstep | APT | | | | |
+| 27  | TasmoAdmin | tarball | master | https://github.com/reloxx13/TasmoAdmin | internal | skip |
+| 28  | TigerVNC Server | APT | | | | 6.9 |
+| 29  | XRDP | APT | | | | 6.8 |
+| 30  | NoMachine | DEB (self-hosted) | 6.12.3 | https://www.nomachine.com/download | | |
+| 31  | Kodi | APT | | | | 6.1 |
+| 32  | ympd | Own build | 1.2.3 | https://github.com/notandy/ympd/releases | | 6.12 | 
+| 32  | LibSSL1.1.0 | DEB (self-hosted) | 1.1.0f | https://packages.debian.org/de/stretch/libssl1.1 | | |
+| 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 6.12 |
+| 34  | Subsonic | DEB (self-hosted) | 6.1.6 | http://www.subsonic.org/pages/download.jsp | reinstall | 6.23 |
+| 35  | Logitech Media Server | DEB | 7.9.1 | http://downloads.slimdevices.com/ | | 6.5 |
+| 36  | Squeezelite | DEB (own build) | 1.9.8 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
+| 37  | Shairport Sync | DEB (own build) | 3.3.6 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
+| 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
+| 39  | ReadyMedia | APT | | | | 6.12 |
+| 40  | Ampache | tarball | master | https://github.com/ampache/ampache | reinstall | |
+| 41  | Emby Server | DEB | latest | https://api.github.com/repos/MediaBrowser/Emby.Releases/releases/latest | | |
 | 42  | Plex Media Server       | APT (official repo)                            |                                         | https://www.plex.tv/media-server-downloads/                                               |               | 6.23      | 
 | 43  | Murmur                  | APT                                            |                                              |                                                                                           |               |           | 
 | 44  | Transmission            | APT                                            |                                              |                                                                                           |               |           | 
@@ -134,8 +134,8 @@
 | 116 | Medusa                  | GitHub archive                                 | master                                       | https://github.com/pymedusa/Medusa                                                        |               | 6.12      | 
 | 117 | PiVPN                   | Installer (official)                           |                                              | https://install.pivpn.io                                                                  |               |           | 
 | 118 | Mopidy                  | APT (official)                                 |                                              | https://docs.mopidy.com/en/latest/installation/debian/                                    |               | 6.5       | 
-| 119 | CAVA                    |                                                | 0.6.1<br>Odroid C2: 0.4.2                       | https://github.com/karlstav/cava/releases                                                 |               | 6.9       | 
-| 120 | RealVNC Server          | APT                                            |                                              |                                                                                           |               | 6.9       | 
+| 119 | CAVA | DEB (own) | 0.6.1<br>Odroid C2: 0.4.2 | https://github.com/karlstav/cava/releases | | 6.9 |
+| 120 | RealVNC Server | APT | | | | 6.9 |
 | 121 | Roon Bridge             | tar (official)                                 |                                              | http://kb.roonlabs.com/LinuxInstall                                                       |               | 6.18      | 
 | 122 | Node-RED                | NPM                                            |                                              |                                                                                           |               |           | 
 | 123 | Mosquitto               | APT                                            |                                              |                                                                                           |               | 6.33      | 

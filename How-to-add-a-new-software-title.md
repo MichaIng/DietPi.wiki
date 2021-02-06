@@ -11,7 +11,7 @@ aSOFTWARE_NAME[$software_id]='LXDE'
 aSOFTWARE_DESC[$software_id]='ultra lightweight desktop'
 aSOFTWARE_TYPE[$software_id]=0
 aSOFTWARE_CATEGORY_INDEX[$software_id]=0
-aSOFTWARE_ONLINEDOC_URL[$software_id]='p=42#p42'
+aSOFTWARE_ONLINEDOC_URL[$software_id]='https://dietpi.com/docs/software/desktop/#lxde'
 aSOFTWARE_REQUIRES_ALSA[$software_id]=1
 aSOFTWARE_REQUIRES_XSERVERXORG[$software_id]=1
 ```
@@ -33,9 +33,9 @@ Choose if/where the software is listed. "0" will be listed in the "Software Opti
 Choose a category under which the software title should be listed in the menu. This depends on `aSOFTWARE_TYPE` "0" or "1". See the `aSOFTWARE_CATEGORIES_DIETPI` (TYPE=0) and `aSOFTWARE_CATEGORIES_LINUX` (TYPE=1) arrays in the current DietPi-Software script for available categories.
 
 #### aSOFTWARE_ONLINEDOC_URL[$software_id]
-Every software title should have it's documentation page in the DietPi forum: https://dietpi.com/phpbb/viewtopic.php?p=5#p5
-Add the URI arguments of the post as string to this array entry: `'p=<post_id>#p<post_id>'`
-The `<post_id>` can be found as very last integer of the URI, when selecting the post in your web browser.
+Every software title should have it's documentation page: https://dietpi.com/docs/software/
+It can be added via our DietPi-Docs repository: https://github.com/MichaIng/DietPi-Docs
+Include the full URL that points to the documentation, including the header anchor (e.g. `#lxde`).
 
 #### aSOFTWARE_REQUIRES_XXXX[$software_id]=1
 Add required software titles to be install priorly. Currently available:

@@ -19,9 +19,9 @@
 | 1   | Samba Client | APT | | | | |
 | 2   | Folding@Home | DEB | latest 7.6 | https://download.foldingathome.org/releases/public/release/fahclient/debian-stable-64bit/ | manual | 6.31 |
 | 3   | MC | APT | | | | |
-| 4   | ViFM | APT | | | | 6.19 |
+| 4   | Vifm | APT | | | | |
 | 5   | ALSA | APT | | | |
-| 6   | Xserver | APT | | | | |
+| 6   | X.Org X server | APT | | | | |
 | 7   | FFmpeg | APT | | | | |
 | 8   | Java | APT | | | | |
 | 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | | |
@@ -45,13 +45,12 @@
 | 27  | TasmoAdmin | tarball | master | https://github.com/reloxx13/TasmoAdmin | internal | skip |
 | 28  | TigerVNC Server | APT | | | | 6.9 |
 | 29  | XRDP | APT | | | | 6.8 |
-| 30  | NoMachine | DEB (self-hosted) | 6.12.3 | https://www.nomachine.com/download | | |
+| 30  | NoMachine | DEB (self-hosted) | 7.1.3 | https://www.nomachine.com/download | | |
 | 31  | Kodi | APT | | | | 6.1 |
 | 32  | ympd | Own build | 1.2.3 | https://github.com/notandy/ympd/releases | | 6.12 | 
-| 32  | LibSSL1.1.0 | DEB (self-hosted) | 1.1.0f | https://packages.debian.org/de/stretch/libssl1.1 | | |
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 6.12 |
 | 34  | Subsonic | DEB (self-hosted) | 6.1.6 | http://www.subsonic.org/pages/download.jsp | reinstall | 6.23 |
-| 35  | Logitech Media Server | DEB | 7.9.1 | http://downloads.slimdevices.com/ | | 6.5 |
+| 35  | Logitech Media Server | DEB | latest 8.1 | http://downloads.slimdevices.com/ | | 6.5 |
 | 36  | Squeezelite | DEB (own build) | 1.9.8 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
 | 37  | Shairport Sync | DEB (own build) | 3.3.6 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
 | 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
@@ -70,7 +69,7 @@
 | 51  | OpenTyrian | Binary (own build) | 2.1 | https://github.com/opentyrian/opentyrian/releases | | |
 | 52  | Cuberite | tarball | latest | | | |
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
-| 54  | phpBB | tarball | 3.3.2 | https://www.phpbb.com/downloads/ | web UI | |
+| 54  | phpBB | tarball | 3.3.3 | https://www.phpbb.com/downloads/ | web UI | |
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | 7z (self-hosted) | 4.7.1 | https://www.sye.dk/sfpg/ | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
@@ -79,6 +78,7 @@
 | 59  | RPi Cam Web Interface | tarball | master | https://github.com/silvanmelchior/RPi_Cam_Web_Interface/ | | 6.3 |
 | 60  | hostapd | APT<br>ARM+RTL: Own build | ARM+RTL: 2.5 | https://w1.fi/hostapd/ | | |
 | 61  | Tor Hotspot | APT | | | | |
+| 62  | Box86 | Source build | latest | https://api.github.com/repos/ptitSeb/box86/tags | | |
 | 63  | LinuxDash | tarball | master | https://github.com/afaqurk/linux-dash | | |
 | 64  | phpSysInfo | tarball | master | https://github.com/phpsysinfo/phpsysinfo | | |
 | 65  | Netdata | Stretch: DEB (own build) | Stretch: 1.11.1 | https://github.com/firehol/netdata/releases | | 6.20 |
@@ -89,11 +89,11 @@
 | 70  | WiringPi | Source build (official)<br>RPi: own | master<br>BPi Pro: bananapro<br>RPi: frozen commit | | | |
 | 71  | WebIOPi | tarball | 0.7.1 | https://sourceforge.net/projects/webiopi/files/ | | |
 | 72  | I2C | APT | | | | |
-| 73  | Fail2Ban | APT | | https://repos.influxdata.com/debian/ | | 6.1 |
-| 74  | InfluxDB | APT (official repo) | | | | |
+| 73  | Fail2Ban | APT | | | | 6.1 |
+| 74  | InfluxDB | APT (official repo) | | https://repos.influxdata.com/debian/ | | |
 | 75  | LASP | META | | | | |
 | 76  | LAMP | META | | | | |
-| 77  | Grafana | APT (official repo)<br>ARMv6: DPKG (official) | ARMv6: 7.3.5 | https://grafana.com/grafana/download | | 6.27 |
+| 77  | Grafana | APT (official repo)<br>ARMv6: DPKG (official) | ARMv6: 7.4.3 | https://grafana.com/grafana/download | | 6.27 |
 | 78  | LESP | META | | | | |
 | 80  | Ubooquity | Binary | latest | https://vaemendis.net/ubooquity/static2/download | | |
 | 81  | LLMP | META | | | | |
@@ -151,6 +151,7 @@
 | 133 | YaCy | tarball | 1.922 | https://yacy.net/download_installation/ | | |
 | 135 | IceCast | APT | | | | |
 | 136 | MotionEye | pip | | | | |
+| 137 | mjpg-streamer | Source build | master | https://github.com/jacksonliam/mjpg-streamer | | |
 | 138 | VirtualHere | Binary | | https://virtualhere.com/usb_server_software | | |
 | 139 | SABnzbd | tarball | master | https://github.com/sabnzbd/sabnzbd/releases | | 6.23 |
 | 140 | Domoticz | tarball | stable | https://www.domoticz.com/downloads/ | | |
@@ -169,9 +170,9 @@
 | 153 | OctoPrint | pip | | | | 6.34 |
 | 154 | Roon Server | tarball | | https://help.roonlabs.com/portal/en/kb/articles/linux-install#Downloads | | 6.12 |
 | 155 | HTPC Manager | Git clone | master2 | https://github.com/HTPC-Manager/HTPC-Manager | | |
-| 156 | Steam | APT | | | | |
+| 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
 | 157 | Home Assistant | pip | | | | 6.27 |
-| 157 | HA Python version | | 3.8.6 | https://www.python.org/downloads/ | | |
+| 157 | HA Python version | | 3.8.8 | https://www.python.org/downloads/ | | |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
 | 159 | Allo | dietpi.com archive | 13.2 | | reinstall | 6.29 |
 | 160 | Allo update | dietpi.com archive | 13.2 | | reinstall | 6.29 |

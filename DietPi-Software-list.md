@@ -73,7 +73,6 @@
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | 7z (self-hosted) | 4.7.1 | https://www.sye.dk/sfpg/ | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
-| 58  | Golang Go | tarball | 1.11.13 | https://golang.org/dl/ | | |
 | 58  | OpenBazaar | Go get | | | | |
 | 59  | RPi Cam Web Interface | tarball | master | https://github.com/silvanmelchior/RPi_Cam_Web_Interface/ | | 6.3 |
 | 60  | hostapd | APT<br>ARM+RTL: Own build | ARM+RTL: 2.5 | https://w1.fi/hostapd/ | | |
@@ -95,8 +94,10 @@
 | 76  | LAMP | META | | | | |
 | 77  | Grafana | APT (official repo)<br>ARMv6: DPKG (official) | ARMv6: 7.4.3 | https://grafana.com/grafana/download | | 6.27 |
 | 78  | LESP | META | | | | |
+| 79  | LEMP | META | | | | |
 | 80  | Ubooquity | Binary | latest | https://vaemendis.net/ubooquity/static2/download | | |
-| 81  | LLMP | META | | | | |
+| 81  | LLSP | META | | | | |
+| 82  | LLMP | META | | | | |
 | 83  | Apache2 | APT | | | | |
 | 84  | Lighttpd | APT | | | | |
 | 85  | Nginx | APT | | | | |
@@ -147,8 +148,8 @@
 | 130 | Python 3 pip | Installer | latest | https://bootstrap.pypa.io/get-pip.py | | |
 | 131 | Blynk Server | Binary | latest | https://api.github.com/repos/blynkkk/blynk-server/releases/latest | | 6.20 |
 | 132 | Aria2 | APT | | | | 6.26 |
-| 132 | Aria2 web UI | tarball | master | https://github.com/ziahamza/webui-aria2/ | reinstall | |
 | 133 | YaCy | tarball | 1.922 | https://yacy.net/download_installation/ | | |
+| 134 | Docker-Compose | pip | | | | |
 | 135 | IceCast | APT | | | | |
 | 136 | MotionEye | pip | | | | |
 | 137 | mjpg-streamer | Source build | master | https://github.com/jacksonliam/mjpg-streamer | | |
@@ -172,7 +173,6 @@
 | 155 | HTPC Manager | Git clone | master2 | https://github.com/HTPC-Manager/HTPC-Manager | | |
 | 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
 | 157 | Home Assistant | pip | | | | 6.27 |
-| 157 | HA Python version | | 3.8.8 | https://www.python.org/downloads/ | | |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
 | 159 | Allo | dietpi.com archive | 13.2 | | reinstall | 6.29 |
 | 160 | Allo update | dietpi.com archive | 13.2 | | reinstall | 6.29 |
@@ -183,7 +183,6 @@
 | 165 | Gitea | Binary | latest | https://api.github.com/repos/go-gitea/gitea/releases/latest | | 6.25 |
 | 166 | PI-SPC | Internal (?) | | | | 6.8 |
 | 167 | Raspotify | APT (official repo) | | https://dtcooper.github.io/raspotify/#hard-installation | | |
-| 168 | Coturn | APT | | | | |
 | 168 | Nextcloud Talk | Nextcloud store | | apps.nextcloud.com | | |
 | 169 | Google AIY | Git clone | | https://github.com/google/aiyprojects-raspbian | | |
 | 170 | UnRAR | APT, Raspbian: self-hosted | | | | |

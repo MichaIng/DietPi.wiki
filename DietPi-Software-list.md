@@ -82,7 +82,6 @@
 | 64  | phpSysInfo | tarball | master | https://github.com/phpsysinfo/phpsysinfo | | |
 | 65  | Netdata | Stretch: DEB (own build) | Stretch: 1.11.1 | https://github.com/firehol/netdata/releases | | 6.20 |
 | 66  | RPi-Monitor | DEB | 2.12-r0 | https://github.com/XavierBerger/RPi-Monitor-deb/tree/master/packages | | |
-| 67  | No-IP | Binary | 2.1.9 | https://www.noip.com/download?page=linux | reinstall | |
 | 68  | Remot3.it | DEB | latest | https://api.github.com/repos/remoteit/installer/releases/latest | reinstall | |
 | 69  | RPi.GPIO | APT | | | | |
 | 70  | WiringPi | Source build (official)<br>RPi: own | master<br>BPi Pro: bananapro<br>RPi: frozen commit | | | |

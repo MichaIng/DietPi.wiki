@@ -200,3 +200,7 @@
 | 183 | Bitwarden_RS | tarball | latest | https://api.github.com/repos/dani-garcia/bitwarden_rs/releases/latest | | |
 | 184 | Tor Relay | APT | | | | |
 | 185 | Portainer | docker run | | | | |
+| 186 | IPFS Node | binary | 0.8.0 | https://dist.ipfs.io/go-ipfs | | |
+| 187 | CUPS | APT | | | | |
+| 188 | Go | tarball | latest | https://golang.org/dl | | |
+| 189 | VSCodium | APT | | | | |

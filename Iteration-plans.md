@@ -6,10 +6,10 @@
 
 ### April 2021 (version 7.1)
 
-* [Result](https://github.com/MichaIng/DietPi/pull/4305)
+* Release notes: [Docs](https://dietpi.com/docs/releases/#april-2021-version-71) - [GitHub](https://github.com/MichaIng/DietPi/pull/4305)
 
 ### February 2021 (version 7.0)
 
-* [Result](https://github.com/MichaIng/DietPi/pull/4126)
+* Release notes: [Docs](https://dietpi.com/docs/releases/#february-2021-version-70) - [GitHub](https://github.com/MichaIng/DietPi/pull/4126)
 
 

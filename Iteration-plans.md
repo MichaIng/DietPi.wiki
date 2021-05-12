@@ -1,7 +1,7 @@
 ### May 2021 (version 7.2)
 
 * [Iteration plan](https://github.com/fpetru/DietPi/issues/1)
-* [Changes available in 7.2](https://github.com/MichaIng/DietPi/blob/dev/CHANGELOG.txt)
+* [Currently in progress for 7.2 - _Test branch_](https://github.com/MichaIng/DietPi/blob/dev/CHANGELOG.txt)
 * [Release plan - preparation / release / post-release](https://github.com/microsoft/vscode-jupyter/issues/5398)
 
 ### April 2021 (version 7.1)

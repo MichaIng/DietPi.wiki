@@ -54,3 +54,54 @@
 
 * [Milestone v6.27](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
 * Release notes: [Docs](https://dietpi.com/docs/releases/#january-2020-version-v627)
+
+### October 2019 (version 6.26)
+
+* [Milestone v6.26](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=6502)
+
+### October 2019 (version 6.26)
+
+* [Milestone v6.26](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=6502)
+
+### July 2019 (version 6.25)
+
+* [Milestone v6.25](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=6106)
+
+### July 2019 (version 6.24 Hotfix)
+
+* [Milestone v6.24](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=6105)
+
+### July 2019 (version 6.23)
+
+* [Milestone v6.23](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=6104)
+
+### March 2019 (version 6.22)
+
+* [Milestone v6.22](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=5758)
+
+### February 2019 (version 6.21 Hotfix)
+
+* [Milestone v6.21](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=5537)
+
+### February 2019 (version 6.20)
+
+* [Milestone v6.20](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=5536)
+
+### December 2018 (version 6.19)
+
+* [Milestone v6.19](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes v6.19 Hotfix: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=5350)
+* Release notes v6.19: [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=5304)
+
+### December 2018 (version 6.18)
+
+* [Milestone v6.18](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
+* Release notes : [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=5296)

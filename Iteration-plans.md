@@ -106,6 +106,6 @@
 * [Milestone v6.18](https://github.com/MichaIng/DietPi/milestone/83) - 75 closed items
 * Release notes : [Forum](https://dietpi.com/phpbb/viewtopic.php?f=10&t=5296)
 
-### Earlier releases (2015 - 2018)
+### Early releases (2015 - 2018)
 
 * Release notes : [Forum](https://dietpi.com/phpbb/viewforum.php?f=10)

@@ -1,3 +1,5 @@
+# Welcome to DietPi wiki !
+
 These pages are primarily intended for those who wish to extend and customize DietPi images.
 
 ## Scope of the DietPi wiki

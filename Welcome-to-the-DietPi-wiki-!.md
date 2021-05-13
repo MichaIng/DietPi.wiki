@@ -1,4 +1,3 @@
-## Welcome to the DietPi wiki!
 _NB: Work in progress!_ 😉
 
 ### This wiki aims to:

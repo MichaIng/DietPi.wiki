@@ -1,6 +1,6 @@
 _NB: Work in progress!_ 😉
 
-### This wiki aims to:
+### The scope of the DietPi wiki
 - Give an overview of Debian system features and how DietPi implements/uses/configures them in a possibly different way than Debian defaults.
 - Based on that give an overview of the DietPi setup and boot process, its core system features and configuration options.
 - Give a rough overview of the DietPi bash code, coding style and e.g. how to implement additional software install option.

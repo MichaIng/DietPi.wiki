@@ -1,8 +1,9 @@
 ### May 2021 (version 7.2)
 
-* [Iteration plan](https://github.com/MichaIng/DietPi/issues/4374)
-* [Milestone v7.2 - Open & Closed issues](https://github.com/MichaIng/DietPi/milestone/102) & [Draft release notes](https://github.com/MichaIng/DietPi/blob/dev/CHANGELOG.txt)
-* [Release plan - preparation / beta / release / post-release](https://github.com/MichaIng/DietPi/issues/4375)
+* Initial [iteration plan](https://github.com/MichaIng/DietPi/issues/4374)
+* [Milestone v7.2](https://github.com/MichaIng/DietPi/milestone/102) - Open & Closed issues
+* [Release notes v7.2](https://github.com/MichaIng/DietPi/blob/dev/CHANGELOG.txt) - _draft_ document, including current changes 
+* [Release plan](https://github.com/MichaIng/DietPi/issues/4375) covering preparation / beta / release / post-release actions
 
 ### April 2021 (version 7.1)
 

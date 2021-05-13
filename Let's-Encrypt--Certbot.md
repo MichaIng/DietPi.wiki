@@ -1,4 +1,4 @@
-**[Let's Encrypt](https://en.wikipedia.org/wiki/Let%27s_Encrypt)** is an certificate authority that provides free-of-charge **[TLS/SSL](https://github.com/Fourdee/DietPi/wiki/TLS-SSL)** certificates to enable encrypted access to your server, e.g. to your webserver or web application via **[HTTPS](https://github.com/Fourdee/DietPi/wiki/HTTPS)**.
+**[Let's Encrypt](https://en.wikipedia.org/wiki/Let%27s_Encrypt)** is a Certificate Authority that provides free-of-charge **[TLS/SSL](https://github.com/Fourdee/DietPi/wiki/TLS-SSL)** certificates to enable encrypted access to your server, e.g. to your webserver or web application via **[HTTPS](https://github.com/Fourdee/DietPi/wiki/HTTPS)**.
 
 ### Implementation
 The official client to do to the required authentication procedure and generate your certificate and key pair is **[Certbot](https://certbot.eff.org/)**. It is natively integrated into Debians software repository:

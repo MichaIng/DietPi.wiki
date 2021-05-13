@@ -18,39 +18,39 @@
 ### December 2020 (version 6.34)
 
 * [Milestone v6.34](https://github.com/MichaIng/DietPi/milestone/99) - 92 closed items
-* Release notes: [Extended in Docs](https://dietpi.com/docs/releases/#december-2020-version-634) - GitHub
+* Release notes: [Docs](https://dietpi.com/docs/releases/#december-2020-version-634)
 
 ### October 2020 (version 6.33)
 
 * [Milestone v6.33](https://github.com/MichaIng/DietPi/milestone/98) - 40 closed items
-* Release notes: [Extended in Docs](https://dietpi.com/docs/releases/#october-2020-version-633) - GitHub
+* Release notes: [Docs](https://dietpi.com/docs/releases/#october-2020-version-633)
 
 ### August 2020 (version 6.32)
 
 * [Milestone v6.31](https://github.com/MichaIng/DietPi/milestone/97) - 63 closed items
-* Release notes: [Extended in Docs](https://dietpi.com/docs/releases/#august-2020-version-632) - GitHub
+* Release notes: [Docs](https://dietpi.com/docs/releases/#august-2020-version-632)
 
 ### July 2020 (version 6.31)
 
 * [Milestone v6.31](https://github.com/MichaIng/DietPi/milestone/96) - 54 closed items
-* Release notes: [Extended in Docs](https://dietpi.com/docs/releases/#july-2020-version-631) - GitHub
+* Release notes: [Docs](https://dietpi.com/docs/releases/#july-2020-version-631)
 
-### May 2020 (version 6.30)
+### May 2020 (version 6.30 Hotfix)
 
 * [Milestone v6.30](https://github.com/MichaIng/DietPi/milestone/95) - 11 closed items
-* Release notes: [Extended in Docs](https://dietpi.com/docs/releases/#may-2020-version-630) - GitHub
+* Release notes: [Docs](https://dietpi.com/docs/releases/#may-2020-version-630)
 
 ### May 2020 (version 6.29)
 
 * [Milestone v6.29](https://github.com/MichaIng/DietPi/milestone/94) - 90 closed items
-* Release notes: [Extended in Docs](https://dietpi.com/docs/releases/#may-2020-version-629) - GitHub
+* Release notes: [Docs](https://dietpi.com/docs/releases/#may-2020-version-629)
 
 ### January 2020 (version 6.28 Hotfix)
 
 * [Milestone v6.28](https://github.com/MichaIng/DietPi/milestone/93) - 7 closed items
-* Release notes: [Extended in Docs](https://dietpi.com/docs/releases/#january-2020-version-v628-hotfix) - GitHub
+* Release notes: [Docs](https://dietpi.com/docs/releases/#january-2020-version-v628-hotfix)
 
 ### January 2020 (version 6.27)
 
 * [Milestone v6.27](https://github.com/MichaIng/DietPi/milestone/92) - 70 closed items
-* Release notes: [Extended in Docs](https://dietpi.com/docs/releases/#january-2020-version-v627) - GitHub
+* Release notes: [Docs](https://dietpi.com/docs/releases/#january-2020-version-v627)

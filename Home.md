@@ -7,4 +7,4 @@ These pages are primarily intended for advanced users, those who wish to extend 
 
 - Give a rough overview of the DietPi bash code, coding style and e.g. how to implement additional software install option.
 
-If you are looking for more information on using DietPi, please visit our [Documentation](https://dietpi.com/docs) and follow us on [Twitter](https://twitter.com/DietPi_) !
+If you are looking for more information on using [DietPi](https://dietpi.com), please visit our [Documentation](https://dietpi.com/docs) and follow us on [Twitter](https://twitter.com/DietPi_) !

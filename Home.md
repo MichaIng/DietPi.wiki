@@ -1,6 +1,6 @@
 # Welcome to DietPi wiki !
 
-These pages are primarily intended for those who wish to extend and customize DietPi images.
+These pages are primarily intended for advanced users, those who wish to extend and customize DietPi images.
 
 ## Scope
 - Give an overview of Debian system features & planning and how DietPi implements/uses/configures them in a _different_ way than Debian defaults. Based on this, it offers an overview of the DietPi setup and boot process, its core system features and configuration options.

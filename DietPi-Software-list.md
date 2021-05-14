@@ -185,7 +185,6 @@
 | 168 | Nextcloud Talk | Nextcloud store | | apps.nextcloud.com | | |
 | 169 | Google AIY | Git clone | | https://github.com/google/aiyprojects-raspbian | | |
 | 170 | UnRAR | APT, Raspbian: self-hosted | | | | |
-| 171 | DietPi-NordVPN | DietPi internal | | | | |
 | 172 | WireGuard | APT (Bullseye repo) | | | | |
 | 173 | LXQt | APT | | | | |
 | 174 | GIMP | APT | | | | |

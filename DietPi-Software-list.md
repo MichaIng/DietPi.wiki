@@ -92,7 +92,7 @@
 | 74  | InfluxDB | APT (official repo) | | https://repos.influxdata.com/debian/ | | |
 | 75  | LASP | META | | | | |
 | 76  | LAMP | META | | | | |
-| 77  | Grafana | APT (official repo)<br>ARMv6: DPKG (official) | ARMv6: 7.4.3 | https://grafana.com/grafana/download | | 6.27 |
+| 77  | Grafana | APT (official repo)<br>ARMv6: DEB (official) | ARMv6: 7.5.7 | https://grafana.com/grafana/download | | 6.27 |
 | 78  | LESP | META | | | | |
 | 79  | LEMP | META | | | | |
 | 80  | Ubooquity | Binary | latest | https://vaemendis.net/ubooquity/static2/download | | |

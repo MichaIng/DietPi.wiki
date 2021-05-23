@@ -132,7 +132,7 @@
 | 114 | Nextcloud | tarball | latest | https://download.nextcloud.com/server/releases/ | | 6.23 |
 | 115 | Webmin | APT (official repo) | | https://download.webmin.com/download/repository | | 6.26 |
 | 116 | Medusa | tarball | master | https://github.com/pymedusa/Medusa | | 6.12 |
-| 117 | PiVPN | Installer | https://install.pivpn.io | | |
+| 117 | PiVPN | Installer | | https://install.pivpn.io | |
 | 118 | Mopidy | APT (official repo) | | https://docs.mopidy.com/en/latest/installation/debian/ | | 6.5 |
 | 119 | CAVA | DEB (own build) | 0.6.1<br>Odroid C2: 0.4.2 | https://github.com/karlstav/cava/releases | | 6.9 |
 | 120 | RealVNC Server | APT | | | | 6.9 |
@@ -194,7 +194,7 @@
 | 178 | Jellyfin | APT (official repo) | | https://repo.jellyfin.org/debian/ | | |
 | 179 | Komga | jar | latest | https://api.github.com/repos/gotson/komga/releases/latest | | |
 | 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |
-| 181 | PaperMC | jar | last stable 1.16 | https://papermc.io/ci/ | | |
+| 181 | PaperMC | jar | lastest | https://papermc.io/ci/ | | |
 | 182 | Unbound | APT | | | | |
 | 183 | vaultwarden | tarball | latest | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
 | 184 | Tor Relay | APT | | | | |

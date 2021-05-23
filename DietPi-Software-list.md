@@ -86,7 +86,7 @@
 | 68  | Remot3.it | DEB | latest | https://api.github.com/repos/remoteit/installer/releases/latest | reinstall | |
 | 69  | RPi.GPIO | APT | | | | |
 | 70  | WiringPi | Source build (official)<br>RPi: own | master<br>BPi Pro: bananapro<br>RPi: frozen commit | | | |
-| 71  | WebIOPi | tarball | 0.7.1 | https://sourceforge.net/projects/webiopi/files/ | | |
+| 71  | WebIOPi | tarball | master | https://github.com/Freenove/WebIOPi | | |
 | 72  | I2C | APT | | | | |
 | 73  | Fail2Ban | APT | | | | 6.1 |
 | 74  | InfluxDB | APT (official repo) | | https://repos.influxdata.com/debian/ | | |

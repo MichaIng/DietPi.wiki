@@ -75,7 +75,7 @@
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
 | 58  | OpenBazaar | Go get | | | | |
 | 59  | RPi Cam Web Interface | tarball | master | https://github.com/silvanmelchior/RPi_Cam_Web_Interface/ | | 6.3 |
-| 60  | hostapd | APT<br>ARM+RTL: Own build | ARM+RTL: 2.5 | https://w1.fi/hostapd/ | | |
+| 60  | hostapd | APT | | | | |
 | 61  | Tor Hotspot | APT | | | | |
 | 62  | Box86 | Source build | latest | https://api.github.com/repos/ptitSeb/box86/tags | | |
 | 63  | LinuxDash | tarball | master | https://github.com/afaqurk/linux-dash | | |

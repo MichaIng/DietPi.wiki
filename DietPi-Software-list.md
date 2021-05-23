@@ -85,7 +85,7 @@
 | 67  | Firefox | APT | | | | |
 | 68  | Remot3.it | DEB | latest | https://api.github.com/repos/remoteit/installer/releases/latest | reinstall | |
 | 69  | RPi.GPIO | APT | | | | |
-| 70  | WiringPi | Source build (official)<br>RPi: own | master<br>BPi Pro: bananapro<br>RPi: frozen commit | | | |
+| 70  | WiringPi | Source build | master | RPi: https://github.com/WiringPi/WiringPi<br>Odroids: https://github.com/hardkernel/wiringPi | | |
 | 71  | WebIOPi | tarball | master | https://github.com/Freenove/WebIOPi | | |
 | 72  | I2C | APT | | | | |
 | 73  | Fail2Ban | APT | | | | 6.1 |
@@ -196,7 +196,7 @@
 | 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |
 | 181 | PaperMC | jar | last stable 1.16 | https://papermc.io/ci/ | | |
 | 182 | Unbound | APT | | | | |
-| 183 | Bitwarden_RS | tarball | latest | https://api.github.com/repos/dani-garcia/bitwarden_rs/releases/latest | | |
+| 183 | vaultwarden | tarball | latest | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
 | 184 | Tor Relay | APT | | | | |
 | 185 | Portainer | docker run | | | | |
 | 186 | IPFS Node | binary | 0.8.0 | https://dist.ipfs.io/go-ipfs | | |

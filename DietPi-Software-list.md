@@ -113,7 +113,7 @@
 | 95  | vsftpd | APT | | | | |
 | 96  | Samba Server | APT | | | | 6.20 |
 | 97  | OpenVPN | APT | | | | |
-| 98  | HAProxy | Source build | 2.3.2 | https://www.haproxy.org/download/ | reinstall | 6.29 |
+| 98  | HAProxy | Source build | 2.4.0 | https://www.haproxy.org/download/ | reinstall | 6.29 |
 | 99  | emonHub/EmonPi | tarball | | https://github.com/Fourdee/emonhub | | |
 | 100 | PiJuice | APT | | | | |
 | 101 | Logrotate | APT | | | | |
@@ -147,7 +147,7 @@
 | 130 | Python 3 pip | Installer | latest | https://bootstrap.pypa.io/get-pip.py | | |
 | 131 | Blynk Server | Binary | latest | https://api.github.com/repos/blynkkk/blynk-server/releases/latest | | 6.20 |
 | 132 | Aria2 | APT | | | | 6.26 |
-| 133 | YaCy | tarball | 1.922 | https://yacy.net/download_installation/ | | |
+| 133 | YaCy | tarball | latest | https://yacy.net/download_installation/ | | |
 | 134 | Docker-Compose | pip | | | | |
 | 135 | IceCast | APT | | | | |
 | 136 | MotionEye | pip | | | | |
@@ -157,7 +157,7 @@
 | 140 | Domoticz | tarball | stable | https://www.domoticz.com/downloads/ | | |
 | 141 | Spotify Connect Web | tarball | Alpha 0.0.4 | https://github.com/Fornoth/spotify-connect-web/releases | | | 
 | 142 | CouchPotato | tarball | master | https://github.com/CouchPotato/CouchPotatoServer | | |
-| 143 | Koel | tarball  | 3.7.2 | https://github.com/phanan/koel/releases | | 6.12 |
+| 143 | Koel | tarball  | latest | https://github.com/phanan/koel/releases | | 6.12 |
 | 144 | Sonarr | APT (official)<br>ARMv8: tarball (official) | | http://apt.sonarr.tv/dists/develop/<br>http://download.sonarr.tv/v2/develop/mono/ | | 6.18 |
 | 145 | Radarr | tarball | latest | https://api.github.com/repos/Radarr/Radarr/releases/latest | web UI updater | 3.34 |
 | 146 | Tautulli | Git clone | master | https://github.com/Tautulli/Tautulli | | 6.33 |
@@ -199,7 +199,7 @@
 | 183 | vaultwarden | tarball | latest | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
 | 184 | Tor Relay | APT | | | | |
 | 185 | Portainer | docker run | | | | |
-| 186 | IPFS Node | binary | 0.8.0 | https://dist.ipfs.io/go-ipfs | | |
+| 186 | IPFS Node | binary | latest | https://dist.ipfs.io/go-ipfs | | |
 | 187 | CUPS | APT | | | | |
 | 188 | Go | tarball | latest | https://golang.org/dl | | |
 | 189 | VSCodium | APT | | | | |

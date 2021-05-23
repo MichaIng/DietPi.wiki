@@ -69,7 +69,7 @@
 | 51  | OpenTyrian | Binary (own build) | 2.1 | https://github.com/opentyrian/opentyrian/releases | | |
 | 52  | Cuberite | tarball | latest | | | |
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
-| 54  | phpBB | tarball | 3.3.3 | https://www.phpbb.com/downloads/ | web UI | |
+| 54  | phpBB | tarball | 3.3.4 | https://www.phpbb.com/downloads/ | web UI | |
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | 7z (self-hosted) | 4.7.1 | https://www.sye.dk/sfpg/ | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |

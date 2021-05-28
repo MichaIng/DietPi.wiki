@@ -51,8 +51,8 @@
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 6.12 |
 | 34  | Subsonic | DEB (self-hosted) | 6.1.6 | http://www.subsonic.org/pages/download.jsp | reinstall | 6.23 |
 | 35  | Logitech Media Server | DEB | latest 8.1 | http://downloads.slimdevices.com/ | | 6.5 |
-| 36  | Squeezelite | DEB (own build) | 1.9.8 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
-| 37  | Shairport Sync | DEB (own build) | 3.3.6 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
+| 36  | Squeezelite | DEB (own build) | 1.9.9 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
+| 37  | Shairport Sync | DEB (own build) | 3.3.8 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
 | 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
 | 39  | ReadyMedia | APT | | | | 6.12 |
 | 40  | Ampache | tarball | master | https://github.com/ampache/ampache | reinstall | |
@@ -123,7 +123,7 @@
 | 105 | OpenSSH Server | APT | | | | |
 | 106 | Lidarr | tarball | latest | https://api.github.com/repos/Lidarr/Lidarr/releases | | 6.18 |
 | 107 | rTorrent | tar (official) | latest | https://api.github.com/repos/Novik/ruTorrent/releases/latest | | |
-| 108 | Amiberry | 7z (own builds) | 3.3.0 | https://github.com/midwan/amiberry/releases | reinstall | 6.33  |
+| 108 | Amiberry | 7z (own builds) | 4.1.2 | https://github.com/midwan/amiberry/releases | reinstall | 6.33 |
 | 109 | NFS Server | APT | | | | |
 | 110 | NFS Client | APT | | | | |
 | 111 | UrBackup Server | DEB | latest | https://hndl.urbackup.org/Server/latest/ | | 6.4 |

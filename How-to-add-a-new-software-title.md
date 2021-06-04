@@ -9,11 +9,9 @@ software_id=23
 
 aSOFTWARE_NAME[$software_id]='LXDE'
 aSOFTWARE_DESC[$software_id]='ultra lightweight desktop'
-aSOFTWARE_TYPE[$software_id]=0
-aSOFTWARE_CATEGORY_INDEX[$software_id]=0
-aSOFTWARE_ONLINEDOC_URL[$software_id]='https://dietpi.com/docs/software/desktop/#lxde'
-aSOFTWARE_REQUIRES_ALSA[$software_id]=1
-aSOFTWARE_REQUIRES_XSERVERXORG[$software_id]=1
+aSOFTWARE_CATX[$software_id]=0
+aSOFTWARE_DOCS[$software_id]='https://dietpi.com/docs/software/desktop/#lxde'
+aSOFTWARE_DEPS[$software_id]='5 6'
 ```
 
 #### software_id
@@ -26,38 +24,22 @@ Add the name to be displayed in the DietPi-Software install menu.
 #### aSOFTWARE_DESC[$software_id]
 Add a short description to be displayed next to the software name.
 
-#### aSOFTWARE_TYPE[$software_id]
-Choose if/where the software is listed. "0" will be listed in the "Software Optimised" menu. "1" will be listed in the "Software Additional" menu. Choose "-1" if the software should be not listed in any menu, e.g. if it shall be only pulled as dependency, via choice- or preference system.
+#### aSOFTWARE_CATX[$software_id]
+Choose a category under which the software title should be listed in the menu. See the `aSOFTWARE_CATEGORIES` array in the current DietPi-Software script for available categories.
 
-#### aSOFTWARE_CATEGORY_INDEX[$software_id]
-Choose a category under which the software title should be listed in the menu. This depends on `aSOFTWARE_TYPE` "0" or "1". See the `aSOFTWARE_CATEGORIES_DIETPI` (TYPE=0) and `aSOFTWARE_CATEGORIES_LINUX` (TYPE=1) arrays in the current DietPi-Software script for available categories.
-
-#### aSOFTWARE_ONLINEDOC_URL[$software_id]
+#### aSOFTWARE_DOCS[$software_id]
 Every software title should have it's documentation page: https://dietpi.com/docs/software/
 It can be added via our DietPi-Docs repository: https://github.com/MichaIng/DietPi-Docs
 Include the full URL that points to the documentation, including the header anchor (e.g. `#lxde`).
 
-#### aSOFTWARE_REQUIRES_XXXX[$software_id]=1
-Add required software titles to be install priorly. Currently available:
+#### aSOFTWARE_DEPS[$software_id]=1
+Add software titles that need to be installed as dependency, as space-separated list of software IDs. This example will install ALSA (ID: 5) and X.Org X server (ID: 6), e.g. as usual dependencies for any desktop:
 ```
-aSOFTWARE_REQUIRES_ALSA
-aSOFTWARE_REQUIRES_XSERVERXORG
-aSOFTWARE_REQUIRES_DESKTOP
-aSOFTWARE_REQUIRES_RSYSLOG
-aSOFTWARE_REQUIRES_FFMPEG
-aSOFTWARE_REQUIRES_JAVA_JRE_JDK
-aSOFTWARE_REQUIRES_NODEJS
-aSOFTWARE_REQUIRES_BUILDESSENTIAL
-aSOFTWARE_REQUIRES_GIT
-aSOFTWARE_REQUIRES_WEBSERVER
-aSOFTWARE_REQUIRES_PHP
-aSOFTWARE_REQUIRES_MYSQL
-aSOFTWARE_REQUIRES_SQLITE
+aSOFTWARE_DEPS[$software_id]='5 6'
 ```
-For more specific dependencies add a custom entry to the function: `Install_Flag_Prereq_Software()`
 
-#### aSOFTWARE_REQUIRES_USERINPUT[$software_id]=1
-Define if the installation process requires manual user input, e.g. when some choice needs to be made or an external installer requires such. By this the software title will never be installed automated when chosen for first run install (DietPi-Automation) or if no input terminal is available.
+#### aSOFTWARE_INTERACTIVE[$software_id]=1
+Define if the installation process requires interactive user input, e.g. when some choice needs to be made or an external installer requires such. By this the software title will never be installed automated when chosen for first run install (DietPi-Automation) or if no input terminal is available.
 
 #### Disable install option for certain CPU architectures, Debian versions or hardware models
 ```
@@ -71,14 +53,12 @@ E.g. to disable the install option for all non-RPi (0-9 are reserved for RPi):
 ```
 for ((i=10; i<=$MAX_G_HW_MODEL; i++))
 do
-
 	aSOFTWARE_AVAIL_G_HW_MODEL[$software_id,$i]=0
-
 done
 ```
 
 ## Add install code
-#### Related functions: `Install_Dietpi_Software()` and `Install_Linux_Software()`
+#### Related functions: `Install_Software()`
 #### Example:
 ```
 software_id=52 # Cuberite
@@ -116,7 +96,7 @@ fi
 - See the comments above the `Download_Install()` function declaration for more details.
 
 ## Add config code
-#### Related function: `Install_Apply_Configs()`
+#### Related function: `Configure_Software()`
 #### Example:
 ```
 software_id=80 # Ubooquity
@@ -162,4 +142,4 @@ if (( ${aSOFTWARE_INSTALL_STATE[$software_id]} == -1 )); then
 fi
 ```
 - Similar to install/config code but runs when software titles has been selected for uninstall.
-- Purge related APT/DPKG packages, remove manually created run users, files and directories.
+- Purge related APT/DPkg packages, remove manually created run users, files and directories.

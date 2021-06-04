@@ -32,7 +32,7 @@ Every software title should have it's documentation page: https://dietpi.com/doc
 It can be added via our DietPi-Docs repository: https://github.com/MichaIng/DietPi-Docs
 Include the full URL that points to the documentation, including the header anchor (e.g. `#lxde`).
 
-#### aSOFTWARE_DEPS[$software_id]=1
+#### aSOFTWARE_DEPS[$software_id]
 Add software titles that need to be installed as dependency, as space-separated list of software IDs. This example will install ALSA (ID: 5) and X.Org X server (ID: 6), e.g. as usual dependencies for any desktop:
 ```
 aSOFTWARE_DEPS[$software_id]='5 6'

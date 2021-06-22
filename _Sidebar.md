@@ -1,7 +1,6 @@
 **Project management**
 
 - [Iteration plans](https://github.com/MichaIng/DietPi/wiki/Iteration-plans)
-- [Release tasks](https://github.com/MichaIng/DietPi/wiki/Release-tasks)
 - [KUDOS to Dan Knight](https://github.com/MichaIng/DietPi/wiki/KUDOS-to-Dan-Knight)
 
 **Extend**

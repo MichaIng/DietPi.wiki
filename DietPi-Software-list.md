@@ -140,7 +140,7 @@
 | 122 | Node-RED | NPM | | | | |
 | 123 | Mosquitto | APT | | | | 6.33 |
 | 124 | NAA Daemon | DEB | latest | https://www.signalyst.eu/bins/naa/linux/ | | 6.20 |
-| 125 | Tomcat8 | APT | | | | |
+| 126 | AdGuard Home | tarball | latest | https://github.com/AdguardTeam/AdGuardHome/releases | | |
 | 127 | Neovim | APT | | | | |
 | 128 | MPD | Own build<br>Buster: APT | 0.20.23 (Stretch) | https://www.musicpd.org/download/mpd/stable/ | | 6.20 |
 | 129 | O!MPD | tarball | master | | | 6.25 |

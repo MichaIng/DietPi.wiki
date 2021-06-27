@@ -185,7 +185,7 @@
 | 168 | Nextcloud Talk | Nextcloud store | | apps.nextcloud.com | | |
 | 169 | Google AIY | Git clone | | https://github.com/google/aiyprojects-raspbian | | |
 | 170 | UnRAR | APT, Raspbian: self-hosted | | | | |
-| 171 | Frp | tarball | | https://github.com/fatedier/frp/blob/dev/README.md | | |
+| 171 | frp | tarball | | https://github.com/fatedier/frp/blob/dev/README.md | | |
 | 172 | WireGuard | APT (Bullseye repo) | | | | |
 | 173 | LXQt | APT | | | | |
 | 174 | GIMP | APT | | | | |
@@ -204,3 +204,7 @@
 | 187 | CUPS | APT | | | | |
 | 188 | Go | tarball | latest | https://golang.org/dl | | |
 | 189 | VSCodium | APT | | | | |
+| 190 | Beets | APT | | https://beets.io/ | | |
+| 191 | Snapcast Server | DEB | | https://github.com/badaix/snapcast | | |
+| 192 | Snapcast Client | DEB | | https://github.com/badaix/snapcast | | |
+| 193 | K3s | Installer | | https://k3s.io | | |

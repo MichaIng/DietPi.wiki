@@ -1,3 +1,9 @@
+### July 2021 (version 7.4)
+
+* Initial [iteration plan](https://github.com/MichaIng/DietPi/issues/4531)
+* [Milestone v7.3](https://github.com/MichaIng/DietPi/milestone/104) - Open & Closed issues
+* [Release plan](https://github.com/MichaIng/DietPi/issues/4530) covering preparation / beta / release / post-release actions
+
 ### June 2021 (version 7.3)
 
 * Initial [iteration plan](https://github.com/MichaIng/DietPi/issues/4452)

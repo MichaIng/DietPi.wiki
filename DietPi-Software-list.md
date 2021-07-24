@@ -140,6 +140,7 @@
 | 122 | Node-RED | NPM | | | | |
 | 123 | Mosquitto | APT | | | | 6.33 |
 | 124 | NAA Daemon | DEB | latest | https://www.signalyst.eu/bins/naa/linux/ | | 6.20 |
+| 125 | Synapse | pip | | | | |
 | 126 | AdGuard Home | tarball | latest | https://github.com/AdguardTeam/AdGuardHome/releases | | |
 | 127 | Neovim | APT | | | | |
 | 128 | MPD | Own build<br>Buster: APT | 0.20.23 (Stretch) | https://www.musicpd.org/download/mpd/stable/ | | 6.20 |
@@ -208,3 +209,5 @@
 | 191 | Snapcast Server | DEB | | https://github.com/badaix/snapcast | | |
 | 192 | Snapcast Client | DEB | | https://github.com/badaix/snapcast | | |
 | 193 | K3s | Installer | | https://k3s.io | | |
+| 194 | PostgreSQL | APT | | | | |
+| 195 | youtube-dl | binary | latest | https://yt-dl.org/downloads/latest/youtube-dl | | |

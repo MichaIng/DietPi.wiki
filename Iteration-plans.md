@@ -1,3 +1,9 @@
+### August 2021 (version 7.5)
+
+* Initial iteration plan: TBD
+* [Milestone v7.5](https://github.com/MichaIng/DietPi/milestone/105) - Open & Closed issues
+* [Release plan](https://github.com/MichaIng/DietPi/issues/4592) covering preparation / beta / release / post-release actions
+
 ### July 2021 (version 7.4)
 
 * Initial [iteration plan](https://github.com/MichaIng/DietPi/issues/4531)

@@ -23,7 +23,7 @@
 | 5   | ALSA | APT | | | |
 | 6   | X.Org X server | APT | | | | |
 | 7   | FFmpeg | APT | | | | |
-| 8   | Java | APT | | | | |
+| 8   | Java JDK | APT | | | | |
 | 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | | |
 | 10  | iftop | APT | | | | |
 | 11  | IPTraf | APT | | | | |
@@ -211,3 +211,4 @@
 | 193 | K3s | Installer | | https://k3s.io | | |
 | 194 | PostgreSQL | APT | | | | |
 | 195 | youtube-dl | binary | latest | https://yt-dl.org/downloads/latest/youtube-dl | | |
+| 196 | Java JRE| APT | | | | |

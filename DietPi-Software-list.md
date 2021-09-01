@@ -50,7 +50,7 @@
 | 32  | ympd | Own build | 1.2.3 | https://github.com/notandy/ympd/releases | | 6.12 | 
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 6.12 |
 | 34  | Subsonic | DEB (self-hosted) | 6.1.6 | http://www.subsonic.org/pages/download.jsp | reinstall | 6.23 |
-| 35  | Logitech Media Server | DEB | latest 8.1 | http://downloads.slimdevices.com/ | | 6.5 |
+| 35  | Logitech Media Server | DEB | latest 8.2 | http://downloads.slimdevices.com/ | | 6.5 |
 | 36  | Squeezelite | DEB (own build) | 1.9.9 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
 | 37  | Shairport Sync | DEB (own build) | 3.3.8 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
 | 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
@@ -92,7 +92,7 @@
 | 74  | InfluxDB | APT (official repo) | | https://repos.influxdata.com/debian/ | | |
 | 75  | LASP | META | | | | |
 | 76  | LAMP | META | | | | |
-| 77  | Grafana | APT (official repo)<br>ARMv6: DEB (official) | ARMv6: 7.5.7 | https://grafana.com/grafana/download | | 6.27 |
+| 77  | Grafana | APT (official repo)<br>ARMv6: DEB (official) | ARMv6: 8.1.2 | https://grafana.com/grafana/download | | 6.27 |
 | 78  | LESP | META | | | | |
 | 79  | LEMP | META | | | | |
 | 80  | Ubooquity | Binary | latest | https://vaemendis.net/ubooquity/static2/download | | |
@@ -113,7 +113,7 @@
 | 95  | vsftpd | APT | | | | |
 | 96  | Samba Server | APT | | | | 6.20 |
 | 97  | OpenVPN | APT | | | | |
-| 98  | HAProxy | Source build | 2.4.0 | https://www.haproxy.org/download/ | reinstall | 6.29 |
+| 98  | HAProxy | Source build | 2.4.3 | https://www.haproxy.org/download/ | reinstall | 6.29 |
 | 99  | emonHub/EmonPi | tarball | | https://github.com/Fourdee/emonhub | | |
 | 100 | PiJuice | APT | | | | |
 | 101 | Logrotate | APT | | | | |

@@ -1,0 +1,1 @@
+- [ ] Deprecated OpenVPN settings in public VPN providers configs, to test once OpenVPN 2.6.x is pushed to Bookworm: #4732

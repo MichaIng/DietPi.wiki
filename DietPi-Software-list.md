@@ -211,4 +211,7 @@
 | 193 | K3s | Installer | | https://k3s.io | | |
 | 194 | PostgreSQL | APT | | | | |
 | 195 | youtube-dl | binary | latest | https://yt-dl.org/downloads/latest/youtube-dl | | |
-| 196 | Java JRE| APT | | | | |
+| 196 | Java JRE | APT | | | | |
+| 197 | Box64 | source build | latest | https://github.com/ptitSeb/box64/releases | | |
+| 198 | File Browser | tarball | latest | https://github.com/filebrowser/filebrowser/releases | | |
+| 199 | Spotifyd | binary | latest | https://github.com/Spotifyd/spotifyd/releases | | |

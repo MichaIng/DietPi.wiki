@@ -1,3 +1,8 @@
+### October 2021 (version 7.7)
+
+* [Milestone v7.7](https://github.com/MichaIng/DietPi/milestone/107) - Open & Closed issues
+* [Release plan](https://github.com/MichaIng/DietPi/issues/4762) covering preparation / beta / release / post-release actions
+
 ### September 2021 (version 7.6)
 
 * [Milestone v7.6](https://github.com/MichaIng/DietPi/milestone/106) - Open & Closed issues

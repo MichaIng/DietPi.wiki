@@ -69,63 +69,30 @@ if (( ${aSOFTWARE_INSTALL_STATE[$software_id]} == 1 )); then
 	# x86_64
 	if (( $G_HW_ARCH == 10 )); then
 
-		INSTALL_URL_ADDRESS='https://builds.cuberite.org/job/Cuberite%20Linux%20x64%20Master/lastSuccessfulBuild/artifact/Cuberite.tar.gz'
+		local url='https://builds.cuberite.org/job/Cuberite%20Linux%20x64%20Master/lastSuccessfulBuild/artifact/Cuberite.tar.gz'
 
 	# 32bit ARM
 	elif (( $G_HW_ARCH == 1 || $G_HW_ARCH == 2 )); then
 
-		INSTALL_URL_ADDRESS='https://builds.cuberite.org/job/Cuberite%20Linux%20raspi-armhf%20Master/lastSuccessfulBuild/artifact/Cuberite.tar.gz'
+		local url='https://builds.cuberite.org/job/Cuberite%20Linux%20raspi-armhf%20Master/lastSuccessfulBuild/artifact/Cuberite.tar.gz'
 
 	fi
 
-	Download_Install "$INSTALL_URL_ADDRESS" $G_FP_DIETPI_USERDATA/cubrite
+	Download_Install "$url" $G_FP_DIETPI_USERDATA/cubrite
 
 	# - Move everything into base directory (cuberite)
-	mv $G_FP_DIETPI_USERDATA/cubrite/Server/* $G_FP_DIETPI_USERDATA/cubrite/
-	rm -R $G_FP_DIETPI_USERDATA/cubrite/Server
+	G_EXEC mv $G_FP_DIETPI_USERDATA/cubrite/Server/* $G_FP_DIETPI_USERDATA/cubrite/
+	G_EXEC rm -R $G_FP_DIETPI_USERDATA/cubrite/Server
 
 fi
 ```
 - `software_id` needs to match the one chosen above.
 - `(( ${aSOFTWARE_INSTALL_STATE[$software_id]} == 1 ))` checks if the software title is marked for install (=1).
 - `Banner_Installing` to print an informational banner.
-- `INSTALL_URL_ADDRESS` is usually used to define a download URL.
 - `G_CHECK_URL "$INSTALL_URL_ADDRESS"` can be used to check if the URL is actually available.
 - `Download_Install "$INSTALL_URL_ADDRESS"` includes the URL check, downloads the resource and automatically installs DPKG packages or extracts archives, based on file type.
 - `DEPS_LIST='<pkg_name1> <pkg_name2> ...'` can be used to have APT packages installed in parallel to the resource download, if required. This has to be defined prior to `Download_Install` call to be handled.
 - See the comments above the `Download_Install()` function declaration for more details.
-
-## Add config code
-#### Related function: `Configure_Software()`
-#### Example:
-```
-software_id=80 # Ubooquity
-if (( ${aSOFTWARE_INSTALL_STATE[$software_id]} == 1 )); then
-
-	Banner_Configuration
-
-	useradd -rM ubooquity -G dietpi -s /usr/sbin/nologin
-
-	mkdir -p $G_FP_DIETPI_USERDATA/ebooks $G_FP_DIETPI_USERDATA/comics
-
-	chmod +x $G_FP_DIETPI_USERDATA/ubooquity/Ubooquity.jar
-	cat << _EOF_ > /etc/systemd/system/ubooquity.service
-[Unit]
-Description=Ubooquity (DietPi)
-After=dietpi-boot.service network.target
-
-[Service]
-User=ubooquity
-WorkingDirectory=$G_FP_DIETPI_USERDATA/ubooquity
-ExecStart=$(command -v java) -jar $G_FP_DIETPI_USERDATA/ubooquity/Ubooquity.jar --headless --remoteadmin --adminport 2038 --libraryport 2039
-
-[Install]
-WantedBy=multi-user.target
-_EOF_
-
-fi
-```
-- Similar to install code but used to create run users, set permission, create systemd units and/or adjust program settings, if required.
 
 ## Add uninstall code
 #### Related function: `Uninstall_Software()`
@@ -136,8 +103,8 @@ if (( ${aSOFTWARE_INSTALL_STATE[$software_id]} == -1 )); then
 
 	Banner_Uninstalling
 	G_AGP subsonic
-	getent passwd subsonic &> /dev/null && userdel -rf subsonic
-	[[ -d /var/subsonic ]] && rm -R /var/subsonic
+	getent passwd subsonic > /dev/null && userdel subsonic
+	[[ -d /var/subsonic ]] && G_EXEC rm -R /var/subsonic
 
 fi
 ```

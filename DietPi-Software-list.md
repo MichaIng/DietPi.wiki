@@ -49,7 +49,6 @@
 | 31  | Kodi | APT | | | | 6.1 |
 | 32  | ympd | Own build | 1.2.3 | https://github.com/notandy/ympd/releases | | 6.12 | 
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 6.12 |
-| 34  | Subsonic | DEB (self-hosted) | 6.1.6 | http://www.subsonic.org/pages/download.jsp | reinstall | 6.23 |
 | 35  | Logitech Media Server | DEB | latest 8.2 | http://downloads.slimdevices.com/ | | 6.5 |
 | 36  | Squeezelite | DEB (own build) | 1.9.9 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
 | 37  | Shairport Sync | DEB (own build) | 3.3.8 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
@@ -114,7 +113,6 @@
 | 96  | Samba Server | APT | | | | 6.20 |
 | 97  | OpenVPN | APT | | | | |
 | 98  | HAProxy | Source build | 2.4.3 | https://www.haproxy.org/download/ | reinstall | 6.29 |
-| 99  | emonHub/EmonPi | tarball | | https://github.com/Fourdee/emonhub | | |
 | 100 | PiJuice | APT | | | | |
 | 101 | Logrotate | APT | | | | |
 | 102 | Rsyslog | APT | | | | |
@@ -214,3 +212,4 @@
 | 197 | Box64 | source build | latest | https://github.com/ptitSeb/box64/releases | | |
 | 198 | File Browser | tarball | latest | https://github.com/filebrowser/filebrowser/releases | | |
 | 199 | Spotifyd | binary | latest | https://github.com/Spotifyd/spotifyd/releases | | |
+| 200 | DietPi-Dashboard | binary | latest | https://github.com/ravenclaw900/DietPi-Dashboard/releases | reinstall | |

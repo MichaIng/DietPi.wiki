@@ -68,7 +68,7 @@
 | 51  | OpenTyrian | Binary (own build) | 2.1 | https://github.com/opentyrian/opentyrian/releases | | |
 | 52  | Cuberite | tarball | latest | | | |
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
-| 54  | phpBB | tarball | 3.3.4 | https://www.phpbb.com/downloads/ | web UI | |
+| 54  | phpBB | tarball | 3.3.5 | https://www.phpbb.com/downloads/ | web UI | |
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | 7z (self-hosted) | 4.7.1 | https://www.sye.dk/sfpg/ | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
@@ -112,7 +112,7 @@
 | 95  | vsftpd | APT | | | | |
 | 96  | Samba Server | APT | | | | 6.20 |
 | 97  | OpenVPN | APT | | | | |
-| 98  | HAProxy | Source build | 2.4.3 | https://www.haproxy.org/download/ | reinstall | 6.29 |
+| 98  | HAProxy | Source build | 2.5.0 | https://www.haproxy.org/download/ | reinstall | 6.29 |
 | 100 | PiJuice | APT | | | | |
 | 101 | Logrotate | APT | | | | |
 | 102 | Rsyslog | APT | | | | |
@@ -169,7 +169,7 @@
 | 154 | Roon Server | tarball | | https://help.roonlabs.com/portal/en/kb/articles/linux-install#Downloads | | 6.12 |
 | 155 | HTPC Manager | Git clone | master2 | https://github.com/HTPC-Manager/HTPC-Manager | | |
 | 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
-| 157 | Home Assistant | pip | | | | 6.27 |
+| 157 | Home Assistant | pip | (Python v3.9.9) | | | 6.27 |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
 | 159 | Allo | dietpi.com archive | 13.2 | | reinstall | 6.29 |
 | 160 | Allo update | dietpi.com archive | 13.2 | | reinstall | 6.29 |

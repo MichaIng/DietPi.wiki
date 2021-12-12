@@ -1,3 +1,8 @@
+### January 2022 (version 8.0)
+
+* [Milestone v8.0](https://github.com/MichaIng/DietPi/milestone/110) - Open & Closed issues
+* [Release plan](https://github.com/MichaIng/DietPi/issues/5059) covering preparation / beta / release / post-release actions
+
 ### December 2021 (version 7.9)
 
 * [Milestone v7.9](https://github.com/MichaIng/DietPi/milestone/109) - Open & Closed issues

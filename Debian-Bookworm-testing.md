@@ -1,1 +1,204 @@
+### Tasks
 - [ ] Deprecated OpenVPN settings in public VPN providers configs, to test once OpenVPN 2.6.x is pushed to Bookworm: https://github.com/MichaIng/DietPi/issues/4732
+
+### Software test matrix
+| ID  | Title | ARMv6 | ARMv7 | ARMv8 | x86_64 |
+|-----|-------|-------|-------|-------|--------|
+| 0   | OpenSSH Client | | | | |
+| 1   | Samba Client | | | | |
+| 2   | Folding@Home | | | | |
+| 3   | MC | | | | |
+| 4   | Vifm | | | | |
+| 5   | ALSA | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
+| 6   | X.Org X server | | | | |
+| 7   | FFmpeg | | | | |
+| 8   | Java JDK | | | | |
+| 9   | Node.js | | | | |
+| 10  | iftop | | | | |
+| 11  | IPTraf | | | | |
+| 12  | Iperf | | | | |
+| 13  | MTR-Tiny | | | | |
+| 14  | nLoad | | | | |
+| 15  | tcpdump | | | | |
+| 16  | Build-Essentials | | | | |
+| 17  | Git | | | | |
+| 18  | Emacs | | | | |
+| 19  | Jed | | | | |
+| 20  | Vim | | | | |
+| 21  | Vim-Tiny | | | | |
+| 22  | QuiteRSS | | | | |
+| 23  | LXDE | | | | |
+| 24  | MATE | | | | |
+| 25  | Xfce | | | | |
+| 26  | GNUstep | | | | |
+| 27  | TasmoAdmin | | | | |
+| 28  | TigerVNC Server | | | | |
+| 29  | XRDP | | | | |
+| 30  | NoMachine | | | | |
+| 31  | Kodi | | | | |
+| 32  | ympd | | | | |
+| 33  | Airsonic | | | | |
+| 35  | Logitech Media Server | | | | |
+| 36  | Squeezelite | | | | |
+| 37  | Shairport Sync | | | | |
+| 38  | FreshRSS | | | | |
+| 39  | ReadyMedia | | | | |
+| 40  | Ampache | | | | |
+| 41  | Emby Server | | | | |
+| 42  | Plex Media Server | | | | |
+| 43  | Murmur | | | | |
+| 44  | Transmission | | | | |
+| 45  | Deluge | | | | |
+| 46  | qBittorrent | | | | |
+| 47  | ownCloud | | | | |
+| 48  | Pydio | | | | |
+| 49  | Gogs | | | | |
+| 50  | Syncthing | | | | |
+| 51  | OpenTyrian | | | | |
+| 52  | Cuberite | | | | |
+| 53  | MineOS | | | | |
+| 54  | phpBB | | | | |
+| 55  | Wordpress | | | | |
+| 56  | Single File PHP Gallery | | | | |
+| 57  | BaiKal | | | | |
+| 58  | OpenBazaar | | | | |
+| 59  | RPi Cam Web Interface | | | | |
+| 60  | hostapd | | | | |
+| 61  | Tor Hotspot | | | | |
+| 62  | Box86 | | | | |
+| 63  | LinuxDash | | | | |
+| 64  | phpSysInfo | | | | |
+| 65  | Netdata | | | | |
+| 66  | RPi-Monitor | | | | |
+| 67  | Firefox | | | | |
+| 68  | Remot3.it | | | | |
+| 69  | RPi.GPIO | | | | |
+| 70  | WiringPi | | | | |
+| 71  | WebIOPi | | | | |
+| 72  | I2C | | | | |
+| 73  | Fail2Ban | | | | |
+| 74  | InfluxDB | | | | |
+| 75  | LASP | | | | |
+| 76  | LAMP | | | | |
+| 77  | Grafana | | | | |
+| 78  | LESP | | | | |
+| 79  | LEMP | | | | |
+| 80  | Ubooquity | | | | |
+| 81  | LLSP | | | | |
+| 82  | LLMP | | | | |
+| 83  | Apache2 | | | | |
+| 84  | Lighttpd | | | | |
+| 85  | Nginx | | | | |
+| 86  | Roon Extension Manager | | | | |
+| 87  | SQLite | | | | |
+| 88  | MariaDB | | | | |
+| 89  | PHP | | | | |
+| 90  | phpMyAdmin | | | | |
+| 91  | Redis | | | | |
+| 92  | Certbot | | | | |
+| 93  | Pi-hole | | | | |
+| 94  | ProFTPD | | | | |
+| 95  | vsftpd | | | | |
+| 96  | Samba Server | | | | |
+| 97  | OpenVPN | | | | |
+| 98  | HAProxy | | | | |
+| 100 | PiJuice | | | | |
+| 101 | Logrotate | | | | |
+| 102 | Rsyslog | | | | |
+| 103 | DietPi-RAMlog | | | | |
+| 104 | Dropbear | | | | |
+| 105 | OpenSSH Server | | | | |
+| 106 | Lidarr | | | | |
+| 107 | rTorrent | | | | |
+| 108 | Amiberry | | | | |
+| 109 | NFS Server | | | | |
+| 110 | NFS Client | | | | |
+| 111 | UrBackup Server | | | | |
+| 112 | DXX-Rebirth | | | | |
+| 113 | Chromium | | | | |
+| 114 | Nextcloud | | | | |
+| 115 | Webmin | | | | |
+| 116 | Medusa | | | | |
+| 117 | PiVPN | | | | |
+| 118 | Mopidy | | | | |
+| 119 | CAVA | | | | |
+| 120 | RealVNC Server | | | | |
+| 121 | Roon Bridge | | | | |
+| 122 | Node-RED | | | | |
+| 123 | Mosquitto | | | | |
+| 124 | NAA Daemon | | | | |
+| 125 | Synapse | | | | |
+| 126 | AdGuard Home | | | | |
+| 127 | Neovim | | | | |
+| 128 | MPD | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
+| 129 | O!MPD | | | | |
+| 130 | Python 3 pip | | | | |
+| 131 | Blynk Server | | | | |
+| 132 | Aria2 | | | | |
+| 133 | YaCy | | | | |
+| 134 | Docker-Compose | | | | |
+| 135 | IceCast | | | | |
+| 136 | MotionEye | | | | |
+| 137 | mjpg-streamer | | | | |
+| 138 | VirtualHere | | | | |
+| 139 | SABnzbd | | | | |
+| 140 | Domoticz | | | | |
+| 141 | Spotify Connect Web | | | | |
+| 143 | Koel | | | | |
+| 144 | Sonarr | | | | |
+| 145 | Radarr | | | | |
+| 146 | Tautulli | | | | |
+| 147 | Jackett | | | | |
+| 148 | myMPD | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
+| 149 | NZBGet | | | | |
+| 150 | Mono | | | | |
+| 151 | Nvidia | | | | |
+| 152 | Avahi-Daemon | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
+| 153 | OctoPrint | | | | |
+| 154 | Roon Server | | | | |
+| 155 | HTPC Manager | | | | |
+| 156 | Steam | | | | |
+| 157 | Home Assistant | | | | |
+| 158 | Minio | | | | |
+| 159 | Allo | | | | |
+| 160 | Allo update | | | | |
+| 161 | FuguHub | | | | |
+| 162 | Docker | | | | |
+| 163 | GMediaRender | | | | |
+| 164 | Nukkit | | | | |
+| 165 | Gitea | | | | |
+| 166 | PI-SPC | | | | |
+| 167 | Raspotify | | | | |
+| 168 | Nextcloud Talk | | | | |
+| 169 | Google AIY | | | | |
+| 170 | UnRAR | | | | |
+| 171 | frp | | | | |
+| 172 | WireGuard | | | | |
+| 173 | LXQt | | | | |
+| 174 | GIMP | | | | |
+| 175 | Xfce4 Power | | | | |
+| 176 | Mycroft AI | | | | |
+| 177 | Firefox Sync Server | | | | |
+| 178 | Jellyfin | | | | |
+| 179 | Komga | | | | |
+| 180 | Bazarr | | | | |
+| 181 | PaperMC | | | | |
+| 182 | Unbound | | | | |
+| 183 | vaultwarden | | | | |
+| 184 | Tor Relay | | | | |
+| 185 | Portainer | | | | |
+| 186 | IPFS Node | | | | |
+| 187 | CUPS | | | | |
+| 188 | Go | | | | |
+| 189 | VSCodium | | | | |
+| 190 | Beets | | | | |
+| 191 | Snapcast Server | | | | |
+| 192 | Snapcast Client | | | | |
+| 193 | K3s | | | | |
+| 194 | PostgreSQL | | | | |
+| 195 | youtube-dl | | | | |
+| 196 | Java JRE | | | | |
+| 197 | Box64 | | | | |
+| 198 | File Browser | | | | |
+| 199 | Spotifyd | | | | |
+| 200 | DietPi-Dashboard | | | | |

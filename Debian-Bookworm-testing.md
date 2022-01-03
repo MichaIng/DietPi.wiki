@@ -105,8 +105,8 @@
 | 100 | PiJuice | | | | |
 | 101 | Logrotate | | | | |
 | 102 | Rsyslog | | | | |
-| 103 | DietPi-RAMlog | | | | |
-| 104 | Dropbear | | | | |
+| 103 | DietPi-RAMlog | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 |
+| 104 | Dropbear | 🈯 2022-01-03 | | | |
 | 105 | OpenSSH Server | | | | |
 | 106 | Lidarr | | | | |
 | 107 | rTorrent | | | | |
@@ -201,4 +201,4 @@
 | 197 | Box64 | | | | |
 | 198 | File Browser | | | | |
 | 199 | Spotifyd | | | | |
-| 200 | DietPi-Dashboard | | | | |
+| 200 | DietPi-Dashboard | 🈯 2022-01-03 | | | |

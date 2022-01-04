@@ -37,7 +37,7 @@
 | 30  | NoMachine | | | | |
 | 31  | Kodi | | | | |
 | 32  | ympd | | | | |
-| 33  | Airsonic | | | | |
+| 33  | Airsonic | 🈯 2022-01-02 | | | |
 | 35  | Logitech Media Server | | | | |
 | 36  | Squeezelite | | | | |
 | 37  | Shairport Sync | | | | |

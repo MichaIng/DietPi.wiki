@@ -156,7 +156,7 @@
 | 152 | Avahi-Daemon | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
 | 153 | OctoPrint | | | | |
 | 154 | Roon Server | | | | |
-| 155 | HTPC Manager | | | | |
+| 155 | HTPC Manager | 🈯 2022-01-04 | | | |
 | 156 | Steam | | | | |
 | 157 | Home Assistant | | | | |
 | 158 | Minio | | | | |

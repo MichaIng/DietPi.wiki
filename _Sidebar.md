@@ -11,6 +11,7 @@
 - [How to create a DietPi image for Raspberry Pi](https://github.com/MichaIng/DietPi/wiki/How-to-create-a-DietPi-image-for-Raspberry-Pi)
 - [How to create a DietPi image for VirtualBox](https://github.com/MichaIng/DietPi/wiki/How-to-create-a-DietPi-image-for-VirtualBox)
 - [How to create a DietPi image for VMware](https://github.com/MichaIng/DietPi/wiki/How-to-create-a-DietPi-image-for-VMware)
+- [How to create a DietPi image for Parallels (macOS)](https://github.com/MichaIng/DietPi/wiki/How-to-create-a-DietPi-image-for-Parallels-Desktop-(macOS))
 - [How to create a DietPi image for x86_64 PCs (BIOS)](https://github.com/MichaIng/DietPi/wiki/How-to-create-a-DietPi-image-for-x86_64-PCs-(BIOS))
 - [How to create a DietPi image for x86_64 PCs (UEFI)](https://github.com/MichaIng/DietPi/wiki/How-to-create-a-DietPi-image-for-x86_64-PCs-(UEFI))
 

@@ -2,7 +2,7 @@
 - [ ] Deprecated OpenVPN settings in public VPN providers configs, to test once OpenVPN 2.6.x is pushed to Bookworm: https://github.com/MichaIng/DietPi/issues/4732
 
 ### Software test matrix
-| ID  | Title | ARMv6 | ARMv7 | ARMv8 | x86_64 |
+| ID  | Title | x86_64 |ARMv6 | ARMv7 | ARMv8 |
 |-----|-------|-------|-------|-------|--------|
 | 0   | OpenSSH Client | | | | |
 | 1   | Samba Client | | | | |
@@ -158,7 +158,7 @@
 | 154 | Roon Server | | | | |
 | 155 | HTPC Manager | 🈯 2022-01-04 | | | |
 | 156 | Steam | | | | |
-| 157 | Home Assistant | | | | |
+| 157 | Home Assistant | | | | 🈯 2022-01-07 |
 | 158 | Minio | | | | |
 | 159 | Allo | | | | |
 | 160 | Allo update | | | | |

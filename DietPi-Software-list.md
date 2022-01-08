@@ -70,7 +70,7 @@
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
 | 54  | phpBB | tarball | 3.3.5 | https://www.phpbb.com/downloads/ | web UI | |
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
-| 56  | Single File PHP Gallery | 7z (self-hosted) | 4.7.1 | https://www.sye.dk/sfpg/ | | |
+| 56  | Single File PHP Gallery | zip (official) | 4.8.1 | https://www.sye.dk/sfpg/ | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
 | 58  | OpenBazaar | Go get | | | | |
 | 59  | RPi Cam Web Interface | tarball | master | https://github.com/silvanmelchior/RPi_Cam_Web_Interface/ | | 6.3 |

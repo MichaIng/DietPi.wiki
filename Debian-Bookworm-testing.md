@@ -9,9 +9,9 @@
 | 2   | Folding@Home | | | | |
 | 3   | MC | | | | |
 | 4   | Vifm | | | | |
-| 5   | ALSA | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
+| 5   | ALSA | 🈯 2022-01-09 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
 | 6   | X.Org X server | | | | |
-| 7   | FFmpeg | | | | |
+| 7   | FFmpeg | 🈯 2022-01-09 | | | |
 | 8   | Java JDK | | | | |
 | 9   | Node.js | 🈯 2022-01-09 | | | |
 | 10  | iftop | | | | |
@@ -37,7 +37,7 @@
 | 30  | NoMachine | | | | |
 | 31  | Kodi | | | | |
 | 32  | ympd | | | | |
-| 33  | Airsonic | 🈯 2022-01-02 | | | |
+| 33  | Airsonic | 🈯 2022-01-09 | | | |
 | 35  | Logitech Media Server | | | | |
 | 36  | Squeezelite | | | | |
 | 37  | Shairport Sync | | | | |

@@ -106,7 +106,7 @@
 | 101 | Logrotate | | | | |
 | 102 | Rsyslog | | | | |
 | 103 | DietPi-RAMlog | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 |
-| 104 | Dropbear | 🈯 2022-01-03 | | | |
+| 104 | Dropbear | 🈯 2022-01-09 | | | |
 | 105 | OpenSSH Server | | | | |
 | 106 | Lidarr | | | | |
 | 107 | rTorrent | | | | |
@@ -162,7 +162,7 @@
 | 158 | Minio | | | | |
 | 159 | Allo | | | | |
 | 160 | Allo update | | | | |
-| 161 | FuguHub | | | | |
+| 161 | FuguHub | 🈯 2022-01-09 | | | |
 | 162 | Docker | | | | |
 | 163 | GMediaRender | | | | |
 | 164 | Nukkit | | | | |

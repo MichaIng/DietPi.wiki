@@ -2,7 +2,7 @@
 - [ ] Deprecated OpenVPN settings in public VPN providers configs, to test once OpenVPN 2.6.x is pushed to Bookworm: https://github.com/MichaIng/DietPi/issues/4732
 
 ### Software test matrix
-| ID  | Title | x86_64 |ARMv6 | ARMv7 | ARMv8 |
+| ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 |
 |-----|-------|-------|-------|-------|--------|
 | 0   | OpenSSH Client | | | | |
 | 1   | Samba Client | | | | |
@@ -13,15 +13,15 @@
 | 6   | X.Org X server | | | | |
 | 7   | FFmpeg | 🈯 2022-01-09 | | | |
 | 8   | Java JDK | | | | |
-| 9   | Node.js | 🈯 2022-01-09 | | | |
+| 9   | Node.js | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
 | 10  | iftop | | | | |
 | 11  | IPTraf | | | | |
 | 12  | Iperf | | | | |
 | 13  | MTR-Tiny | | | | |
 | 14  | nLoad | | | | |
 | 15  | tcpdump | | | | |
-| 16  | Build-Essentials | | | | |
-| 17  | Git | 🈯 2022-01-04 | | | |
+| 16  | Build-Essentials | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
+| 17  | Git | 🈯 2022-01-04 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
 | 18  | Emacs | | | | |
 | 19  | Jed | | | | |
 | 20  | Vim | | | | |
@@ -56,7 +56,7 @@
 | 50  | Syncthing | | | | |
 | 51  | OpenTyrian | | | | |
 | 52  | Cuberite | | | | |
-| 53  | MineOS | | | | |
+| 53  | MineOS | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
 | 54  | phpBB | | | | |
 | 55  | Wordpress | | | | |
 | 56  | Single File PHP Gallery | | | | |
@@ -91,10 +91,10 @@
 | 85  | Nginx | 🈯 2022-01-04 | | | |
 | 86  | Roon Extension Manager | | | | |
 | 87  | SQLite | 🈯 2022-01-04 | | | |
-| 88  | MariaDB | | | | |
+| 88  | MariaDB | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | |
 | 89  | PHP | 🈯 2022-01-04 | | | |
 | 90  | phpMyAdmin | | | | |
-| 91  | Redis | | | | |
+| 91  | Redis | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | |
 | 92  | Certbot | | | | |
 | 93  | Pi-hole | 🈯 2022-01-04 | | | |
 | 94  | ProFTPD | | | | |
@@ -107,7 +107,7 @@
 | 102 | Rsyslog | | | | |
 | 103 | DietPi-RAMlog | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 |
 | 104 | Dropbear | 🈯 2022-01-09 | | | |
-| 105 | OpenSSH Server | | | | |
+| 105 | OpenSSH Server | 🈯 2022-01-21 | | | |
 | 106 | Lidarr | | | | |
 | 107 | rTorrent | | | | |
 | 108 | Amiberry | | | | |
@@ -115,8 +115,8 @@
 | 110 | NFS Client | | | | |
 | 111 | UrBackup Server | | | | |
 | 112 | DXX-Rebirth | | | | |
-| 113 | Chromium | | | | |
-| 114 | Nextcloud | | | | |
+| 113 | Chromium | 🈯 2022-01-21 | 🈯 2022-01-21 | | |
+| 114 | Nextcloud | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
 | 115 | Webmin | | | | |
 | 116 | Medusa | | | | |
 | 117 | PiVPN | | | | |

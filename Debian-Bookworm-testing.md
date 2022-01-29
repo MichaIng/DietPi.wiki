@@ -43,7 +43,7 @@
 | 37  | Shairport Sync | | | | |
 | 38  | FreshRSS | | | | |
 | 39  | ReadyMedia | | | | |
-| 40  | Ampache | | | | |
+| 40  | Ampache | 🈯 2022-01-29 | | | |
 | 41  | Emby Server | | | | |
 | 42  | Plex Media Server | | | | |
 | 43  | Murmur | | | | |

@@ -168,7 +168,7 @@
 | 164 | Nukkit | | | | |
 | 165 | Gitea | | | | |
 | 166 | PI-SPC | | | | |
-| 167 | Raspotify | | | | |
+| 167 | Raspotify | 🈯 2022-02-03 | | | |
 | 168 | Nextcloud Talk | | | | |
 | 169 | Google AIY | | | | |
 | 170 | UnRAR | | | | |

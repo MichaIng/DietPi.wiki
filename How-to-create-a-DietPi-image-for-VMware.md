@@ -50,9 +50,9 @@
 - Login as root:dietpi
 - apt update; apt install -y ca-certificates curl dropbear
 - Connect via SSH (IP: `ip a`) for easier copy&paste etc.
-```
-bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"
-```
+  ```sh
+  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh')"
+  ```
 - Git branch: `master`
 - Enter your name to be shown as image creator within DietPi banner credits.
 - Enter `Debian mini.iso` as this was our base image above.

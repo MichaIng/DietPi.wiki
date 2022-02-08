@@ -2,12 +2,12 @@
 - Download the latest VMware player: https://www.vmware.com/products/workstation-player.html
 
 ### Download base image
-- Debian netboot/mini.iso: https://deb.debian.org/debian/dists/buster/main/installer-amd64/current/images/netboot/mini.iso
+- Debian netboot/mini.iso: https://deb.debian.org/debian/dists/bullseye/main/installer-amd64/current/images/netboot/mini.iso
 
 ### Create and prepare the VM from VMware GUI
 - `Create a New Virtual Machine` > `Installer disc image file (iso)` > select the just downloaded `mini.iso` > `Next`
 - Guest operating system: `Linux` > Version: `Debian 10.x 64-bit` > `Next`
-- Name: `DietPi_VMware-x86_64-Buster` > `Next`
+- Name: `DietPi_VMware-x86_64-Bullseye` > `Next`
 - Maximum disk size (GB): `8` > `Store virtual disk as a single file` > `Next`
 - `Customize Hardware`:
   - Memory: `1024 MB`
@@ -28,7 +28,7 @@
 - Hostname: `DietPi`
 - Domain name: `<leave empty>`
 - APT mirror: Just use one near to your location or `deb.debian.org`. It will be overwritten anyway by DietPi-PREP, as actually most other settings as well 😉.
-- Debian version to install: `buster - stable`
+- Debian version to install: `bullseye - stable`
 - `Download installer components`: **De**select everything > `Continue`
 - `Set up users` > Enable shadow passwords? `Yes` > Allow root login? `Yes` > Root password: `dietpi`
 - Create a normal user account now? **`No`**
@@ -48,7 +48,7 @@
 
 ### DietPi-PREP
 - Login as root:dietpi
-- apt update; apt install -y ca-certificates curl dropbear-run
+- apt update; apt install -y ca-certificates curl dropbear
 - Connect via SSH (IP: `ip a`) for easier copy&paste etc.
 ```
 bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"
@@ -58,12 +58,12 @@ bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/P
 - Enter `Debian mini.iso` as this was our base image above.
 - Device: `20 : x86_64 Virtual Machine`
 - **De**select WiFi functionality for VMs as they virtualise Ethernet adapters for network only.
-- Distro version: `5: Buster`
+- Distro version: `6: Bullseye`
 - `shutdown now`
 
 ### Image export and packaging
 - Mount virtual drive (vmdk) to another VM or machine, use `zerofree -v /dev/sdx1` to reduce final image size. In case: `apt -y install zerofree`
-- Compact the image size e.g. with `vmware-vdiskmanager.exe -k /path/to/DietPi_VMware-x86_64-Buster.vmdk`, part of [VMware Virtual Disk Development Kit (VDDK)](https://code.vmware.com/web/sdk/6.7/vddk).
+- Compact the image size e.g. with `vmware-vdiskmanager.exe -k /path/to/DietPi_VMware-x86_64-Bullseye.vmdk`, part of [VMware Virtual Disk Development Kit (VDDK)](https://code.vmware.com/web/sdk/6.7/vddk).
   - Compacting the image from VMware player (Select VM > `Edit virtual machine settings` > `Hard Disk` > `Defragment` > `Compact`) should do the same but did not work until the most recent VMware version.
 - Remove all files but the `.vmdk` and `.vmx`.
 - Edit the `.vmx` to lower the hardware revision to `virtualhw.version = "10"` to make it compatible with older VMware/ESXi versions: https://github.com/MichaIng/DietPi/issues/3637

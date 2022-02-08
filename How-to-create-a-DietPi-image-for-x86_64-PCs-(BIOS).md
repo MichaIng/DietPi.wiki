@@ -1,5 +1,5 @@
 ### Download base image
-- Debian netboot/mini.iso: https://deb.debian.org/debian/dists/buster/main/installer-amd64/current/images/netboot/mini.iso
+- Debian netboot/mini.iso: https://deb.debian.org/debian/dists/bullseye/main/installer-amd64/current/images/netboot/mini.iso
 
 ### Flash and boot
 - Flash the image onto a USB flash drive, using e.g. [Rufus](https://rufus.ie/) or [Etcher](https://www.balena.io/etcher/).
@@ -28,7 +28,7 @@
   - Debian archive mirror country: just use your country or use `United Kingdom`. It will be overwritten anyway by DietPi-PREP, as actually most other settings as well 😉.
   - Debian archive mirror: just use one near to your location or `deb.debian.org`. It will be overwritten anyway by DietPi-PREP, as actually most other settings as well 😉.
   - HTTP proxy information: in case select your proxy server or leave it empty if there is no proxy server.
-  - Debian version to install: `buster - stable`
+  - Debian version to install: `bullseye - stable`
 - `Download installer components`
   - **de**select everything > `Continue`
 - `Set up users and passwords`
@@ -83,22 +83,22 @@
 - In case you need to configure the network first:
   - Ethernet: https://wiki.debian.org/NetworkConfiguration#Using_DHCP_to_automatically_configure_the_interface
   - WiFi: https://wiki.debian.org/WiFi/HowToUse#WPA-PSK_and_WPA2-PSK
-- `apt update && apt install -y ca-certificates curl dropbear-run`
+- `apt update && apt install -y ca-certificates curl dropbear`
 - Connect via SSH (IP: `ip a`) for easier copy&paste etc.
-```
-bash -c "$(curl -sSL https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"
-```
+  ```sh
+  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh')"
+  ```
 - Git branch: `master`
 - Enter your name to be shown as image creator within DietPi banner credits.
 - Enter `Debian mini.iso` as this was our base image above.
 - Device: `21 : x86_64 Native PC`
 - Select WLAN functionality, to be most compatible.
-- Distro version: `5: Buster`
+- Distro version: `6: Bullseye`
 - `shutdown now`
 
 ### Image file creation and packaging
 - Either plug the drive into another DietPi system or boot DietPi from another USB drive.
 - Run [DietPi-Imager](https://github.com/MichaIng/DietPi/blob/master/.meta/dietpi-imager)
-```
-bash -c "$(curl -sSL https://raw.githubusercontent.com/MichaIng/DietPi/master/.meta/dietpi-imager)"
-```
+  ```sh
+  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/.meta/dietpi-imager')"
+  ```

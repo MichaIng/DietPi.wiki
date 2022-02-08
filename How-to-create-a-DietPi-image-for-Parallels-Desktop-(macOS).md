@@ -2,7 +2,7 @@
 - Install the latest Parallels Desktop: https://www.parallels.com/de/products/desktop/
 
 ### Download base image
-- Debian netinst.iso: https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-11.2.0-amd64-netinst.iso
+- Debian netinst.iso: https://deb.debian.org/debian/dists/bullseye/main/installer-amd64/current/images/netboot/mini.iso
 
 ### Create and prepare the VM from Parallels Desktop GUI
  1. Start the Installation Assistant of Parallels: E.g. press `+` in Parallels Control Center
@@ -47,18 +47,18 @@
 
 ### DietPi-PREP
 - Login as root:dietpi
-- apt update
-- apt install -y ca-certificates curl dropbear-run
+- `apt update`
+- `apt install -y ca-certificates curl dropbear`
 - Connect via SSH (IP: `ip a`) for easier copy&paste etc.
-```
-bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"
-```
+  ```sh
+  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh')"
+  ```
 - Git branch: `master`
 - Enter your name to be shown as image creator within DietPi banner credits.
 - Enter `Debian` as this was our base image above.
 - Device: `20 : x86_64 Virtual Machine`
 - **De**select WiFi functionality for VMs as they virtualise Ethernet adapters for network only.
-- Distro version: `5: Buster`
+- Distro version: `6: Bullseye`
 - `shutdown now`
 
 ### Image export and packaging

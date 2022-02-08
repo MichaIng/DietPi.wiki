@@ -55,11 +55,11 @@
 
 ### DietPi-PREP
 - Login as root:dietpi
-- `apt update; apt install -y ca-certificates curl dropbear-run`
+- `apt update; apt install -y ca-certificates curl dropbear`
 - Connect via SSH (IP: `ip a`) for easier copy&paste etc.
-```
-bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"
-```
+  ```sh
+  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh')"
+  ```
 - Git branch: `master`
 - Enter your name to be shown as image creator within DietPi banner credits.
 - Enter `Debian mini.iso` as this was our base image above.
@@ -71,7 +71,7 @@ bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/P
 ### Image export and packaging
 - Mount virtual drive (vdi) to another Linux system or virtual machine, use `zerofree -v /dev/sdx1` to reduce the final image size. In case: `apt -y install zerofree`
 - To reduce the actual image file size as well (which does not affect the exported appliance/download size), run:
-  ```
+  ```bat
   VBoxManage modifyhd --compact "[drive]:\[path_to_image_file]\DietPi_VirtualBox-x86_64-Bullseye.vdi"
   ```
 - Additionally might want to remove your default Bridged Network host adapter. For this, close VirtualBox, open `DietPi_VirtualBox-x86_64-Bullseye.vbox` (and remove `DietPi_VirtualBox-x86_64-Bullseye.vbox-prev` and `Logs`) and change the similar line to `<BridgedInterface name="eth0"/>`. As there is no way to keep the bridged networking setting without saving a certain interface name as well, and `eth0` is at least the most general one that will fit for most Linux hosts. All others will face an error message and the option to adjust the interface to an available one. No bid deal, no better way to handle this. After editing the files, you MUST NOT open the VMs settings any more, otherwise it will insert your available interface again. Directly open the top menu to export the appliance first.

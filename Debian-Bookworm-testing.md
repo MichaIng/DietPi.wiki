@@ -89,7 +89,7 @@
 | 83  | Apache2 | 🈯 2022-01-04 | | | |
 | 84  | Lighttpd | 🈯 2022-01-04 | | | |
 | 85  | Nginx | 🈯 2022-01-04 | | | |
-| 86  | Roon Extension Manager | | | | |
+| 86  | Roon Extension Manager | 🈯 2022-02-09 | **not supported** | | |
 | 87  | SQLite | 🈯 2022-01-04 | | | |
 | 88  | MariaDB | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | |
 | 89  | PHP | 🈯 2022-01-04 | | | |
@@ -123,7 +123,7 @@
 | 118 | Mopidy | | | | |
 | 119 | CAVA | | | | |
 | 120 | RealVNC Server | | | | |
-| 121 | Roon Bridge | | | | |
+| 121 | Roon Bridge | | **not supported** | | |
 | 122 | Node-RED | | | | |
 | 123 | Mosquitto | | | | |
 | 124 | NAA Daemon | | | | |
@@ -155,7 +155,7 @@
 | 151 | Nvidia | | | | |
 | 152 | Avahi-Daemon | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
 | 153 | OctoPrint | | | | |
-| 154 | Roon Server | | | | |
+| 154 | Roon Server | 🈯 2022-02-09 | **not supported** | **not supported** | **not supported** |
 | 155 | HTPC Manager | 🈯 2022-01-04 | | | |
 | 156 | Steam | | | | |
 | 157 | Home Assistant | | | | 🈯 2022-01-07 |

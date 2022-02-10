@@ -123,7 +123,7 @@
 | 118 | Mopidy | | | | |
 | 119 | CAVA | | | | |
 | 120 | RealVNC Server | | | | |
-| 121 | Roon Bridge | | **not supported** | | |
+| 121 | Roon Bridge | 🈯 2022-02-09 | **not supported** | | |
 | 122 | Node-RED | | | | |
 | 123 | Mosquitto | | | | |
 | 124 | NAA Daemon | | | | |

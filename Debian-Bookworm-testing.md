@@ -136,7 +136,7 @@
 | 131 | Blynk Server | 🈯 2022-01-09 | | | |
 | 132 | Aria2 | | | | |
 | 133 | YaCy | | | | |
-| 134 | Docker-Compose | | | | |
+| 134 | Docker-Compose | 🈯 2022-02-10 | | | |
 | 135 | IceCast | | | | |
 | 136 | MotionEye | | | | |
 | 137 | mjpg-streamer | | | | |
@@ -163,7 +163,7 @@
 | 159 | Allo | | | | |
 | 160 | Allo update | | | | |
 | 161 | FuguHub | 🈯 2022-01-09 | | | |
-| 162 | Docker | | | | |
+| 162 | Docker | 🈯 2022-02-10 | | | |
 | 163 | GMediaRender | | | | |
 | 164 | Nukkit | | | | |
 | 165 | Gitea | | | | |

@@ -144,6 +144,7 @@
 | 139 | SABnzbd | | | | |
 | 140 | Domoticz | | | | |
 | 141 | Spotify Connect Web | | | | |
+| 142 | MicroK8s | 🈯 2022-02-11 | | | |
 | 143 | Koel | | | | |
 | 144 | Sonarr | | | | |
 | 145 | Radarr | | | | |

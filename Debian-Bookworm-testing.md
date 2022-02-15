@@ -180,7 +180,7 @@
 | 175 | Xfce4 Power | | | | |
 | 176 | Mycroft AI | | | | |
 | 177 | Firefox Sync Server | | | | |
-| 178 | Jellyfin | | | | |
+| 178 | Jellyfin | 🈯 2022-02-15 | | | |
 | 179 | Komga | | | | |
 | 180 | Bazarr | | | | |
 | 181 | PaperMC | | | | |

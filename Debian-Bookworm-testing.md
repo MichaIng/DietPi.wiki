@@ -1,5 +1,7 @@
 ### Tasks
 - [ ] Deprecated OpenVPN settings in public VPN providers configs, to test once OpenVPN 2.6.x is pushed to Bookworm: https://github.com/MichaIng/DietPi/issues/4732
+- [ ] Add DietPi Ed25519 SSH host keys, probably ECDSA when there is a Debian version with `curl` < `libssh2` supporting it but not Ed25519
+- [ ] `crda` package currently missing, likely a temporary state, but needs to be monitored: https://tracker.debian.org/pkg/crda
 
 ### Software test matrix
 | ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 |

@@ -155,7 +155,7 @@
 | 139 | SABnzbd | tarball | master | https://github.com/sabnzbd/sabnzbd/releases | | 6.23 |
 | 140 | Domoticz | tarball | stable | https://www.domoticz.com/downloads/ | | |
 | 141 | Spotify Connect Web | tarball | Alpha 0.0.4 | https://github.com/Fornoth/spotify-connect-web/releases | | | 
-| 142 | MicroK8s | | | | | | 
+| 142 | MicroK8s | | | https://microk8s.io/ | | | 
 | 143 | Koel | tarball  | latest | https://github.com/phanan/koel/releases | | 6.12 |
 | 144 | Sonarr | APT (official)<br>ARMv8: tarball (official) | | http://apt.sonarr.tv/dists/develop/<br>http://download.sonarr.tv/v2/develop/mono/ | | 6.18 |
 | 145 | Radarr | tarball | latest | https://api.github.com/repos/Radarr/Radarr/releases/latest | web UI updater | 3.34 |

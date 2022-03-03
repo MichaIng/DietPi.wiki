@@ -165,8 +165,8 @@
 | 156 | Steam | | | | |
 | 157 | Home Assistant | | | | 🈯 2022-01-07 |
 | 158 | Minio | | | | |
-| 159 | Allo | | | | |
-| 160 | Allo update | | | | |
+| 159 | Allo GUI full | 🈴 2022-03-03<br>PHP8.0 related errors | | | |
+| 160 | Allo GUI | 🈴 2022-03-03<br>PHP8.0 related errors | | | |
 | 161 | FuguHub | 🈯 2022-01-09 | | | |
 | 162 | Docker | 🈯 2022-02-10 | | | |
 | 163 | GMediaRender | | | | |

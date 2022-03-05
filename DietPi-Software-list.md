@@ -155,7 +155,7 @@
 | 139 | SABnzbd | tarball | master | https://github.com/sabnzbd/sabnzbd/releases | | 6.23 |
 | 140 | Domoticz | tarball | stable | https://www.domoticz.com/downloads/ | | |
 | 141 | Spotify Connect Web | tarball | Alpha 0.0.4 | https://github.com/Fornoth/spotify-connect-web/releases | | | 
-| 142 | MicroK8s | | | https://microk8s.io/ | | | 
+| 142 | MicroK8s | snap | latest | https://microk8s.io/ | | | 
 | 143 | Koel | tarball  | latest | https://github.com/phanan/koel/releases | | 6.12 |
 | 144 | Sonarr | APT (official)<br>ARMv8: tarball (official) | | http://apt.sonarr.tv/dists/develop/<br>http://download.sonarr.tv/v2/develop/mono/ | | 6.18 |
 | 145 | Radarr | tarball | latest | https://api.github.com/repos/Radarr/Radarr/releases/latest | web UI updater | 3.34 |
@@ -172,8 +172,8 @@
 | 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
 | 157 | Home Assistant | pip | (Python v3.9.10) | | | 6.27 |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
-| 159 | Allo | dietpi.com archive | 13.2 | | reinstall | 6.29 |
-| 160 | Allo update | dietpi.com archive | 13.2 | | reinstall | 6.29 |
+| 159 | Allo GUI full | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | 14.0 | | reinstall | 8.2 |
+| 160 | Allo GUI | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | 14.0 | | reinstall | 8.2 |
 | 161 | FuguHub | Installer | | https://fuguhub.com/download.lsp | | |
 | 162 | Docker | Installer > APT (official) | | https://download.docker.com/linux/debian/dists/ | |  |
 | 163 | GMediaRender | Own build | 0.0.8 | https://github.com/hzeller/gmrender-resurrect/releases | | 6.27 |

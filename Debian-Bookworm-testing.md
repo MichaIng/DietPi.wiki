@@ -8,13 +8,13 @@
 ### Software test matrix
 | ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 |
 |-----|-------|-------|-------|-------|--------|
-| 0   | OpenSSH Client | | | | |
-| 1   | Samba Client | | | | |
+| 0   | OpenSSH Client | 🈯 2022-03-26 | | | |
+| 1   | Samba Client | 🈯 2022-03-26 | | | |
 | 2   | Folding@Home | | | | |
 | 3   | MC | | | | |
 | 4   | Vifm | | | | |
 | 5   | ALSA | 🈯 2022-01-09 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
-| 6   | X.Org X server | | | | |
+| 6   | X.Org X server | 🈯 2022-03-26 | | | |
 | 7   | FFmpeg | 🈯 2022-01-09 | | | |
 | 8   | Java JDK | | | | |
 | 9   | Node.js | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
@@ -35,7 +35,7 @@
 | 24  | MATE | | | | |
 | 25  | Xfce | | | | |
 | 26  | GNUstep | | | | |
-| 27  | TasmoAdmin | | | | |
+| 27  | TasmoAdmin | 🈯 2022-03-26 | | | |
 | 28  | TigerVNC Server | | | | |
 | 29  | XRDP | | | | |
 | 30  | NoMachine | | | | |
@@ -83,13 +83,13 @@
 | 73  | Fail2Ban | | | | |
 | 74  | InfluxDB | | | | |
 | 75  | LASP | 🈯 2022-01-04 | | | |
-| 76  | LAMP | | | | |
+| 76  | LAMP | 🈯 2022-03-26 | | | |
 | 77  | Grafana | | | | |
 | 78  | LESP | 🈯 2022-01-04 | | | |
-| 79  | LEMP | | | | |
+| 79  | LEMP | 🈯 2022-03-26 | | | |
 | 80  | Ubooquity | | | | |
 | 81  | LLSP | 🈯 2022-01-04 | | | |
-| 82  | LLMP | | | | |
+| 82  | LLMP | 🈯 2022-03-26 | | | |
 | 83  | Apache2 | 🈯 2022-01-04 | | | |
 | 84  | Lighttpd | 🈯 2022-01-04 | | | |
 | 85  | Nginx | 🈯 2022-01-04 | | | |
@@ -103,7 +103,7 @@
 | 93  | Pi-hole | 🈯 2022-01-04 | | | |
 | 94  | ProFTPD | | | | |
 | 95  | vsftpd | | | | |
-| 96  | Samba Server | | | | |
+| 96  | Samba Server | 🈯 2022-03-26 | | | |
 | 97  | OpenVPN | | | | |
 | 98  | HAProxy | | | | |
 | 100 | PiJuice | | | | |
@@ -115,8 +115,8 @@
 | 106 | Lidarr | | | | |
 | 107 | rTorrent | | | | |
 | 108 | Amiberry | | | | |
-| 109 | NFS Server | | | | |
-| 110 | NFS Client | | | | |
+| 109 | NFS Server | 🈯 2022-03-26 | | | |
+| 110 | NFS Client | 🈯 2022-03-26 | | | |
 | 111 | UrBackup Server | | | | |
 | 112 | DXX-Rebirth | | | | |
 | 113 | Chromium | 🈯 2022-01-21 | 🈯 2022-01-21 | | |
@@ -136,13 +136,13 @@
 | 127 | Neovim | | | | |
 | 128 | MPD | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
 | 129 | O!MPD | | | | |
-| 130 | Python 3 | 🈯 2022-01-09 | | | |
+| 130 | Python 3 | 🈯 2022-03-26 | | | |
 | 131 | Blynk Server | 🈯 2022-01-09 | | | |
 | 132 | Aria2 | | | | |
 | 133 | YaCy | | | | |
 | 134 | Docker-Compose | 🈯 2022-02-10 | | | |
 | 135 | IceCast | | | | |
-| 136 | MotionEye | | | | |
+| 136 | motionEye | 🈯 2022-03-26 | | | |
 | 137 | mjpg-streamer | | | | |
 | 138 | VirtualHere | | | | |
 | 139 | SABnzbd | | | | |
@@ -164,7 +164,7 @@
 | 155 | HTPC Manager | 🈯 2022-01-04 | | | |
 | 156 | Steam | | | | |
 | 157 | Home Assistant | | | | 🈯 2022-01-07 |
-| 158 | Minio | | | | |
+| 158 | MinIO | | | | |
 | 159 | Allo GUI full | 🈯 2022-03-05 | | | |
 | 160 | Allo GUI | 🈯 2022-03-05 | | | |
 | 161 | FuguHub | 🈯 2022-01-09 | | | |

@@ -49,6 +49,7 @@
 | 31  | Kodi | APT | | | | 6.1 |
 | 32  | ympd | Own build | 1.2.3 | https://github.com/notandy/ympd/releases | | 6.12 | 
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 8.0 |
+| 34  | PHP Composer | Binary | latest | https://getcomposer.org/composer-stable.phar | | |
 | 35  | Logitech Media Server | DEB | latest 8.2 | http://downloads.slimdevices.com/ | | 6.5 |
 | 36  | Squeezelite | DEB (own build) | 1.9.9 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
 | 37  | Shairport Sync | DEB (own build) | 3.3.8 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 

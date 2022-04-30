@@ -73,7 +73,6 @@
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | zip (official) | 4.8.1 | https://www.sye.dk/sfpg/ | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
-| 58  | OpenBazaar | Go get | | | | |
 | 59  | RPi Cam Web Interface | tarball | master | https://github.com/silvanmelchior/RPi_Cam_Web_Interface/ | | 6.3 |
 | 60  | hostapd | APT | | | | |
 | 61  | Tor Hotspot | APT | | | | |

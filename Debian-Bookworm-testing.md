@@ -66,7 +66,6 @@
 | 55  | Wordpress | | | | |
 | 56  | Single File PHP Gallery | | | | |
 | 57  | BaiKal | | | | |
-| 58  | OpenBazaar | 🈯 2022-01-30 | | | |
 | 59  | RPi Cam Web Interface | | | | |
 | 60  | hostapd | | | | |
 | 61  | Tor Hotspot | | | | |
@@ -158,7 +157,7 @@
 | 148 | myMPD | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
 | 149 | NZBGet | | | | |
 | 150 | Mono | | | | |
-| 151 | Nvidia | | | | |
+| 151 | Prowlarr | | | | |
 | 152 | Avahi-Daemon | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
 | 153 | OctoPrint | | | | |
 | 154 | Roon Server | 🈯 2022-02-09 | **not supported** | **not supported** | **not supported** |

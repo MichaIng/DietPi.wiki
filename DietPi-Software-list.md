@@ -164,7 +164,7 @@
 | 148 | myMPD | Installer | master | https://github.com/jcorporation/myMPD | | 6.25 |
 | 149 | NZBGet | Installer | | https://nzbget.net/download/nzbget-latest-bin-linux.run | | 6.12 |
 | 150 | Mono | APT (official repo) | | https://download.mono-project.com/repo/debian/ | | |
-| 151 | Nvidia | APT | | | | |
+| 151 | Prowlarr | tarball | latest | https://api.github.com/repos/Prowlarr/Prowlarr/releases | web UI updater | |
 | 152 | Avahi-Daemon | APT | | | | |
 | 153 | OctoPrint | pip | | | | 6.34 |
 | 154 | Roon Server | tarball | | https://help.roonlabs.com/portal/en/kb/articles/linux-install#Downloads | | 6.12 |

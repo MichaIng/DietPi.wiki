@@ -86,7 +86,7 @@
 - `apt update && apt install -y ca-certificates curl dropbear`
 - Connect via SSH (IP: `ip a`) for easier copy&paste etc.
   ```sh
-  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh')"
+  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/.build/images/dietpi-installer')"
   ```
 - Git branch: `master`
 - Enter your name to be shown as image creator within DietPi banner credits.
@@ -98,7 +98,7 @@
 
 ### Image file creation and packaging
 - Either plug the drive into another DietPi system or boot DietPi from another USB drive.
-- Run [DietPi-Imager](https://github.com/MichaIng/DietPi/blob/master/.meta/dietpi-imager)
+- Run [DietPi-Imager](https://raw.githubusercontent.com/MichaIng/DietPi/master/.build/images/dietpi-imager)
   ```sh
-  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/.meta/dietpi-imager')"
+  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/.build/images/dietpi-imager')"
   ```

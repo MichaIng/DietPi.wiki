@@ -58,7 +58,7 @@
 - `apt update; apt install -y ca-certificates curl dropbear`
 - Connect via SSH (IP: `ip a`) for easier copy&paste etc.
   ```sh
-  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh')"
+  bash -c "$(curl -sSfL 'https://raw.githubusercontent.com/MichaIng/DietPi/master/.build/images/dietpi-installer')"
   ```
 - Git branch: `master`
 - Enter your name to be shown as image creator within DietPi banner credits.

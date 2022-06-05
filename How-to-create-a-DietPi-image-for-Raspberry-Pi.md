@@ -10,7 +10,7 @@
 - The default hostname is `raspberrypi` which you can usually use to get the local IP for SSH: `ping raspberrypi`
 
 ### DietPi-PREP
-- `sudo bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/PREP_SYSTEM_FOR_DIETPI.sh)"`
+- `sudo bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/.build/images/dietpi-installer)"`
 - Git branch: `master`
 - Enter your name
 - Pre-image name: `Raspbian Lite`
@@ -21,7 +21,7 @@
 
 ### Image creation
 - Plug the SD card into an external Linux system.
-- Run [DietPi-Imager](https://github.com/MichaIng/DietPi/blob/master/.meta/dietpi-imager)
+- Run [DietPi-Imager](https://github.com/MichaIng/DietPi/blob/master/.build/images/dietpi-imager)
 ```
-bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/.meta/dietpi-imager)"
+bash -c "$(curl -sSfL https://raw.githubusercontent.com/MichaIng/DietPi/master/.build/images/dietpi-imager)"
 ```

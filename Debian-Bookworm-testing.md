@@ -209,5 +209,5 @@
 | 198 | File Browser | | | | |
 | 199 | Spotifyd | | | | |
 | 200 | DietPi-Dashboard | 🈯 2022-01-03 | | | |
-| 201  | ZeroTier | | | | |
-| 202  | Rclone | | | | |
+| 201 | ZeroTier | | | | |
+| 202 | Rclone | | | | |

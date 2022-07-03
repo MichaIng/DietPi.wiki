@@ -66,6 +66,7 @@
 | 55  | Wordpress | | | | |
 | 56  | Single File PHP Gallery | | | | |
 | 57  | BaiKal | | | | |
+| 58  | Tailscale | | | | |
 | 59  | RPi Cam Web Interface | | | | |
 | 60  | hostapd | | | | |
 | 61  | Tor Hotspot | | | | |
@@ -106,6 +107,7 @@
 | 96  | Samba Server | 🈯 2022-03-26 | | | |
 | 97  | OpenVPN | | | | |
 | 98  | HAProxy | | | | |
+| 99  | Prometheus Node Exporter | | | | |
 | 100 | PiJuice | | | | |
 | 101 | Logrotate | | | | |
 | 102 | Rsyslog | | | | |
@@ -207,3 +209,5 @@
 | 198 | File Browser | | | | |
 | 199 | Spotifyd | | | | |
 | 200 | DietPi-Dashboard | 🈯 2022-01-03 | | | |
+| 201  | ZeroTier | | | | |
+| 202  | Rclone | | | | |

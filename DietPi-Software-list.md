@@ -73,6 +73,7 @@
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | zip (official) | 4.8.1 | https://www.sye.dk/sfpg/ | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
+| 58  | Tailscale | APT (official) | | | | |
 | 59  | RPi Cam Web Interface | tarball | master | https://github.com/silvanmelchior/RPi_Cam_Web_Interface/ | | 6.3 |
 | 60  | hostapd | APT | | | | |
 | 61  | Tor Hotspot | APT | | | | |
@@ -113,6 +114,7 @@
 | 96  | Samba Server | APT | | | | 6.20 |
 | 97  | OpenVPN | APT | | | | |
 | 98  | HAProxy | Source build | 2.5.1 | https://www.haproxy.org/download/ | reinstall | 6.29 |
+| 99  | Prometheus Node Exporter | tarball | latest | https://api.github.com/repos/prometheus/node_exporter/releases/latest | | |
 | 100 | PiJuice | APT | | | | |
 | 101 | Logrotate | APT | | | | |
 | 102 | Rsyslog | APT | | | | |
@@ -214,3 +216,5 @@
 | 198 | File Browser | tarball | latest | https://github.com/filebrowser/filebrowser/releases | | |
 | 199 | Spotifyd | binary | latest | https://github.com/Spotifyd/spotifyd/releases | | |
 | 200 | DietPi-Dashboard | binary | latest | https://github.com/ravenclaw900/DietPi-Dashboard/releases | reinstall | |
+| 201 | ZeroTier | APT (official) | | | | |
+| 202 | Rclone | DEB (official) | latest | https://api.github.com/repos/rclone/rclone/releases/latest | reinstall | |

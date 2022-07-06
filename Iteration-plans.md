@@ -1,3 +1,12 @@
+### August 2022 (version 8.7)
+* [DietPi Code Milestone v8.7](https://github.com/MichaIng/DietPi/milestone/117) - Open & Closed issues Coding
+* [DietPi Docs Milestone v8.7](https://github.com/MichaIng/DietPi-Docs/milestone/8) - Open & Closed issues Documentation
+* [Release plan](https://github.com/MichaIng/DietPi/issues/5604) covering preparation / beta / release / post-release actions
+
+### July 2022 (version 8.6)
+* [DietPi Code Milestone v8.6](https://github.com/MichaIng/DietPi/milestone/116) - Open & Closed issues Coding
+* [DietPi Docs Milestone v8.6](https://github.com/MichaIng/DietPi-Docs/milestone/7) - Open & Closed issues Documentation
+
 ### May 2022 (version 8.5)
 
 * [Milestone v8.5](https://github.com/MichaIng/DietPi/milestone/115) - Open & Closed issues

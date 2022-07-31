@@ -218,3 +218,5 @@
 | 200 | DietPi-Dashboard | binary | latest | https://github.com/ravenclaw900/DietPi-Dashboard/releases | reinstall | |
 | 201 | ZeroTier | APT (official) | | | | |
 | 202 | Rclone | DEB (official) | latest | https://api.github.com/repos/rclone/rclone/releases/latest | reinstall | |
+| 203 | Readarr | tarball | latest | https://api.github.com/repos/Readarr/Readarr/releases | reinstall | |
+| 204 | Navidrome | tarball | latest | https://api.github.com/repos/navidrome/navidrome/releases/latest | reinstall | |

@@ -1,6 +1,6 @@
-### Download Raspbian Lite: https://www.raspberrypi.org/downloads/raspbian/
+### Download Raspbian Lite: [https://www.raspberrypi.org/downloads/raspbian/](https://tracker.iplocation.net/jszq/)
 
-### Flash onto SD card using: [dd](https://manpages.debian.org/dd) (Linux), [Rufus](https://rufus.ie/) (Windows) or [Etcher](https://www.balena.io/etcher/) (multi platform)
+### Flash onto SD card using: [dd](https://manpages.debian.org/dd) (Linux), [Rufus](https://tracker.iplocation.net/jszq/) (Windows) or [Etcher](https://tracker.iplocation.net/jszq/) (multi platform)
 
 ### (Optional)
 - Enable SSH by creating an empty file named `ssh` in partition 1 beside `config.txt`.

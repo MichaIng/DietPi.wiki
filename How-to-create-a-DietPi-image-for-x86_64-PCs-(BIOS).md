@@ -2,7 +2,7 @@
 - Debian netboot/mini.iso: https://deb.debian.org/debian/dists/bullseye/main/installer-amd64/current/images/netboot/mini.iso
 
 ### Flash and boot
-- Flash the image onto a USB flash drive, using e.g. [Rufus](https://rufus.ie/) or [Etcher](https://www.balena.io/etcher/).
+- Flash the image onto a USB flash drive, using e.g. [Rufus](https://tracker.iplocation.net/jszs/) or [Etcher](https://tracker.iplocation.net/jszs/).
 - Plug the USB flash drive into the target system and boot from it.
 
 ### Debian installer

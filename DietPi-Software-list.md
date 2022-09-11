@@ -45,7 +45,7 @@
 | 27  | TasmoAdmin | tarball | master | https://github.com/reloxx13/TasmoAdmin | internal | skip |
 | 28  | TigerVNC Server | APT | | | | 6.9 |
 | 29  | XRDP | APT | | | | 6.8 |
-| 30  | NoMachine | DEB (self-hosted) | 7.7.4_1 | https://www.nomachine.com/download | reinstall | |
+| 30  | NoMachine | DEB (self-hosted) | 7.10.1_1 | https://www.nomachine.com/download | reinstall | |
 | 31  | Kodi | APT | | | | 6.1 |
 | 32  | ympd | Own build | 1.2.3 | https://github.com/notandy/ympd/releases | | 6.12 | 
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 8.0 |
@@ -69,9 +69,9 @@
 | 51  | OpenTyrian | Binary (own build) | 2.1 | https://github.com/opentyrian/opentyrian/releases | | |
 | 52  | Cuberite | tarball | latest | | | |
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
-| 54  | phpBB | tarball | 3.3.5 | https://www.phpbb.com/downloads/ | web UI | |
+| 54  | phpBB | tarball | 3.3.8 | https://www.phpbb.com/downloads/ | web UI | |
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
-| 56  | Single File PHP Gallery | zip (official) | 4.8.1 | https://www.sye.dk/sfpg/ | | |
+| 56  | Single File PHP Gallery | zip (official) | 4.10.0 | https://www.sye.dk/sfpg/ | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
 | 58  | Tailscale | APT (official) | | | | |
 | 59  | RPi Cam Web Interface | tarball | master | https://github.com/silvanmelchior/RPi_Cam_Web_Interface/ | | 6.3 |
@@ -80,7 +80,7 @@
 | 62  | Box86 | Source build | latest | https://api.github.com/repos/ptitSeb/box86/tags | | |
 | 63  | LinuxDash | tarball | master | https://github.com/afaqurk/linux-dash | | |
 | 64  | phpSysInfo | tarball | master | https://github.com/phpsysinfo/phpsysinfo | | |
-| 65  | Netdata | Stretch: DEB (own build) | Stretch: 1.11.1 | https://github.com/firehol/netdata/releases | | 6.20 |
+| 65  | Netdata | APT | | | | 6.20 |
 | 66  | RPi-Monitor | DEB | 2.12-r0 | https://github.com/XavierBerger/RPi-Monitor-deb/tree/master/packages | | |
 | 67  | Firefox | APT | | | | |
 | 68  | Remot3.it | DEB | latest | https://api.github.com/repos/remoteit/installer/releases/latest | reinstall | |
@@ -92,7 +92,7 @@
 | 74  | InfluxDB | APT (official repo) | | https://repos.influxdata.com/debian/ | | |
 | 75  | LASP | META | | | | |
 | 76  | LAMP | META | | | | |
-| 77  | Grafana | APT (official repo)<br>ARMv6: DEB (official) | ARMv6: 8.3.4 | https://grafana.com/grafana/download | | 6.27 |
+| 77  | Grafana | APT (official repo)<br>ARMv6: DEB (official) | ARMv6: 9.1.4 | https://grafana.com/grafana/download | | 6.27 |
 | 78  | LESP | META | | | | |
 | 79  | LEMP | META | | | | |
 | 80  | Ubooquity | Binary | latest | https://vaemendis.net/ubooquity/static2/download | | |
@@ -113,7 +113,7 @@
 | 95  | vsftpd | APT | | | | |
 | 96  | Samba Server | APT | | | | 6.20 |
 | 97  | OpenVPN | APT | | | | |
-| 98  | HAProxy | Source build | 2.5.1 | https://www.haproxy.org/download/ | reinstall | 6.29 |
+| 98  | HAProxy | Source build | 2.6.5 | https://www.haproxy.org/download/ | reinstall | 6.29 |
 | 99  | Prometheus Node Exporter | tarball | latest | https://api.github.com/repos/prometheus/node_exporter/releases/latest | | |
 | 100 | PiJuice | APT | | | | |
 | 101 | Logrotate | APT | | | | |
@@ -123,7 +123,7 @@
 | 105 | OpenSSH Server | APT | | | | |
 | 106 | Lidarr | tarball | latest | https://api.github.com/repos/Lidarr/Lidarr/releases | | 6.18 |
 | 107 | rTorrent | tar (official) | latest | https://api.github.com/repos/Novik/ruTorrent/releases/latest | | |
-| 108 | Amiberry | DEB (own builds) | 5.2 | https://github.com/midwan/amiberry/releases | reinstall | 6.33 |
+| 108 | Amiberry | DEB (own builds) | 5.3 | https://github.com/midwan/amiberry/releases | reinstall | 6.33 |
 | 109 | NFS Server | APT | | | | |
 | 110 | NFS Client | APT | | | | |
 | 111 | UrBackup Server | DEB | latest | https://hndl.urbackup.org/Server/latest/ | | 6.4 |
@@ -143,7 +143,7 @@
 | 125 | Synapse | pip | | | | |
 | 126 | AdGuard Home | tarball | latest | https://github.com/AdguardTeam/AdGuardHome/releases | | |
 | 127 | Neovim | APT | | | | |
-| 128 | MPD | Own build<br>Buster: APT | 0.20.23 (Stretch) | https://www.musicpd.org/download/mpd/stable/ | | 6.20 |
+| 128 | MPD | APT | | | | 6.20 |
 | 129 | O!MPD | tarball | master | | | 6.25 |
 | 130 | Python 3 pip | Installer | latest | https://bootstrap.pypa.io/get-pip.py | | |
 | 131 | Blynk Server | Binary | latest | https://api.github.com/repos/blynkkk/blynk-server/releases/latest | | 6.20 |
@@ -172,7 +172,7 @@
 | 154 | Roon Server | tarball | | https://help.roonlabs.com/portal/en/kb/articles/linux-install#Downloads | | 6.12 |
 | 155 | HTPC Manager | Git clone | master2 | https://github.com/HTPC-Manager/HTPC-Manager | | |
 | 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
-| 157 | Home Assistant | pip | (Python v3.9.10) | | | 6.27 |
+| 157 | Home Assistant | pip | (Python v3.9.13) | | | 6.27 |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
 | 159 | Allo GUI full | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | 14.0 | | reinstall | 8.2 |
 | 160 | Allo GUI | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | 14.0 | | reinstall | 8.2 |

@@ -51,8 +51,8 @@
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 8.0 |
 | 34  | PHP Composer | Binary | latest | https://getcomposer.org/composer-stable.phar | | |
 | 35  | Logitech Media Server | DEB | latest 8.2 | http://downloads.slimdevices.com/ | | 6.5 |
-| 36  | Squeezelite | DEB (own build) | 1.9.9 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
-| 37  | Shairport Sync | DEB (own build) | 3.3.8 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
+| 36  | Squeezelite | DEB (own builds) | 1.9.9-1411 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
+| 37  | Shairport Sync | DEB (own builds) | 3.3.9 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
 | 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
 | 39  | ReadyMedia | APT | | | | 6.12 |
 | 40  | Ampache | tarball | master | https://github.com/ampache/ampache | reinstall | |
@@ -123,7 +123,7 @@
 | 105 | OpenSSH Server | APT | | | | |
 | 106 | Lidarr | tarball | latest | https://api.github.com/repos/Lidarr/Lidarr/releases | | 6.18 |
 | 107 | rTorrent | tar (official) | latest | https://api.github.com/repos/Novik/ruTorrent/releases/latest | | |
-| 108 | Amiberry | DEB (own builds) | 5.3 | https://github.com/midwan/amiberry/releases | reinstall | 6.33 |
+| 108 | Amiberry | DEB (own builds) | 5.4 | https://github.com/midwan/amiberry/releases | reinstall | 6.33 |
 | 109 | NFS Server | APT | | | | |
 | 110 | NFS Client | APT | | | | |
 | 111 | UrBackup Server | DEB | latest | https://hndl.urbackup.org/Server/latest/ | | 6.4 |
@@ -134,7 +134,7 @@
 | 116 | Medusa | tarball | master | https://github.com/pymedusa/Medusa | | 6.12 |
 | 117 | PiVPN | Installer | | https://install.pivpn.io | |
 | 118 | Mopidy | APT (official repo) | | https://docs.mopidy.com/en/latest/installation/debian/ | | 6.5 |
-| 119 | CAVA | DEB (own build) | 0.6.1<br>Odroid C2: 0.4.2 | https://github.com/karlstav/cava/releases | | 6.9 |
+| 119 | CAVA | DEB (own builds) | 0.6.1 | https://github.com/karlstav/cava/releases | | 6.9 |
 | 120 | RealVNC Server | APT | | | | 6.9 |
 | 121 | Roon Bridge | tarball | | http://kb.roonlabs.com/LinuxInstall | | 6.18 |
 | 122 | Node-RED | NPM | | | | |
@@ -172,13 +172,13 @@
 | 154 | Roon Server | tarball | | https://help.roonlabs.com/portal/en/kb/articles/linux-install#Downloads | | 6.12 |
 | 155 | HTPC Manager | Git clone | master2 | https://github.com/HTPC-Manager/HTPC-Manager | | |
 | 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
-| 157 | Home Assistant | pip | (Python v3.9.13) | | | 6.27 |
+| 157 | Home Assistant | pip | Python: v3.9.15 | | | 6.27 |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
 | 159 | Allo GUI full | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | 14.0 | | reinstall | 8.2 |
 | 160 | Allo GUI | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | 14.0 | | reinstall | 8.2 |
 | 161 | FuguHub | Installer | | https://fuguhub.com/download.lsp | | |
 | 162 | Docker | Installer > APT (official) | | https://download.docker.com/linux/debian/dists/ | |  |
-| 163 | GMediaRender | Own build | 0.0.8 | https://github.com/hzeller/gmrender-resurrect/releases | | 6.27 |
+| 163 | GMediaRender | DEB (own builds) | 0.0.9 | https://github.com/hzeller/gmrender-resurrect/releases | | 6.27 |
 | 164 | Nukkit | Binary | last stable | https://ci.nukkitx.com/job/NukkitX/job/Nukkit/job/master/lastStableBuild/artifact/target/nukkit-1.0-SNAPSHOT.jar | | |
 | 165 | Gitea | Binary | latest | https://api.github.com/repos/go-gitea/gitea/releases/latest | | 6.25 |
 | 166 | PI-SPC | Internal (?) | | | | 6.8 |
@@ -198,7 +198,7 @@
 | 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |
 | 181 | PaperMC | jar | lastest | https://papermc.io/ci/ | | |
 | 182 | Unbound | APT | | | | |
-| 183 | vaultwarden | tarball | latest | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
+| 183 | vaultwarden | DEB (own builds | v1.26.0 | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
 | 184 | Tor Relay | APT | | | | |
 | 185 | Portainer | docker run | | | | |
 | 186 | IPFS Node | binary | latest | https://dist.ipfs.io/go-ipfs | | |

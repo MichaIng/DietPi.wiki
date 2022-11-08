@@ -71,7 +71,7 @@
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
 | 54  | phpBB | tarball | 3.3.8 | https://www.phpbb.com/downloads/ | web UI | |
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
-| 56  | Single File PHP Gallery | zip | 4.10.0 | https://www.sye.dk/sfpg/ | | |
+| 56  | Single File PHP Gallery | zip | latest | https://sye.dk/sfpg/?latest | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
 | 58  | Tailscale | APT (official) | | | | |
 | 59  | RPi Cam Web Interface | tarball | master | https://github.com/silvanmelchior/RPi_Cam_Web_Interface/ | | 6.3 |

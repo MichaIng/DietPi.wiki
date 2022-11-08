@@ -174,14 +174,14 @@
 | 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
 | 157 | Home Assistant | pip | Python: v3.9.15 | | | 6.27 |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
-| 159 | Allo GUI full | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | 14.0 | | reinstall | 8.2 |
-| 160 | Allo GUI | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | 14.0 | | reinstall | 8.2 |
+| 159 | Allo GUI full | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.2 |
+| 160 | Allo GUI | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.2 |
 | 161 | FuguHub | Installer | | https://fuguhub.com/download.lsp | | |
-| 162 | Docker | Installer > APT (official) | | https://download.docker.com/linux/debian/dists/ | |  |
+| 162 | Docker | APT (official) | | https://download.docker.com/linux/debian/dists/ | |  |
 | 163 | GMediaRender | DEB (own builds) | 0.0.9 | https://github.com/hzeller/gmrender-resurrect/releases | | 6.27 |
 | 164 | Nukkit | Binary | last stable | https://ci.nukkitx.com/job/NukkitX/job/Nukkit/job/master/lastStableBuild/artifact/target/nukkit-1.0-SNAPSHOT.jar | | |
 | 165 | Gitea | Binary | latest | https://api.github.com/repos/go-gitea/gitea/releases/latest | | 6.25 |
-| 166 | PI-SPC | Internal (?) | | | | 6.8 |
+| 166 | PI-SPC | WiringPi | | | | 6.8 |
 | 167 | Raspotify | APT (official repo) | | https://dtcooper.github.io/raspotify/#hard-installation | | |
 | 168 | Nextcloud Talk | Nextcloud store | | apps.nextcloud.com | | |
 | 169 | Google AIY | Git clone | | https://github.com/google/aiyprojects-raspbian | | |

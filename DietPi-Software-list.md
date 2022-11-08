@@ -45,14 +45,14 @@
 | 27  | TasmoAdmin | tarball | master | https://github.com/reloxx13/TasmoAdmin | internal | skip |
 | 28  | TigerVNC Server | APT | | | | 6.9 |
 | 29  | XRDP | APT | | | | 6.8 |
-| 30  | NoMachine | DEB (self-hosted) | 7.10.1_1 | https://www.nomachine.com/download | reinstall | |
+| 30  | NoMachine | DEB (official) | 8.1.2_1 | https://www.nomachine.com/download | reinstall | |
 | 31  | Kodi | APT | | | | 6.1 |
 | 32  | ympd | Own build | 1.2.3 | https://github.com/notandy/ympd/releases | | 6.12 | 
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 8.0 |
 | 34  | PHP Composer | Binary | latest | https://getcomposer.org/composer-stable.phar | | |
 | 35  | Logitech Media Server | DEB | latest 8.2 | http://downloads.slimdevices.com/ | | 6.5 |
 | 36  | Squeezelite | DEB (own builds) | 1.9.9-1411 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
-| 37  | Shairport Sync | DEB (own builds) | 3.3.9 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
+| 37  | Shairport Sync | DEB (own builds) | 4.1 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
 | 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
 | 39  | ReadyMedia | APT | | | | 6.12 |
 | 40  | Ampache | tarball | master | https://github.com/ampache/ampache | reinstall | |
@@ -92,7 +92,7 @@
 | 74  | InfluxDB | APT (official repo) | | https://repos.influxdata.com/debian/ | | |
 | 75  | LASP | META | | | | |
 | 76  | LAMP | META | | | | |
-| 77  | Grafana | APT (official repo)<br>ARMv6: DEB (official) | ARMv6: 9.1.4 | https://grafana.com/grafana/download | | 6.27 |
+| 77  | Grafana | APT (official repo)<br>ARMv6: DEB (official) | ARMv6: 9.2.3 | https://grafana.com/grafana/download | ARMv6: reinstall | 6.27 |
 | 78  | LESP | META | | | | |
 | 79  | LEMP | META | | | | |
 | 80  | Ubooquity | Binary | latest | https://vaemendis.net/ubooquity/static2/download | | |
@@ -113,7 +113,7 @@
 | 95  | vsftpd | APT | | | | |
 | 96  | Samba Server | APT | | | | 6.20 |
 | 97  | OpenVPN | APT | | | | |
-| 98  | HAProxy | Source build | 2.6.5 | https://www.haproxy.org/download/ | reinstall | 6.29 |
+| 98  | HAProxy | Source build | 2.6.6 | https://www.haproxy.org/download/ | reinstall | 6.29 |
 | 99  | Prometheus Node Exporter | tarball | latest | https://api.github.com/repos/prometheus/node_exporter/releases/latest | | |
 | 100 | PiJuice | APT | | | | |
 | 101 | Logrotate | APT | | | | |
@@ -122,7 +122,7 @@
 | 104 | Dropbear | APT | | | | |
 | 105 | OpenSSH Server | APT | | | | |
 | 106 | Lidarr | tarball | latest | https://api.github.com/repos/Lidarr/Lidarr/releases | | 6.18 |
-| 107 | rTorrent | tar (official) | latest | https://api.github.com/repos/Novik/ruTorrent/releases/latest | | |
+| 107 | rTorrent | tarball | latest | https://api.github.com/repos/Novik/ruTorrent/releases/latest | reinstall | |
 | 108 | Amiberry | DEB (own builds) | 5.4 | https://github.com/midwan/amiberry/releases | reinstall | 6.33 |
 | 109 | NFS Server | APT | | | | |
 | 110 | NFS Client | APT | | | | |
@@ -206,8 +206,8 @@
 | 188 | Go | tarball | latest | https://golang.org/dl | | |
 | 189 | VSCodium | APT | | | | |
 | 190 | Beets | APT | | https://beets.io/ | | |
-| 191 | Snapcast Server | DEB | | https://github.com/badaix/snapcast | | |
-| 192 | Snapcast Client | DEB | | https://github.com/badaix/snapcast | | |
+| 191 | Snapcast Server | DEB | latest | https://github.com/badaix/snapcast | reinstall | |
+| 192 | Snapcast Client | DEB | latest | https://github.com/badaix/snapcast | reinstall | |
 | 193 | K3s | Installer | | https://k3s.io | | |
 | 194 | PostgreSQL | APT | | | | |
 | 195 | youtube-dl | binary | latest | https://yt-dl.org/downloads/latest/youtube-dl | | |

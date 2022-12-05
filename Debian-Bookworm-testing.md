@@ -1,3 +1,7 @@
+### Release information
+- https://release.debian.org/
+- https://wiki.debian.org/DebianBookworm
+
 ### Tasks
 - [ ] Deprecated OpenVPN settings in public VPN providers configs, to test once OpenVPN 2.6.x is pushed to Bookworm: https://github.com/MichaIng/DietPi/issues/4732
 - [x] Add DietPi Ed25519 SSH host keys<s>, probably ECDSA when there is a Debian version with `curl` < `libssh2` supporting it but not Ed25519</s>: https://github.com/MichaIng/DietPi/commit/2ad8672

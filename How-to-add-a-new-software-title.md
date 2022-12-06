@@ -3,15 +3,13 @@
 ## Add menu array entries
 #### Related function: `Software_Arrays_Init()`
 #### Example:
-```
-#------------------ Desktops: LXDE ------------------
+```sh
 software_id=23
-
 aSOFTWARE_NAME[$software_id]='LXDE'
 aSOFTWARE_DESC[$software_id]='ultra lightweight desktop'
 aSOFTWARE_CATX[$software_id]=0
 aSOFTWARE_DOCS[$software_id]='https://dietpi.com/docs/software/desktop/#lxde'
-aSOFTWARE_DEPS[$software_id]='5 6'
+aSOFTWARE_DEPS[$software_id]='5 6 browser'
 ```
 
 #### software_id
@@ -33,16 +31,16 @@ It can be added via our DietPi-Docs repository: https://github.com/MichaIng/Diet
 Include the full URL that points to the documentation, including the header anchor (e.g. `#lxde`).
 
 #### aSOFTWARE_DEPS[$software_id]
-Add software titles that need to be installed as dependency, as space-separated list of software IDs. This example will install ALSA (ID: 5) and X.Org X server (ID: 6), e.g. as usual dependencies for any desktop:
-```
-aSOFTWARE_DEPS[$software_id]='5 6'
+Add software titles that need to be installed as dependency, as space-separated list of software IDs. This example will install ALSA (ID: 5), X.Org X server (ID: 6), and offers users a choice for installing a web browser, as usual dependencies for any desktop:
+```sh
+aSOFTWARE_DEPS[$software_id]='5 6 browser'
 ```
 
 #### aSOFTWARE_INTERACTIVE[$software_id]=1
 Define if the installation process requires interactive user input, e.g. when some choice needs to be made or an external installer requires such. By this the software title will never be installed automated when chosen for first run install (DietPi-Automation) or if no input terminal is available.
 
 #### Disable install option for certain CPU architectures, Debian versions or hardware models
-```
+```sh
 aSOFTWARE_AVAIL_G_HW_ARCH[$software_id,$i]=0
 aSOFTWARE_AVAIL_G_DISTRO[$software_id,$i]=0
 aSOFTWARE_AVAIL_G_HW_MODEL[$software_id,$i]=0
@@ -50,7 +48,7 @@ aSOFTWARE_AVAIL_G_HW_MODEL[$software_id,$i]=0
 `$i` needs to be the related index, identifying the architecture, distro version or hardware model respectively. The following script shows the related indices: https://github.com/MichaIng/DietPi/blob/dev/dietpi/func/dietpi-obtain_hw_model
 
 E.g. to disable the install option for all non-RPi (0-9 are reserved for RPi):
-```
+```sh
 for ((i=10; i<=$MAX_G_HW_MODEL; i++))
 do
 	aSOFTWARE_AVAIL_G_HW_MODEL[$software_id,$i]=0
@@ -60,53 +58,47 @@ done
 ## Add install code
 #### Related functions: `Install_Software()`
 #### Example:
-```
-software_id=52 # Cuberite
-if (( ${aSOFTWARE_INSTALL_STATE[$software_id]} == 1 )); then
+```sh
+if To_Install 41 # Emby Server
+then
+	case $G_HW_ARCH in
+		2) local arch='armhf';;
+		3) local arch='arm64';;
+		*) local arch='amd64';;
+	esac
 
-	Banner_Installing
+	local fallback_url="https://github.com/MediaBrowser/Emby.Releases/releases/download/4.7.10.0/emby-server-deb_4.7.10.0_$arch.deb"
+	Download_Install "$(curl -sSfL 'https://api.github.com/repos/MediaBrowser/Emby.Releases/releases/latest' | mawk -F\" "/\"browser_download_url\": .*\/emby-server-deb_[^\"\/]*_$arch\.deb\"/{print \$4}")"
+	G_EXEC systemctl stop emby-server
 
-	# x86_64
-	if (( $G_HW_ARCH == 10 )); then
+	# User: The DEB package install overrides this, hence the method needs to be changed when using an APT repository!
+	Create_User -g dietpi -G emby,video,render -d /var/lib/emby emby
 
-		local url='https://builds.cuberite.org/job/Cuberite%20Linux%20x64%20Master/lastSuccessfulBuild/artifact/Cuberite.tar.gz'
-
-	# 32bit ARM
-	elif (( $G_HW_ARCH == 1 || $G_HW_ARCH == 2 )); then
-
-		local url='https://builds.cuberite.org/job/Cuberite%20Linux%20raspi-armhf%20Master/lastSuccessfulBuild/artifact/Cuberite.tar.gz'
-
-	fi
-
-	Download_Install "$url" $G_FP_DIETPI_USERDATA/cubrite
-
-	# - Move everything into base directory (cuberite)
-	G_EXEC mv $G_FP_DIETPI_USERDATA/cubrite/Server/* $G_FP_DIETPI_USERDATA/cubrite/
-	G_EXEC rm -R $G_FP_DIETPI_USERDATA/cubrite/Server
-
+	Download_Test_Media
 fi
 ```
-- `software_id` needs to match the one chosen above.
-- `(( ${aSOFTWARE_INSTALL_STATE[$software_id]} == 1 ))` checks if the software title is marked for install (=1).
-- `Banner_Installing` to print an informational banner.
+- The argument passed to `To_Install ` needs to match the `software_id` chosen above.
 - `G_CHECK_URL "$INSTALL_URL_ADDRESS"` can be used to check if the URL is actually available.
-- `Download_Install "$INSTALL_URL_ADDRESS"` includes the URL check, downloads the resource and automatically installs DPKG packages or extracts archives, based on file type.
-- `DEPS_LIST='<pkg_name1> <pkg_name2> ...'` can be used to have APT packages installed in parallel to the resource download, if required. This has to be defined prior to `Download_Install` call to be handled.
+- `Download_Install "<URL>"` includes the URL check, downloads the resource and automatically installs DEB packages or extracts archives, based on file type.
+- `aDEPS=('<pkg_name1>' '<pkg_name2>' ...)` can be used to have APT packages installed in parallel to the resource download, if required. This has to be defined prior to `Download_Install` call to be handled.
 - See the comments above the `Download_Install()` function declaration for more details.
 
 ## Add uninstall code
 #### Related function: `Uninstall_Software()`
 #### Example:
-```
-software_id=34 # Subsonic
-if (( ${aSOFTWARE_INSTALL_STATE[$software_id]} == -1 )); then
-
-	Banner_Uninstalling
-	G_AGP subsonic
-	getent passwd subsonic > /dev/null && userdel subsonic
-	[[ -d /var/subsonic ]] && G_EXEC rm -R /var/subsonic
-
+```sh
+if To_Uninstall 52 # Cuberite
+then
+	if [[ -f '/etc/systemd/system/cuberite.service' ]]
+	then
+		G_EXEC systemctl disable --now cuberite
+		G_EXEC rm /etc/systemd/system/cuberite.service
+	fi
+	[[ -d '/etc/systemd/system/cuberite.service.d' ]] && G_EXEC rm -R /etc/systemd/system/cuberite.service.d
+	getent passwd cuberite > /dev/null && G_EXEC userdel cuberite
+	getent group cuberite > /dev/null && G_EXEC groupdel cuberite
+	[[ -d '/mnt/dietpi_userdata/cuberite' ]] && G_EXEC rm -R /mnt/dietpi_userdata/cuberite
 fi
 ```
-- Similar to install/config code but runs when software titles has been selected for uninstall.
-- Purge related APT/DPkg packages, remove manually created run users, files and directories.
+- Similar to install/config code but runs when software the title has been selected for uninstall.
+- Purge related APT/DEB packages, remove created services, users, files and directories.

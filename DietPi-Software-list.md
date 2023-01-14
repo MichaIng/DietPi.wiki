@@ -45,14 +45,14 @@
 | 27  | TasmoAdmin | tarball | master | https://github.com/reloxx13/TasmoAdmin | internal | skip |
 | 28  | TigerVNC Server | APT | | | | 6.9 |
 | 29  | XRDP | APT | | | | 6.8 |
-| 30  | NoMachine | DEB (official) | 8.1.2_1 | https://www.nomachine.com/download | reinstall | |
+| 30  | NoMachine | DEB (official) | 8.2.3 | https://www.nomachine.com/download | reinstall | |
 | 31  | Kodi | APT | | | | 6.1 |
 | 32  | ympd | Own build | 1.2.3 | https://github.com/notandy/ympd/releases | | 6.12 | 
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 8.0 |
 | 34  | PHP Composer | Binary | latest | https://getcomposer.org/composer-stable.phar | | |
 | 35  | Logitech Media Server | DEB | latest 8.2 | http://downloads.slimdevices.com/ | | 6.5 |
 | 36  | Squeezelite | DEB (own builds) | 1.9.9-1411 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
-| 37  | Shairport Sync | DEB (own builds) | 4.1 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
+| 37  | Shairport Sync | DEB (own builds) | 4.1.1 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
 | 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
 | 39  | ReadyMedia | APT | | | | 6.12 |
 | 40  | Ampache | tarball | master | https://github.com/ampache/ampache | reinstall | |
@@ -69,7 +69,7 @@
 | 51  | OpenTyrian | Binary (own build) | 2.1 | https://github.com/opentyrian/opentyrian/releases | | |
 | 52  | Cuberite | tarball | latest | | | |
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
-| 54  | phpBB | tarball | 3.3.8 | https://www.phpbb.com/downloads/ | web UI | |
+| 54  | phpBB | tarball | 3.3.9 | https://www.phpbb.com/downloads/ | web UI | |
 | 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | zip | latest | https://sye.dk/sfpg/?latest | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
@@ -92,7 +92,7 @@
 | 74  | InfluxDB | APT (official repo) | | https://repos.influxdata.com/debian/ | | |
 | 75  | LASP | META | | | | |
 | 76  | LAMP | META | | | | |
-| 77  | Grafana | APT (official repo)<br>ARMv6: DEB (official) | ARMv6: 9.2.3 | https://grafana.com/grafana/download | ARMv6: reinstall | 6.27 |
+| 77  | Grafana | APT (official repo)<br>ARMv6: DEB (official) | ARMv6: 9.3.0 | https://grafana.com/grafana/download | ARMv6: reinstall | 6.27 |
 | 78  | LESP | META | | | | |
 | 79  | LEMP | META | | | | |
 | 80  | Ubooquity | Binary | latest | https://vaemendis.net/ubooquity/static2/download | | |
@@ -123,7 +123,7 @@
 | 105 | OpenSSH Server | APT | | | | |
 | 106 | Lidarr | tarball | latest | https://api.github.com/repos/Lidarr/Lidarr/releases | | 6.18 |
 | 107 | rTorrent | tarball | latest | https://api.github.com/repos/Novik/ruTorrent/releases/latest | reinstall | |
-| 108 | Amiberry | DEB (own builds) | 5.4 | https://github.com/midwan/amiberry/releases | reinstall | 6.33 |
+| 108 | Amiberry | DEB (own builds) | 5.5.1 | https://github.com/midwan/amiberry/releases | reinstall | 6.33 |
 | 109 | NFS Server | APT | | | | |
 | 110 | NFS Client | APT | | | | |
 | 111 | UrBackup Server | DEB | latest | https://hndl.urbackup.org/Server/latest/ | | 6.4 |
@@ -172,7 +172,7 @@
 | 154 | Roon Server | tarball | | https://help.roonlabs.com/portal/en/kb/articles/linux-install#Downloads | | 6.12 |
 | 155 | HTPC Manager | Git clone | master2 | https://github.com/HTPC-Manager/HTPC-Manager | | |
 | 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
-| 157 | Home Assistant | pip | Python: v3.9.15 | | | 6.27 |
+| 157 | Home Assistant | pip | Python: v3.10.9 | | | 6.27 |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
 | 159 | Allo GUI full | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.2 |
 | 160 | Allo GUI | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.2 |
@@ -198,7 +198,7 @@
 | 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |
 | 181 | PaperMC | jar | lastest | https://papermc.io/ci/ | | |
 | 182 | Unbound | APT | | | | |
-| 183 | vaultwarden | DEB (own builds | v1.26.0 | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
+| 183 | vaultwarden | DEB (own builds | v1.27.0 | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
 | 184 | Tor Relay | APT | | | | |
 | 185 | Portainer | docker run | | | | |
 | 186 | IPFS Node | binary | latest | https://dist.ipfs.io/go-ipfs | | |

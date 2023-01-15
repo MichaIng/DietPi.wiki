@@ -1,3 +1,8 @@
+### February 2023 (version 8.14)
+* [DietPi Code Milestone v8.14](https://github.com/MichaIng/DietPi/milestone/124) - Open & Closed issues Coding
+* [DietPi Docs Milestone v8.14](https://github.com/MichaIng/DietPi-Docs/milestone/15) - Open & Closed issues Documentation
+* [Release plan](https://github.com/MichaIng/DietPi/issues/5989) covering preparation / beta / release / post-release actions
+
 ### January 2023 (version 8.13)
 * [DietPi Code Milestone v8.13](https://github.com/MichaIng/DietPi/milestone/123) - Open & Closed issues Coding
 * [DietPi Docs Milestone v8.13](https://github.com/MichaIng/DietPi-Docs/milestone/14) - Open & Closed issues Documentation

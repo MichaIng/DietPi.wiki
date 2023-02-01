@@ -70,7 +70,7 @@
 | 52  | Cuberite | tarball | latest | | | |
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
 | 54  | phpBB | tarball | 3.3.9 | https://www.phpbb.com/downloads/ | web UI | |
-| 55  | Wordpress | tarball | latest | https://wordpress.org/download/ | | |
+| 55  | WordPress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | zip | latest | https://sye.dk/sfpg/?latest | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
 | 58  | Tailscale | APT (official) | | | | |

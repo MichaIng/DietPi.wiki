@@ -78,7 +78,7 @@
 | 52  | Cuberite | | | | |
 | 53  | MineOS | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
 | 54  | phpBB | | | | |
-| 55  | Wordpress | | | | |
+| 55  | WordPress | 🈯 2023-02-01 | | | |
 | 56  | Single File PHP Gallery | | | | |
 | 57  | BaiKal | | | | |
 | 58  | Tailscale | | | | |

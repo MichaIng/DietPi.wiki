@@ -149,7 +149,7 @@
 | 131 | Blynk Server | Binary | latest | https://api.github.com/repos/blynkkk/blynk-server/releases/latest | | 6.20 |
 | 132 | Aria2 | APT | | | | 6.26 |
 | 133 | YaCy | tarball | latest | https://yacy.net/download_installation/ | | |
-| 134 | Docker-Compose | pip | | | | |
+| 134 | Docker Compose | APT (official) | | https://download.docker.com/linux/debian/dists/ | | |
 | 135 | IceCast | APT | | | | |
 | 136 | MotionEye | pip | | | | |
 | 137 | mjpg-streamer | Source build | master | https://github.com/jacksonliam/mjpg-streamer | | |
@@ -177,7 +177,7 @@
 | 159 | Allo GUI full | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.2 |
 | 160 | Allo GUI | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.2 |
 | 161 | FuguHub | Installer | | https://fuguhub.com/download.lsp | | |
-| 162 | Docker | APT (official) | | https://download.docker.com/linux/debian/dists/ | |  |
+| 162 | Docker | APT (official) | | https://download.docker.com/linux/debian/dists/ | | |
 | 163 | GMediaRender | DEB (own builds) | 0.0.9 | https://github.com/hzeller/gmrender-resurrect/releases | | 6.27 |
 | 164 | Nukkit | Binary | last stable | https://ci.nukkitx.com/job/NukkitX/job/Nukkit/job/master/lastStableBuild/artifact/target/nukkit-1.0-SNAPSHOT.jar | | |
 | 165 | Gitea | Binary | latest | https://api.github.com/repos/go-gitea/gitea/releases/latest | | 6.25 |

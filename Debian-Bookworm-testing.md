@@ -24,7 +24,7 @@
 ### Software test matrix
 | ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 |
 |-----|-------|-------|-------|-------|--------|
-| 0   | OpenSSH Client | 🈯 2022-03-26 | | | |
+| 0   | OpenSSH Client | 🈯 2022-03-26 | | | 🈯 |
 | 1   | Samba Client | 🈯 2022-03-26 | | | |
 | 2   | Folding@Home | | | | |
 | 3   | MC | | | | |
@@ -47,20 +47,20 @@
 | 20  | Vim | | | | |
 | 21  | Vim-Tiny | | | | |
 | 22  | QuiteRSS | | | | |
-| 23  | LXDE | | | | |
+| 23  | LXDE | 🈯 | | | |
 | 24  | MATE | | | | |
-| 25  | Xfce | | | | |
+| 25  | Xfce | 🈯 | | | |
 | 26  | GNUstep | | | | |
 | 27  | TasmoAdmin | 🈯 2022-03-26 | | | |
 | 28  | TigerVNC Server | | | | |
-| 29  | XRDP | | | | |
+| 29  | XRDP | 🈯 | | | |
 | 30  | NoMachine | | | | |
 | 31  | Kodi | | | | |
 | 32  | ympd | | | | |
 | 33  | Airsonic-Advanced | 🈯 2022-01-09 | | | |
-| 35  | Logitech Media Server | | | | |
+| 35  | Logitech Media Server | 🈯 2023-02-14 | | | |
 | 36  | Squeezelite | | | | |
-| 37  | Shairport Sync | | | | |
+| 37  | Shairport Sync | 🈯 | 🈯 | 🈯 | 🈯 |
 | 38  | FreshRSS | | | | |
 | 39  | ReadyMedia | | | | |
 | 40  | Ampache | 🈯 2022-01-29 | | | |
@@ -69,7 +69,7 @@
 | 43  | Murmur | | | | |
 | 44  | Transmission | | | | |
 | 45  | Deluge | | | | |
-| 46  | qBittorrent | | | | |
+| 46  | qBittorrent | 🈯 | | | |
 | 47  | ownCloud | | | | |
 | 48  | Pydio | | | | |
 | 49  | Gogs | | | | |
@@ -77,30 +77,30 @@
 | 51  | OpenTyrian | | | | |
 | 52  | Cuberite | | | | |
 | 53  | MineOS | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
-| 54  | phpBB | | | | |
+| 54  | phpBB | 🈯 | | | |
 | 55  | WordPress | 🈯 2023-02-01 | | | |
 | 56  | Single File PHP Gallery | | | | |
 | 57  | BaiKal | | | | |
 | 58  | Tailscale | | | | |
 | 59  | RPi Cam Web Interface | | | | |
-| 60  | hostapd | | | | |
+| 60  | WiFi Hotspot | | | | |
 | 61  | Tor Hotspot | | | | |
 | 62  | Box86 | | | | |
 | 63  | LinuxDash | | | | |
 | 64  | phpSysInfo | | | | |
 | 65  | Netdata | | | | |
 | 66  | RPi-Monitor | | | | |
-| 67  | Firefox | | | | |
+| 67  | Firefox | 🈯 | | | |
 | 68  | Remot3.it | | | | |
 | 69  | RPi.GPIO | | | | |
 | 70  | WiringPi | | | | |
 | 71  | WebIOPi | | | | |
 | 72  | I2C | | | | |
-| 73  | Fail2Ban | | | | |
-| 74  | InfluxDB | | | | |
+| 73  | Fail2Ban | 🈯 | | | |
+| 74  | InfluxDB | 🈯 | | | |
 | 75  | LASP | 🈯 2022-01-04 | | | |
 | 76  | LAMP | 🈯 2022-03-26 | | | |
-| 77  | Grafana | | | | |
+| 77  | Grafana | 🈯 | | | |
 | 78  | LESP | 🈯 2022-01-04 | | | |
 | 79  | LEMP | 🈯 2022-03-26 | | | |
 | 80  | Ubooquity | | | | |
@@ -115,7 +115,7 @@
 | 89  | PHP | 🈯 2022-01-04 | | | |
 | 90  | phpMyAdmin | | | | |
 | 91  | Redis | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | |
-| 92  | Certbot | | | | |
+| 92  | Certbot | 🈯 | | | |
 | 93  | Pi-hole | 🈯 2022-01-04 | | | |
 | 94  | ProFTPD | | | | |
 | 95  | vsftpd | | | | |
@@ -124,14 +124,14 @@
 | 98  | HAProxy | | | | |
 | 99  | Prometheus Node Exporter | | | | |
 | 100 | PiJuice | | | | |
-| 101 | Logrotate | | | | |
-| 102 | Rsyslog | | | | |
+| 101 | Logrotate | 🈯 | | | |
+| 102 | Rsyslog | 🈯 | | | |
 | 103 | DietPi-RAMlog | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 |
-| 104 | Dropbear | 🈯 2022-01-09 | | | |
+| 104 | Dropbear | 🈯 2022-01-09 | 🈯 | 🈯 | 🈯 |
 | 105 | OpenSSH Server | 🈯 2022-01-21 | | | |
 | 106 | Lidarr | | | | |
 | 107 | rTorrent | | | | |
-| 108 | Amiberry | | | | |
+| 108 | Amiberry | 🈯 | 🈯 | 🈯 | 🈯 |
 | 109 | NFS Server | 🈯 2022-03-26 | | | |
 | 110 | NFS Client | 🈯 2022-03-26 | | | |
 | 111 | UrBackup Server | | | | |
@@ -170,10 +170,10 @@
 | 144 | Sonarr | | | | |
 | 145 | Radarr | | | | |
 | 146 | Tautulli | 🈯 2022-02-10 | | | |
-| 147 | Jackett | | | | |
+| 147 | Jackett | 🈯 | | | |
 | 148 | myMPD | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
 | 149 | NZBGet | | | | |
-| 150 | Mono | | | | |
+| 150 | Mono | 🈯 | | | |
 | 151 | Prowlarr | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 |
 | 152 | Avahi-Daemon | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
 | 153 | OctoPrint | | | | |
@@ -186,16 +186,16 @@
 | 160 | Allo GUI | 🈯 2022-03-05 | | | |
 | 161 | FuguHub | 🈯 2022-01-09 | | | |
 | 162 | Docker | 🈯 2022-02-10 | | | |
-| 163 | GMediaRender | | | | |
+| 163 | GMediaRender | 🈯 | 🈯 | 🈯 | 🈯 |
 | 164 | Nukkit | | | | |
-| 165 | Gitea | | | | |
+| 165 | Gitea | 🈯 | | | |
 | 166 | PI-SPC | | | | |
 | 167 | Raspotify | 🈯 2022-02-03 | | | |
 | 168 | Nextcloud Talk | | | | |
 | 169 | Google AIY | | | | |
 | 170 | UnRAR | | | | |
 | 171 | frp | | | | |
-| 172 | WireGuard | | | | |
+| 172 | WireGuard | 🈯 | | 🈯 | 🈯 |
 | 173 | LXQt | | | | |
 | 174 | GIMP | | | | |
 | 175 | Xfce4 Power | | | | |
@@ -205,7 +205,7 @@
 | 179 | Komga | | | | |
 | 180 | Bazarr | | | | |
 | 181 | PaperMC | | | | |
-| 182 | Unbound | | | | |
+| 182 | Unbound | 🈯 | | | |
 | 183 | vaultwarden | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 |
 | 184 | Tor Relay | | | | |
 | 185 | Portainer | | | | |
@@ -228,3 +228,4 @@
 | 202 | Rclone | | | | |
 | 203 | Readarr | 🈯 2022-07-23 | **not supported** | 🈯 2022-07-23 | 🈯 2022-07-23 |
 | 204 | Navidrome | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 |
+| 205 | Homer | 🈯 | | 🈯 | 🈯 |

@@ -58,7 +58,7 @@
 | 31  | Kodi | | | | |
 | 32  | ympd | | | | |
 | 33  | Airsonic-Advanced | 🈯 2022-01-09 | | | |
-| 35  | Logitech Media Server | 🈯 2023-02-14 | | | |
+| 35  | Logitech Media Server | 🈴 (does not support perl 5.36 yet) | 🈴 | 🈴 | 🈴 |
 | 36  | Squeezelite | | | | |
 | 37  | Shairport Sync | 🈯 | 🈯 | 🈯 | 🈯 |
 | 38  | FreshRSS | | | | |

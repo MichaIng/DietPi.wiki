@@ -20,6 +20,7 @@
 
      -- Marco d'Itri <md@linux.it>  Tue, 12 Jul 2022 01:58:34 +0200
     ```
+- [ ] Add support for new kernel SMB server `ksmbd` module, which has userland tools available since Bookworm (Bullseye backports): https://packages.debian.org/en/bookworm/ksmbd-tools
 
 ### Software test matrix
 | ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 |

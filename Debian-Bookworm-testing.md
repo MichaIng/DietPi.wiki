@@ -23,18 +23,18 @@
 - [ ] Add support for new kernel SMB server `ksmbd` module, which has userland tools available since Bookworm (Bullseye backports): https://packages.debian.org/en/bookworm/ksmbd-tools
 
 ### Software test matrix
-| ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 |
-|-----|-------|-------|-------|-------|--------|
-| 0   | OpenSSH Client | 🈯 2022-03-26 | | | 🈯 |
-| 1   | Samba Client | 🈯 2022-03-26 | | | |
-| 2   | Folding@Home | | | | |
-| 3   | MC | | | | |
-| 4   | Vifm | | | | |
-| 5   | ALSA | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 |
-| 6   | X.Org X server | 🈯 2022-03-26 | | | |
-| 7   | FFmpeg | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 |
-| 8   | Java JDK | | | | |
-| 9   | Node.js | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
+| ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 | RISC-V |
+|-----|-------|-------|-------|-------|--------|--------|
+| 0   | OpenSSH Client | 🈯 2022-03-26 | | | 🈯 | |
+| 1   | Samba Client | 🈯 2022-03-26 | | | | |
+| 2   | Folding@Home | | | | | |
+| 3   | MC | | | | | |
+| 4   | Vifm | | | | | |
+| 5   | ALSA | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | |
+| 6   | X.Org X server | 🈯 2022-03-26 | | | | |
+| 7   | FFmpeg | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | |
+| 8   | Java JDK | | | | | |
+| 9   | Node.js | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | |
 | 10  | iftop | | | | |
 | 11  | IPTraf | | | | |
 | 12  | Iperf | | | | |
@@ -59,8 +59,8 @@
 | 31  | Kodi | | | | |
 | 32  | ympd | | | | |
 | 33  | Airsonic-Advanced | 🈯 2022-01-09 | | | |
-| 35  | Logitech Media Server | 🈴 (does not support perl 5.36 yet) | 🈴 | 🈴 | 🈴 |
-| 36  | Squeezelite | | | | |
+| 35  | Logitech Media Server | 🈴 (perl 5.36) | 🈴 | 🈴 | 🈴 | 🈴 |
+| 36  | Squeezelite | 🈯 | 🈯 | 🈯 | 🈯 |
 | 37  | Shairport Sync | 🈯 | 🈯 | 🈯 | 🈯 |
 | 38  | FreshRSS | | | | |
 | 39  | ReadyMedia | | | | |
@@ -71,7 +71,7 @@
 | 44  | Transmission | | | | |
 | 45  | Deluge | | | | |
 | 46  | qBittorrent | 🈯 | | | |
-| 47  | ownCloud | | | | |
+| 47  | ownCloud | 🈴 (PHP 8.x) | 🈴 | 🈴 | 🈴 | 🈴 |
 | 48  | Pydio | | | | |
 | 49  | Gogs | | | | |
 | 50  | Syncthing | 🈯 2022-02-10 | | | |
@@ -177,7 +177,7 @@
 | 150 | Mono | 🈯 | | | |
 | 151 | Prowlarr | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 |
 | 152 | Avahi-Daemon | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
-| 153 | OctoPrint | 🈴 [Python 3.11](https://github.com/OctoPrint/OctoPrint/issues/4488) | 🈴 | 🈴 | 🈴 |
+| 153 | OctoPrint | 🈴 [Python 3.11](https://github.com/OctoPrint/OctoPrint/issues/4488) | 🈴 | 🈴 | 🈴 | 🈴 |
 | 154 | Roon Server | 🈯 2022-02-09 | **not supported** | **not supported** | **not supported** |
 | 155 | HTPC Manager | 🈯 2022-01-04 | | | |
 | 156 | Steam | | | | |

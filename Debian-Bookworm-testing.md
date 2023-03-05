@@ -177,7 +177,7 @@
 | 150 | Mono | 🈯 | | | |
 | 151 | Prowlarr | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 |
 | 152 | Avahi-Daemon | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |
-| 153 | OctoPrint | 🈴 [Python 3.11](https://github.com/OctoPrint/OctoPrint/issues/4488) | 🈴 | 🈴 | 🈴 | 🈴 |
+| 153 | OctoPrint | 🈯 2023-03-05 | 🈯 | 🈯 | 🈯 | 🈯 |
 | 154 | Roon Server | 🈯 2022-02-09 | **not supported** | **not supported** | **not supported** |
 | 155 | HTPC Manager | 🈯 2022-01-04 | | | |
 | 156 | Steam | | | | |

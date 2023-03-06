@@ -25,7 +25,7 @@
 ### Software test matrix
 | ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 | RISC-V |
 |-----|-------|-------|-------|-------|--------|--------|
-| 0   | OpenSSH Client | 🈯 2022-03-26 | | | 🈯 | |
+| 0   | OpenSSH Client | 🈯 2022-03-26 | | | 🈯 2023-03-05 | |
 | 1   | Samba Client | 🈯 2022-03-26 | | | | |
 | 2   | Folding@Home | | | | | |
 | 3   | MC | | | | | |

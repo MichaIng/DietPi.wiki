@@ -138,7 +138,7 @@
 | 111 | UrBackup Server | 🈯 | 🈯 | 🈯 | 🈯 |
 | 112 | DXX-Rebirth | | | | |
 | 113 | Chromium | 🈯 2022-01-21 | 🈯 2022-01-21 | | |
-| 114 | Nextcloud | 🈯 | 🈯 | 🈯 | 🈯 |
+| 114 | Nextcloud | 🈯 (NC26) | 🈯 | 🈯 | 🈯 |
 | 115 | Webmin | 🈯 | 🈯 | 🈯 | 🈯 |
 | 116 | Medusa | | | | |
 | 117 | PiVPN | 🈯 | 🈯 | 🈯 | 🈯 |

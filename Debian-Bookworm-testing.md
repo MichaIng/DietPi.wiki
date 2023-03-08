@@ -1,5 +1,6 @@
 ### Release information
-- https://release.debian.org/
+- https://release.debian.org/ 
+- https://release.debian.org/bookworm/freeze_policy.html
 - https://wiki.debian.org/DebianBookworm
 - https://wiki.debian.org/DebianReleases
 

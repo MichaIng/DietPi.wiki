@@ -49,10 +49,7 @@ aSOFTWARE_AVAIL_G_HW_MODEL[$software_id,$i]=0
 
 E.g. to disable the install option for all non-RPi (0-9 are reserved for RPi):
 ```sh
-for ((i=10; i<=$MAX_G_HW_MODEL; i++))
-do
-	aSOFTWARE_AVAIL_G_HW_MODEL[$software_id,$i]=0
-done
+(( $G_HW_MODEL > 9 )) && aSOFTWARE_AVAIL_G_HW_MODEL[$software_id,$G_HW_MODEL]=0
 ```
 
 ## Add install code
@@ -89,14 +86,7 @@ fi
 ```sh
 if To_Uninstall 52 # Cuberite
 then
-	if [[ -f '/etc/systemd/system/cuberite.service' ]]
-	then
-		G_EXEC systemctl disable --now cuberite
-		G_EXEC rm /etc/systemd/system/cuberite.service
-	fi
-	[[ -d '/etc/systemd/system/cuberite.service.d' ]] && G_EXEC rm -R /etc/systemd/system/cuberite.service.d
-	getent passwd cuberite > /dev/null && G_EXEC userdel cuberite
-	getent group cuberite > /dev/null && G_EXEC groupdel cuberite
+	Remove_Service cuberite 1 1 # removes the "cuberite.service" ($1), a user ($2) and a group ($3) with the same name
 	[[ -d '/mnt/dietpi_userdata/cuberite' ]] && G_EXEC rm -R /mnt/dietpi_userdata/cuberite
 fi
 ```

@@ -54,7 +54,7 @@
 | 24  | MATE | 🈯 | 🈯 | 🈯 | 🈯 |
 | 25  | Xfce | 🈯 | 🈯 | 🈯 | 🈯 |
 | 26  | GNUstep | | | | |
-| 27  | TasmoAdmin | 🈯 2022-03-26 | | | |
+| 27  | TasmoAdmin | 🈯 2022-03-26 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
 | 28  | TigerVNC Server | | | | |
 | 29  | XRDP | 🈯 | 🈯 | 🈯 | 🈯 |
 | 30  | NoMachine | 🈯 | 🈯 | 🈯 | 🈯 |
@@ -66,7 +66,7 @@
 | 37  | Shairport Sync | 🈯 | 🈯 | 🈯 | 🈯 |
 | 38  | FreshRSS | | | | |
 | 39  | ReadyMedia | | | | |
-| 40  | Ampache | 🈯 2022-01-29 | | | |
+| 40  | Ampache | 🈯 2022-01-29 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
 | 41  | Emby Server | | | | |
 | 42  | Plex Media Server | 🈯 | | | |
 | 43  | Murmur | | | | |
@@ -74,26 +74,26 @@
 | 45  | Deluge | 🈯 | 🈯 | 🈯 | 🈯 |
 | 46  | qBittorrent | 🈯 | 🈯 | 🈯 | 🈯 |
 | 47  | ownCloud | 🈴 (PHP 8.x) | 🈴 | 🈴 | 🈴 | 🈴 |
-| 48  | Pydio | | | | |
+| 48  | Pydio | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
 | 49  | Gogs | 🈯 | 🈯 | 🈯 | 🈯 | 🈴 (MariaDB) |
 | 50  | Syncthing | 🈯 2022-02-10 | 🈯 | 🈯 | 🈯 |
 | 51  | OpenTyrian | | | | |
 | 52  | Cuberite | | | | |
 | 53  | MineOS | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
-| 54  | phpBB | 🈯 | | | |
-| 55  | WordPress | 🈯 2023-02-01 | 🈯 | 🈯 | 🈯 |
-| 56  | Single File PHP Gallery | | | | |
+| 54  | phpBB | 🈯 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
+| 55  | WordPress | 🈯 2023-02-01 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯 | 🈯 |
+| 56  | Single File PHP Gallery | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
 | 57  | BaiKal | | | | |
 | 58  | Tailscale | 🈯 | 🈯 | 🈯 | 🈯 |
-| 59  | RPi Cam Web Interface | | | | |
+| 59  | RPi Cam Web Interface | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
 | 60  | WiFi Hotspot | 🈯 | 🈯 | 🈯 | 🈯 |
 | 61  | Tor Hotspot | 🈯 | 🈯 | 🈯 | 🈯 |
 | 62  | Box86 | 🈯 | 🈯 | 🈯 | 🈯 |
-| 63  | LinuxDash | | | | |
-| 64  | phpSysInfo | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
+| 63  | LinuxDash | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
+| 64  | phpSysInfo | 🈯 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯 | 🈯 | 🈯 |
 | 65  | Netdata | 🈯 | 🈯 | 🈯 | 🈯 |
 | 66  | RPi-Monitor | | | | |
-| 67  | Firefox | 🈯 | 🈯 | 🈯 | 🈯 |
+| 67  | Firefox | 🈯 | 🈴 (since Bullseye) | 🈯 | 🈯 |
 | 68  | Remot3.it | | | | |
 | 69  | RPi.GPIO | | | | |
 | 70  | WiringPi | | | | |
@@ -101,25 +101,25 @@
 | 72  | I2C | | | | |
 | 73  | Fail2Ban | 🈯 | 🈯 | 🈯 | 🈯 |
 | 74  | InfluxDB | 🈯 | 🈯 | 🈯 | 🈯 |
-| 75  | LASP | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
-| 76  | LAMP | 🈯 2022-03-26 | 🈯 | 🈯| 🈯 |
+| 75  | LASP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
+| 76  | LAMP | 🈯 2022-03-26 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
 | 77  | Grafana | 🈯 🈯 | 🈯| 🈯 |
-| 78  | LESP | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
-| 79  | LEMP | 🈯 2022-03-26 | 🈯 | 🈯| 🈯 |
+| 78  | LESP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
+| 79  | LEMP | 🈯 2022-03-26 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
 | 80  | Ubooquity | | | | |
-| 81  | LLSP | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
-| 82  | LLMP | 🈯 2022-03-26 | 🈯 | 🈯| 🈯 |
+| 81  | LLSP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
+| 82  | LLMP | 🈯 2022-03-26 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
 | 83  | Apache2 | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
 | 84  | Lighttpd | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
 | 85  | Nginx | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
 | 86  | Roon Extension Manager | 🈯 2022-02-09 | **not supported** | | |
 | 87  | SQLite | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 |
 | 88  | MariaDB | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | |
-| 89  | PHP | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
-| 90  | phpMyAdmin | | | | |
+| 89  | PHP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
+| 90  | phpMyAdmin | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) | | |
 | 91  | Redis | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | |
 | 92  | Certbot | 🈯 | 🈯 | 🈯| 🈯 |
-| 93  | Pi-hole | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
+| 93  | Pi-hole | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
 | 94  | ProFTPD | | | | |
 | 95  | vsftpd | | | | |
 | 96  | Samba Server | 🈯 2022-03-26 | 🈯 | 🈯| 🈯 |
@@ -185,15 +185,15 @@
 | 156 | Steam | | | | |
 | 157 | Home Assistant | 🈯 | 🈯 | 🈯 | 🈯 2022-01-07 |
 | 158 | MinIO | | | | |
-| 159 | Allo GUI full | 🈯 2022-03-05 | | | |
-| 160 | Allo GUI | 🈯 2022-03-05 | | | |
+| 159 | Allo GUI full | 🈯 2022-03-05 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
+| 160 | Allo GUI | 🈯 2022-03-05 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
 | 161 | FuguHub | 🈯 2022-01-09 | | | |
 | 162 | Docker | 🈯 2022-02-10 | | | 🈯 2023-03-05 |
 | 163 | GMediaRender | 🈯 | 🈯 | 🈯 | 🈯 |
 | 164 | Nukkit | | | | |
 | 165 | Gitea | 🈯 | 🈯 | 🈯 | 🈯 |
 | 166 | PI-SPC | | | | |
-| 167 | Raspotify | 🈯 2022-02-03 | | | |
+| 167 | Raspotify | | 🈯 2022-02-03 | | |
 | 168 | Nextcloud Talk | 🈯 (with NC26) | 🈯 | 🈯 | 🈯 |
 | 169 | Google AIY | | | | |
 | 170 | UnRAR | 🈯 | 🈯 | 🈯 | 🈯 |

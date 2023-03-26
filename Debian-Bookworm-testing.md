@@ -139,7 +139,7 @@
 | 110 | NFS Client | 🈯 2022-03-26 | 🈯 | 🈯| 🈯 |
 | 111 | UrBackup Server | 🈯 | 🈯 | 🈯 | 🈯 |
 | 112 | DXX-Rebirth | | | | |
-| 113 | Chromium | 🈯 2022-01-21 | 🈯 2022-01-21 | | |
+| 113 | Chromium | 🈯 2022-01-21 | 🈴 (since Bullseye) 2023-03-26 | | |
 | 114 | Nextcloud | 🈯 (NC26) | 🈯 | 🈯 | 🈯 |
 | 115 | Webmin | 🈯 | 🈯 | 🈯 | 🈯 |
 | 116 | Medusa | | | | |

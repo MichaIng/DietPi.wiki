@@ -56,7 +56,7 @@ E.g. to disable the install option for all non-RPi (0-9 are reserved for RPi):
 #### Related functions: `Install_Software()`
 #### Example:
 ```sh
-if To_Install 41 # Emby Server
+if To_Install 41 emby-server # Emby Server
 then
 	case $G_HW_ARCH in
 		2) local arch='armhf';;
@@ -74,7 +74,8 @@ then
 	Download_Test_Media
 fi
 ```
-- The argument passed to `To_Install ` needs to match the `software_id` chosen above.
+- The first argument passed to `To_Install` needs to match the `software_id` chosen above.
+- The second argument is optional and the software's service name. This is used to unmask the service before starting the software and to enable and start it after all installs have finished. These are often only failsafe steps since usually the service is not masked and enabled automatically on package install.
 - `G_CHECK_URL "$INSTALL_URL_ADDRESS"` can be used to check if the URL is actually available.
 - `Download_Install "<URL>"` includes the URL check, downloads the resource and automatically installs DEB packages or extracts archives, based on file type.
 - `aDEPS=('<pkg_name1>' '<pkg_name2>' ...)` can be used to have APT packages installed in parallel to the resource download, if required. This has to be defined prior to `Download_Install` call to be handled.

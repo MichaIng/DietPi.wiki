@@ -75,7 +75,7 @@ then
 fi
 ```
 - The first argument passed to `To_Install` needs to match the `software_id` chosen above.
-- The second argument is optional and the software's service name. This is used to unmask the service before starting the installation and to enable it after all installs have finished. These are often only failsafe steps since usually the service is not masked and enabled automatically on package install.
+- The second argument is optional and the software's service name. This is used to unmask the service before starting the installation and to enable it after all installs have finished. These are often only failsafe steps since usually the service is not masked and enabled automatically when installed via DEB package.
 - `G_CHECK_URL "$INSTALL_URL_ADDRESS"` can be used to check if the URL is actually available.
 - `Download_Install "<URL>"` includes the URL check, downloads the resource and automatically installs DEB packages or extracts archives, based on file type.
 - `aDEPS=('<pkg_name1>' '<pkg_name2>' ...)` can be used to have APT packages installed in parallel to the resource download, if required. This has to be defined prior to `Download_Install` call to be handled.

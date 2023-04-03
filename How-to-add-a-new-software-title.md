@@ -93,3 +93,4 @@ fi
 ```
 - Similar to install/config code but runs when software the title has been selected for uninstall.
 - Purge related APT/DEB packages, remove created services, users, files and directories.
+- The `Remove_Service` function is a shortcut for removing any systemd and init.d service given by the first argument. The second argument is an optional username which shall be removed, or `1` if it matches the service name. The 3rd argument is an optional group name to remove, or `1` if it matches the service name.

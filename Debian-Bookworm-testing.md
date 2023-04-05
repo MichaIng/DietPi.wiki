@@ -166,7 +166,7 @@
 | 137 | mjpg-streamer | | | | |
 | 138 | VirtualHere | | | | |
 | 139 | SABnzbd | | | | |
-| 140 | Domoticz | | | | |
+| 140 | Domoticz | 🈴 2023-04-05 [libssl3](https://github.com/domoticz/domoticz/issues/5233) | 🈴 | 🈴 | 🈴 | 🈴 |
 | 141 | Spotify Connect Web | | | | |
 | 142 | MicroK8s | 🈯 2022-02-11 | | | |
 | 143 | Koel | 🈯 | 🈯 | 🈯 | 🈯 |

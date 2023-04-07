@@ -112,7 +112,7 @@
 | 95  | vsftpd | APT | | | | |
 | 96  | Samba Server | APT | | | | 6.20 |
 | 97  | OpenVPN | APT | | | | |
-| 98  | HAProxy | Source build | 2.7.5 | https://www.haproxy.org/download/ | reinstall | 6.29 |
+| 98  | HAProxy | Source build | 2.7.6 | https://www.haproxy.org/download/ | reinstall | 6.29 |
 | 99  | Prometheus Node Exporter | tarball | latest | https://api.github.com/repos/prometheus/node_exporter/releases/latest | | |
 | 100 | PiJuice | APT | | | | |
 | 101 | Logrotate | APT | | | | |

@@ -197,7 +197,7 @@
 | 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |
 | 181 | PaperMC | jar | lastest | https://papermc.io/ci/ | | |
 | 182 | Unbound | APT | | | | |
-| 183 | vaultwarden | DEB (own builds | v1.28.1 | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
+| 183 | vaultwarden | DEB (own builds) | v1.28.1 | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
 | 184 | Tor Relay | APT | | | | |
 | 185 | Portainer | docker run | | | | |
 | 186 | IPFS Node | binary | latest | https://dist.ipfs.io/go-ipfs | | |

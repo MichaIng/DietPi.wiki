@@ -63,12 +63,12 @@
 | 46  | qBittorrent | APT | | | | |
 | 47  | ownCloud | tarball | latest | https://download.owncloud.org/community/ | internal | 6.23 |
 | 48  | Pydio | tarball | latest | https://download.pydio.com/pub/core/ci/ | | 6.23 |
-| 49  | Gogs | tarball (ARMv6: own zip) | ARMv6: 0.9.141 | https://github.com/gogits/gogs/releases | | |
+| 49  | Gogs | tarball (ARMv6: own 7z) | ARMv6: 0.13.0 | https://github.com/gogits/gogs/releases | | |
 | 50  | Syncthing | tarball | latest | https://api.github.com/repos/syncthing/syncthing/releases/latest | | 6.27 |
 | 51  | OpenTyrian | Binary (own build) | 2.1 | https://github.com/opentyrian/opentyrian/releases | | |
 | 52  | Cuberite | tarball | latest | | | |
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
-| 54  | phpBB | tarball | 3.3.9 | https://www.phpbb.com/downloads/ | web UI | |
+| 54  | phpBB | tarball | 3.3.10  | https://www.phpbb.com/downloads/ | web UI | |
 | 55  | WordPress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | zip | latest | https://sye.dk/sfpg/?latest | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |

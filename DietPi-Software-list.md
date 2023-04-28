@@ -221,3 +221,4 @@
 | 203 | Readarr | tarball | latest | https://api.github.com/repos/Readarr/Readarr/releases | reinstall | |
 | 204 | Navidrome | tarball | latest | https://api.github.com/repos/navidrome/navidrome/releases/latest | reinstall | |
 | 205 | Homer | zip | latest | https://github.com/bastienwirtz/homer/releases/latest | reinstall | |
+| 206 | openHAB | APT (official) | https://openhab.jfrog.io/artifactory/openhab-linuxpkg | | |

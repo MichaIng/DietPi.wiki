@@ -2,15 +2,13 @@
 #### Collect useful information for developers
 - **ID**: DietPi-Software internal ID, which can be used for automated install: `dietpi-software install <id>`
 - **Title**: Software name
+- **Install method**: E.g. APT, APT (custom repo), DEB (outside of repo), binary download, source build
 - **Version**: The version DietPi-Software currently installs
 - **Source**: Download/Source links to check for current versions, if applicable
+- **Update method** (relevant for non-package installs only): E.g. Internal UI/CLI updater, external updater, re-download/install
 - **Reinstall**: If/on which version DietPi-Update will reinstall this software title
 
-#### WIP
-- **Install method**: E.g. APT, APT (custom repo), DPKG (outside of repo), binary download, source build
-
 #### ToDo
-- **Update method** (relevant for non-package installs only): E.g. Internal UI/CLI updater, external updater, re-download/install
 - **Reinstall handling**: E.g. Overwrite, Merge, config/data backup, Skip, ask user
 
 | ID  | Title | Install method | Version | Source | Update method | Reinstall |

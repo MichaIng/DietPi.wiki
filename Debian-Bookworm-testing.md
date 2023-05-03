@@ -76,7 +76,7 @@
 | 46  | qBittorrent | 🈯 | 🈯 | 🈯 | 🈯 |
 | 47  | ownCloud | 🈴 (PHP 8.x) | 🈴 | 🈴 | 🈴 | 🈴 |
 | 48  | Pydio | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |
-| 49  | Gogs | 🈯 | 🈯 | 🈯 | 🈯 | 🈴 (MariaDB) |
+| 49  | Gogs | 🈯 | 🈯 | 🈯 | 🈯 | 🈴 [see](https://github.com/gogs/gogs/releases) |
 | 50  | Syncthing | 🈯 2022-02-10 | 🈯 | 🈯 | 🈯 |
 | 51  | OpenTyrian | | | | |
 | 52  | Cuberite | | | | |

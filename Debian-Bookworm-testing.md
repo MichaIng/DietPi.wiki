@@ -28,7 +28,7 @@
 ### Software test matrix
 | ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 | RISC-V |
 |-----|-------|-------|-------|-------|--------|--------|
-| 0   | OpenSSH Client | 🈯 2022-03-26 | 🈯 | 🈯 | 🈯 2023-03-05 | 🈯 |
+| 0   | OpenSSH Client | 🈯 2022-03-26 | 🈯 | 🈯 | 🈯 2023-03-05 | 🈯 2023-05-03 |
 | 1   | Samba Client | 🈯 2022-03-26 | 🈯 | 🈯 | 🈯 | 🈯 |
 | 2   | Folding@Home | | | | | |
 | 3   | MC | | | | | |
@@ -102,7 +102,7 @@
 | 72  | I2C | | | | |
 | 73  | Fail2Ban | 🈯 | 🈯 | 🈯 | 🈯 |
 | 74  | InfluxDB | 🈯 | 🈯 | 🈯 | 🈯 |
-| 75  | LASP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
+| 75  | LASP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 | 🈯 2023-05-03 |
 | 76  | LAMP | 🈯 2022-03-26 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
 | 77  | Grafana | 🈯 🈯 | 🈯| 🈯 |
 | 78  | LESP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
@@ -110,17 +110,17 @@
 | 80  | Ubooquity | | | | |
 | 81  | LLSP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
 | 82  | LLMP | 🈯 2022-03-26 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
-| 83  | Apache2 | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
+| 83  | Apache2 | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 | 🈯 2023-05-03 |
 | 84  | Lighttpd | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
 | 85  | Nginx | 🈯 2022-01-04 | 🈯 | 🈯| 🈯 |
 | 86  | Roon Extension Manager | 🈯 2022-02-09 | **not supported** | | |
 | 87  | SQLite | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 | 🈯 2022-07-23 |
-| 88  | MariaDB | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | |
-| 89  | PHP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
+| 88  | MariaDB | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2023-05-03 | 🈯 2023-05-03 |
+| 89  | PHP | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯 | 🈯 | 🈯 2023-05-03 |
 | 90  | phpMyAdmin | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) | | |
-| 91  | Redis | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | |
+| 91  | Redis | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2023-05-03 | 🈯 2023-05-03 |
 | 92  | Certbot | 🈯 | 🈯 | 🈯| 🈯 |
-| 93  | Pi-hole | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯| 🈯 |
+| 93  | Pi-hole | 🈯 2022-01-04 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | 🈯 | 🈯 | 🈴 [soon](https://github.com/pi-hole/pi-hole/pull/5196) |
 | 94  | ProFTPD | | | | |
 | 95  | vsftpd | | | | |
 | 96  | Samba Server | 🈯 2022-03-26 | 🈯 | 🈯| 🈯 |
@@ -131,8 +131,8 @@
 | 101 | Logrotate | 🈯 | 🈯 | 🈯| 🈯 |
 | 102 | Rsyslog | 🈯 | 🈯 | 🈯| 🈯 |
 | 103 | DietPi-RAMlog | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 | 🈯 2022-01-03 |
-| 104 | Dropbear | 🈯 2022-01-09 | 🈯 | 🈯 | 🈯 |
-| 105 | OpenSSH Server | 🈯 2022-01-21 | 🈯 | 🈯| 🈯 |
+| 104 | Dropbear | 🈯 2022-01-09 | 🈯 | 🈯 | 🈯 | 🈯 2023-05-03 |
+| 105 | OpenSSH Server | 🈯 2022-01-21 | 🈯 | 🈯| 🈯 | 🈯 2023-05-03 |
 | 106 | Lidarr | 🈯 | 🈯 | 🈯 | 🈯 |
 | 107 | rTorrent | 🈯 | 🈯 | 🈯 | 🈯 |
 | 108 | Amiberry | 🈯 | 🈯 | 🈯 | 🈯 |
@@ -141,7 +141,7 @@
 | 111 | UrBackup Server | 🈯 | 🈯 | 🈯 | 🈯 |
 | 112 | DXX-Rebirth | | | | |
 | 113 | Chromium | 🈯 2022-01-21 | 🈴 (since Bullseye) 2023-03-26 | | |
-| 114 | Nextcloud | 🈯 (NC26) | 🈯 | 🈯 | 🈯 |
+| 114 | Nextcloud | 🈯 (NC26) | 🈯 | 🈯 | 🈯 | 🈯 2023-05-03 |
 | 115 | Webmin | 🈯 | 🈯 | 🈯 | 🈯 |
 | 116 | Medusa | | | | |
 | 117 | PiVPN | 🈯 | 🈯 | 🈯 | 🈯 |
@@ -223,11 +223,11 @@
 | 193 | K3s | 🈯 | 🈯 | 🈯 | 🈯 |
 | 194 | PostgreSQL | 🈯 | 🈯 | 🈯 | 🈯 |
 | 195 | youtube-dl | |🈯 | 🈯 | 🈯 | 🈯 |
-| 196 | Java JRE | 🈯 2022-01-09 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
+| 196 | Java JRE | 🈯 2022-01-09 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2023-05-03 |
 | 197 | Box64 | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
 | 198 | File Browser | 🈯 | 🈯 | 🈯 | 🈯 |
 | 199 | Spotifyd | | | | |
-| 200 | DietPi-Dashboard | 🈯 2022-01-03 | | | |
+| 200 | DietPi-Dashboard | 🈯 2022-01-03 | | | | 🈴 [see](https://github.com/ravenclaw900/DietPi-Dashboard/pull/504) |
 | 201 | ZeroTier | 🈯 | 🈯 | 🈯 | 🈯 |
 | 202 | Rclone | 🈯 | 🈯 | 🈯 | 🈯 |
 | 203 | Readarr | 🈯 2022-07-23 | **not supported** | 🈯 2022-07-23 | 🈯 2022-07-23 |

@@ -220,3 +220,6 @@
 | 204 | Navidrome | tarball | latest | https://api.github.com/repos/navidrome/navidrome/releases/latest | reinstall | |
 | 205 | Homer | zip | latest | https://github.com/bastienwirtz/homer/releases/latest | reinstall | |
 | 206 | openHAB | APT (official) | https://openhab.jfrog.io/artifactory/openhab-linuxpkg | | |
+| 207 | Moonlight (CLI) | APT (official) | https://github.com/moonlight-stream/moonlight-embedded/wiki/Packages | | |
+| 208 | Moonlight (GUI) | APT (official) | https://github.com/moonlight-stream/moonlight-docs/wiki/Installing-Moonlight-Qt-on-Raspberry-Pi-4 | | |
+| 209 | Restic | binary | hhttps://github.com/restic/restic/releases | | |

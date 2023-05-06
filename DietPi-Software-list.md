@@ -222,4 +222,4 @@
 | 206 | openHAB | APT (official) | https://openhab.jfrog.io/artifactory/openhab-linuxpkg | | |
 | 207 | Moonlight (CLI) | APT (official) | https://github.com/moonlight-stream/moonlight-embedded/wiki/Packages | | |
 | 208 | Moonlight (GUI) | APT (official) | https://github.com/moonlight-stream/moonlight-docs/wiki/Installing-Moonlight-Qt-on-Raspberry-Pi-4 | | |
-| 209 | Restic | binary | hhttps://github.com/restic/restic/releases | | |
+| 209 | Restic | binary | https://github.com/restic/restic/releases | | |

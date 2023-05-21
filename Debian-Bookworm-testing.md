@@ -64,7 +64,7 @@
 | 33  | Airsonic-Advanced | 🈯 2022-01-09 | 🈯 | 🈯 | 🈯 |
 | 35  | Logitech Media Server | 🈴 (perl 5.36) | 🈴 | 🈴 | 🈴 | 🈴 |
 | 36  | Squeezelite | 🈯 | 🈯 | 🈯 | 🈯 |
-| 37  | Shairport Sync | 🈯 | 🈯 | 🈯 | 🈯 |
+| 37  | Shairport Sync | 🈯 2023-05-21 | 🈯 2023-05-21 | 🈯 2023-05-21 | 🈯 2023-05-21 | 🈯 2023-05-21 |
 | 38  | FreshRSS | | | | |
 | 39  | ReadyMedia | | | | |
 | 40  | Ampache | 🈯 2022-01-29 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-03-26 | | |

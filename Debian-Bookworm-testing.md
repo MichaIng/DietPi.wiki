@@ -62,7 +62,7 @@
 | 31  | Kodi | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |
 | 32  | ympd | 🈴 2023-05-29 [libssl3](https://github.com/domoticz/domoticz/issues/5233) | 🈴 | 🈴 | 🈴 | 🈴 |
 | 33  | Airsonic-Advanced | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 |
-| 35  | Logitech Media Server | 🈴 (perl 5.36) | 🈴 | 🈴 | 🈴 | 🈴 |
+| 35  | Logitech Media Server | 🈴 perl 5.36 | 🈴 | 🈴 | 🈴 | 🈴 |
 | 36  | Squeezelite | 🈯 | 🈯 | 🈯 | 🈯 | |
 | 37  | Shairport Sync | 🈯 2023-05-21 | 🈯 2023-05-21 | 🈯 2023-05-21 | 🈯 2023-05-21 | 🈯 2023-05-21 |
 | 38  | FreshRSS | 🈯 2023-05-29 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |
@@ -74,11 +74,11 @@
 | 44  | Transmission | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 |
 | 45  | Deluge | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 |
 | 46  | qBittorrent | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 |
-| 47  | ownCloud | 🈴 (PHP 8.x) | 🈴 | 🈴 | 🈴 | 🈴 |
-| 48  | Pydio | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | | |
-| 49  | Gogs | 🈯 | 🈯 | 🈯 | 🈯 | 🈴 [see](https://github.com/gogs/gogs/releases) |
-| 50  | Syncthing | 🈯 2022-02-10 | 🈯 | 🈯 | 🈯 |
-| 51  | OpenTyrian | | | | |
+| 47  | ownCloud | 🈴 PHP 8.x | 🈴 | 🈴 | 🈴 | 🈴 |
+| 48  | Pydio | 🈯 2023-05-30 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 |
+| 49  | Gogs | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈴 [see](https://github.com/gogs/gogs/releases) |
+| 50  | Syncthing | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 |
+| 51  | OpenTyrian | **not supported** | 🈯 2023-05-30 | 🈯 2023-05-30 | **not supported** | **not supported** |
 | 52  | Cuberite | | | | |
 | 53  | MineOS | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
 | 54  | phpBB | 🈯 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | | |

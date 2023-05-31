@@ -83,13 +83,13 @@
 | 53  | MineOS | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
 | 54  | phpBB | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
 | 55  | WordPress | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
-| 56  | Single File PHP Gallery | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | | |
-| 57  | BaiKal | | | | |
-| 58  | Tailscale | 🈯 | 🈯 | 🈯 | 🈯 |
-| 59  | RPi Cam Web Interface | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | | |
-| 60  | WiFi Hotspot | 🈯 | 🈯 | 🈯 | 🈯 |
-| 61  | Tor Hotspot | 🈯 | 🈯 | 🈯 | 🈯 |
-| 62  | Box86 | 🈯 | 🈯 | 🈯 | 🈯 |
+| 56  | Single File PHP Gallery | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
+| 57  | BaiKal | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
+| 58  | Tailscale | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
+| 59  | RPi Cam Web Interface | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
+| 60  | WiFi Hotspot | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
+| 61  | Tor Hotspot | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
+| 62  | Box86 | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
 | 63  | LinuxDash | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | | |
 | 64  | phpSysInfo | 🈯 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 | 🈯 | 🈯 |
 | 65  | Netdata | 🈯 | 🈯 | 🈯 | 🈯 |

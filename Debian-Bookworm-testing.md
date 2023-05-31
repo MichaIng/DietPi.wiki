@@ -79,10 +79,10 @@
 | 49  | Gogs | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈴 [see](https://github.com/gogs/gogs/releases) |
 | 50  | Syncthing | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 | 🈯 2023-05-30 |
 | 51  | OpenTyrian | **not supported** | 🈯 2023-05-30 | 🈯 2023-05-30 | **not supported** | **not supported** |
-| 52  | Cuberite | | | | |
-| 53  | MineOS | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 | 🈯 2022-01-21 |
-| 54  | phpBB | 🈯 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | | |
-| 55  | WordPress | 🈯 2023-02-01 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 | 🈯 |
+| 52  | Cuberite | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | **not supported** |
+| 53  | MineOS | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
+| 54  | phpBB | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
+| 55  | WordPress | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
 | 56  | Single File PHP Gallery | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | | |
 | 57  | BaiKal | | | | |
 | 58  | Tailscale | 🈯 | 🈯 | 🈯 | 🈯 |

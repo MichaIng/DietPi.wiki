@@ -83,7 +83,7 @@
 | 53  | MineOS | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
 | 54  | phpBB | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
 | 55  | WordPress | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
-| 56  | Single File PHP Gallery | | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
+| 56  | Single File PHP Gallery | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
 | 57  | BaiKal | 🈯 2023-05-31 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
 | 58  | Tailscale | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 | 🈯 2023-05-31 |
 | 59  | RPi Cam Web Interface | **not supported** | 🈴 2023-05-31 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) | 🈴 2023-05-31 [gpac](https://packages.debian.org/gpac) | **not supported** | **not supported** |
@@ -93,10 +93,10 @@
 | 63  | LinuxDash | 🈯 2023-06-01 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 |
 | 64  | phpSysInfo | 🈯 2023-06-01 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 |
 | 65  | Netdata | 🈯 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 |
-| 66  | RPi-Monitor | | | | |
+| 66  | RPi-Monitor | **not supported** | 🈯 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 | **not supported** |
 | 67  | Firefox | 🈯 2023-05-29 | **not supported** | 🈯 2023-05-29 | 🈯 2023-05-29 | **not supported** |
-| 68  | Remot3.it | | | | |
-| 69  | RPi.GPIO | | | | |
+| 68  | Remote.It | 🈯 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 | **not supported** |
+| 69  | RPi.GPIO | **not supported** | 🈯 2023-06-01 | 🈯 2023-06-01 | 🈯 2023-06-01 | **not supported** |
 | 70  | WiringPi | | | | |
 | 71  | WebIOPi | | | | |
 | 72  | I2C | | | | |

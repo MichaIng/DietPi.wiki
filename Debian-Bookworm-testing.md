@@ -168,7 +168,7 @@
 | 138 | VirtualHere | 🈯 2023-06-06 | 🈯 2023-06-06 | 🈯 2023-06-06 | 🈯 2023-06-06 | 🈯 2023-06-06 |
 | 139 | SABnzbd | 🈯 2023-06-06 | 🈯 2023-06-06 | 🈯 2023-06-06 | 🈯 2023-06-06 | 🈯 2023-06-06 |
 | 140 | Domoticz | 🈴 2023-06-02 [libssl3](https://github.com/domoticz/domoticz/issues/5233) | 🈴 | 🈴 | 🈴 | 🈴 |
-| 141 | Spotify Connect Web | | | | | |
+| 141 | Spotify Connect Web | **not supported** | **not supported** | | **not supported** | **not supported** |
 | 142 | MicroK8s | 🈯 2022-02-11 | | | | **not supported** |
 | 143 | Koel | 🈯 | 🈯 | 🈯 | 🈯 |
 | 144 | Sonarr | 🈯 | 🈯 | 🈯 | 🈯 |

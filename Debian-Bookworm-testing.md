@@ -170,9 +170,9 @@
 | 140 | Domoticz | 🈴 2023-06-02 [libssl3](https://github.com/domoticz/domoticz/issues/5233) | 🈴 | 🈴 | 🈴 | 🈴 |
 | 141 | Spotify Connect Web | **not supported** | **not supported** | | **not supported** | **not supported** |
 | 142 | MicroK8s | 🈯 2022-02-11 | | | | **not supported** |
-| 143 | Koel | 🈯 | 🈯 | 🈯 | 🈯 |
-| 144 | Sonarr | 🈯 | 🈯 | 🈯 | 🈯 |
-| 145 | Radarr | 🈯 | 🈯 | 🈯 | 🈯 |
+| 143 | Koel | 🈯 2023-06-07 | 🈯 2023-06-07 | 🈯 2023-06-07 | 🈯 2023-06-07 | 🈯 2023-06-07 |
+| 144 | Sonarr | 🈯 2023-06-07 | 🈯 2023-06-07 | 🈯 2023-06-07 | 🈯 2023-06-07 | **not supported** |
+| 145 | Radarr | 🈯 2023-06-07 | 🈯 2023-06-07 | 🈯 2023-06-07 | 🈯 2023-06-07 | **not supported** |
 | 146 | Tautulli | 🈯 2022-02-10 | | | |
 | 147 | Jackett | 🈯 | 🈯 | 🈯 | 🈯 |
 | 148 | myMPD | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 | 🈯 2022-01-02 |

@@ -181,7 +181,7 @@
 | 151 | Prowlarr | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | **not supported** |
 | 152 | Avahi-Daemon | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 |
 | 153 | OctoPrint | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 |
-| 154 | Roon Server | 🈯 2022-02-09 | **not supported** | **not supported** | **not supported** |
+| 154 | Roon Server | 🈯 2023-06-08 | **not supported** | **not supported** | **not supported** | **not supported** |
 | 155 | HTPC Manager | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 |
 | 156 | Steam | 🈯 2023-06-08 | **not supported** | 🈯 2023-06-08 | **not supported** | **not supported** |
 | 157 | Home Assistant | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 |

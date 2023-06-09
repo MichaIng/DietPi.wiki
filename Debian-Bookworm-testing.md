@@ -190,14 +190,14 @@
 | 160 | Allo GUI | 🈯 2023-06-09 | 🈴 2023-06-09 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 |
 | 161 | FuguHub | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | **not supported** |
 | 162 | Docker | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | **not supported** |
-| 163 | GMediaRender | 🈯 | 🈯 | 🈯 | 🈯 | |
-| 164 | Nukkit | | | | | |
-| 165 | Gitea | 🈯 | 🈯 | 🈯 | 🈯 | **not supported** |
-| 166 | PI-SPC | **not supported** | | | | **not supported** |
-| 167 | Raspotify | | 🈯 2022-02-03 | | |
-| 168 | Nextcloud Talk | 🈯 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 | 🈯 |
-| 169 | Google AIY | | | | |
-| 170 | UnRAR | 🈯 | 🈯 | 🈯 | 🈯 |
+| 163 | GMediaRender | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09  |
+| 164 | Nukkit | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09  |
+| 165 | Gitea | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | **not supported** |
+| 166 | PI-SPC | **not supported** | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | **not supported** |
+| 167 | Raspotify | | 🈯 2022-02-03 | | | **not supported** |
+| 168 | Nextcloud Talk | 🈯 2023-06-09 | 🈴 2023-06-09 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 |
+| 169 | Google AIY | | | | | |
+| 170 | UnRAR | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
 | 171 | frp | | | | |
 | 172 | WireGuard | 🈯 | | 🈯 | 🈯 |
 | 173 | LXQt | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |

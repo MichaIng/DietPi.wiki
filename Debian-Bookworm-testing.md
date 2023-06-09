@@ -185,15 +185,15 @@
 | 155 | HTPC Manager | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 |
 | 156 | Steam | 🈯 2023-06-08 | **not supported** | 🈯 2023-06-08 | **not supported** | **not supported** |
 | 157 | Home Assistant | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 | 🈯 2023-06-08 |
-| 158 | MinIO | | | | |
-| 159 | Allo GUI full | 🈯 2022-03-05 | 🈴 2023-05-30 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) | | |
-| 160 | Allo GUI | 🈯 2022-03-05 | 🈴 2023-05-30 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) | | |
-| 161 | FuguHub | 🈯 2022-01-09 | | | |
-| 162 | Docker | 🈯 2022-02-10 | | | 🈯 2023-03-05 | **not supported** |
-| 163 | GMediaRender | 🈯 | 🈯 | 🈯 | 🈯 |
-| 164 | Nukkit | | | | |
-| 165 | Gitea | 🈯 | 🈯 | 🈯 | 🈯 |
-| 166 | PI-SPC | | | | |
+| 158 | MinIO | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 |
+| 159 | Allo GUI full | 🈯 2023-06-09 | 🈴 2023-06-09 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 |
+| 160 | Allo GUI | 🈯 2023-06-09 | 🈴 2023-06-09 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 |
+| 161 | FuguHub | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 |
+| 162 | Docker | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | 🈯 2023-06-09 | **not supported** |
+| 163 | GMediaRender | 🈯 | 🈯 | 🈯 | 🈯 | |
+| 164 | Nukkit | | | | | |
+| 165 | Gitea | 🈯 | 🈯 | 🈯 | 🈯 | **not supported** |
+| 166 | PI-SPC | **not supported** | | | | **not supported** |
 | 167 | Raspotify | | 🈯 2022-02-03 | | |
 | 168 | Nextcloud Talk | 🈯 | 🈴 [PHP 8.2](https://bugs.launchpad.net/raspbian/+bug/2012833) 2023-05-30 | 🈯 | 🈯 |
 | 169 | Google AIY | | | | |

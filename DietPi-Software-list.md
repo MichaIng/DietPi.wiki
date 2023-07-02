@@ -45,7 +45,7 @@
 | 29  | XRDP | APT | | | | 6.8 |
 | 30  | NoMachine | DEB (official) | 8.6.1_3 | https://downloads.nomachine.com/ | reinstall | |
 | 31  | Kodi | APT | | | | 6.1 |
-| 32  | ympd | Own build | 1.2.3 | https://github.com/notandy/ympd/releases | | 6.12 | 
+| 32  | ympd | DEB (own builds) | latest commit | https://github.com/SuperBFG7/ympd/tree/master | | 8.19 | 
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 8.0 |
 | 34  | PHP Composer | Binary | latest | https://getcomposer.org/composer-stable.phar | | |
 | 35  | Logitech Media Server | DEB | latest 8.2 | http://downloads.slimdevices.com/ | | 6.5 |

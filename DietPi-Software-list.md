@@ -154,7 +154,6 @@
 | 138 | VirtualHere | Binary | | https://virtualhere.com/usb_server_software | | |
 | 139 | SABnzbd | tarball | master | https://github.com/sabnzbd/sabnzbd/releases | | 6.23 |
 | 140 | Domoticz | tarball | stable | https://www.domoticz.com/downloads/ | | |
-| 141 | Spotify Connect Web | tarball | Alpha 0.0.4 | https://github.com/Fornoth/spotify-connect-web/releases | | | 
 | 142 | MicroK8s | snap | latest | https://microk8s.io/ | | | 
 | 143 | Koel | tarball  | latest | https://github.com/phanan/koel/releases | | 6.12 |
 | 144 | Sonarr | APT (official)<br>ARMv8: tarball (official) | | http://apt.sonarr.tv/dists/develop/<br>http://download.sonarr.tv/v2/develop/mono/ | | 6.18 |
@@ -190,7 +189,6 @@
 | 174 | GIMP | APT | | | | |
 | 175 | Xfce4 Power | APT | | | | |
 | 176 | Mycroft AI | Git clone | master | https://github.com/MycroftAI/mycroft-core.git | | |
-| 177 | Firefox Sync Server | tarball | fixed commit | https://github.com/mozilla-services/syncserver | | |
 | 178 | Jellyfin | APT (official repo) | | https://repo.jellyfin.org/debian/ | | |
 | 179 | Komga | jar | latest | https://api.github.com/repos/gotson/komga/releases/latest | | |
 | 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |
@@ -223,3 +221,4 @@
 | 207 | Moonlight (CLI) | APT (official) | | https://github.com/moonlight-stream/moonlight-embedded/wiki/Packages | | |
 | 208 | Moonlight (GUI) | APT (official) | | https://github.com/moonlight-stream/moonlight-docs/wiki/Installing-Moonlight-Qt-on-Raspberry-Pi-4 | | |
 | 209 | Restic | binary | latest | https://github.com/restic/restic/releases | | |
+| 210 | MediaWiki | archive | latest | https://www.mediawiki.org/wiki/Download | | |

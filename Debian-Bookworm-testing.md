@@ -13,7 +13,7 @@
         With Bookworm we hence need to place `crda` with `wireless-regdb` itself. This breaks images with older kernel. Odroid XU4 will be updated to at least Linux 5.4 until then, Sparky SBC and NanoPi M2 most likely not. We could keep up support with an own package build or the one from Bullseye, but probably it is time to stop supporting SBCs where kernel development is stalled. For NanoPi M2 there is Linux 4.4 possible and we may simply try to run the Debian installer on it. Both SBCs are EOL/"discontinued", not produced or sold anymore.
     - Done with: https://github.com/MichaIng/DietPi/commit/959c5b8
 - [ ] Replace [p7zip](https://packages.debian.org/p7zip) with [7zip](https://packages.debian.org/7zip). Probably enable the same for older Debian versions with own package builds.
-- [ ] Look at `kmod` update, which might affect the `dietpi-config` sound card selection: https://salsa.debian.org/md/kmod/-/commit/23cbe66
+- [x] Look at `kmod` update, which might affect the `dietpi-config` sound card selection: https://salsa.debian.org/md/kmod/-/commit/23cbe66
     ```
     kmod (30+20220630-2) unstable; urgency=medium
 
@@ -23,7 +23,9 @@
 
      -- Marco d'Itri <md@linux.it>  Tue, 12 Jul 2022 01:58:34 +0200
     ```
+    EDIT: Nothing changed in this regards.
 - [ ] Add support for new kernel SMB server `ksmbd` module, which has userland tools available since Bookworm (Bullseye backports): https://packages.debian.org/en/bookworm/ksmbd-tools
+- [ ] Add support for new kernel NTFS3 driver: https://github.com/MichaIng/DietPi/issues/5129
 
 ### Software test matrix
 | ID  | Title | x86_64 | ARMv6 | ARMv7 | ARMv8 | RISC-V |

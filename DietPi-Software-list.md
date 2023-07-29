@@ -222,3 +222,4 @@
 | 208 | Moonlight (GUI) | APT (official) | | https://github.com/moonlight-stream/moonlight-docs/wiki/Installing-Moonlight-Qt-on-Raspberry-Pi-4 | | |
 | 209 | Restic | binary | latest | https://github.com/restic/restic/releases | | |
 | 210 | MediaWiki | archive | latest | https://www.mediawiki.org/wiki/Download | | |
+| 211 | Homebridge| APT (official) | | https://repo.homebridge.io/dists/stable/main/binary-amd64/Packages | | |

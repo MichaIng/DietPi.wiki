@@ -19,10 +19,14 @@ The following list gives the port numbers which are allocated by the software pa
 | 1093 | ADS-B Feeder | 141 | x | |
 | 1094 | ADS-B Feeder | 141 | x | |
 | 1339 | HAProxy | 98 | x | |
+| 1339 | Cuberite | 52 | x | |
 | 1340 | qBittorrent | 46 | x | |
+| 1880 | Node-RED | 122 | x | |
+| 1883 | Mosquitto | 123 | x | |
 | 2094 | NFS | 109 | x | |
 | 3000 | Gogs | 49 | x | x |
 | 3000 | Gitea | 165 | x | x |
+| 3001 | Grafana | 77 | x | x |
 | 5003 | IPFS Node | 186 | x | |
 | 5335 | Unbound | 182 | x | |
 | 6767 | Bazarr | 180 | x | |
@@ -31,6 +35,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 7400 | frp | 171 | x | |
 | 7500 | frp | 171 | x | |
 | 7878 | Radarr | 145 | x | |
+| 8002 | WebIOPi | 71 | x | |
 | 9001 | vaultwarden | 183 | x | |
 | 8080 | SABnzbd | 139 | x | |
 | 8081 | Medusa | 116 | x | |
@@ -42,7 +47,13 @@ The following list gives the port numbers which are allocated by the software pa
 | 8087 | IPFS Node | 186 | x | |
 | 8090 | YaCy | 133 | x | |
 | 8112 | Deluge | 45 | x | |
+| 8123 | Home Assistant | 157 | x | |
+| 8124 | Domoticz | 140 | x | |
 | 8384 | Syncthing | 50 | x | |
+| 8424 | Domoticz | 140 | x | |
+| 8443 | MineOS | 53 | x | |
+| 8444 | openHAB | 206 | x | |
+| 8581 | Homebridge | 211 | x | |
 | 8686 | Lidarr | 106 | x | |
 | 8754 | ADS-B Feeder | 141 | x | |
 | 8765 | motionEye | 136 | x | |
@@ -53,7 +64,10 @@ The following list gives the port numbers which are allocated by the software pa
 | 9004 | MinIO | 158 | x | |
 | 9091 | Transmission | 44 | x | |
 | 9117 | Jackett | 147 | x | |
+| 9443 | Blynk Server | 131 | x | |
 | 9696 | Prowlarr | 151 | x | |
+| 25565 | PaperMC | 181 | x | |
+| 25575 | PaperMC | 181 | x | |
 | 30053 | ADS-B Feeder | 141 | x | |
 | 51413 | Transmission | 44 | x | x |
 | 55414 | UrBackup | 111 | x | |

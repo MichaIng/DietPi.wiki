@@ -1,4 +1,4 @@
-### DietPi TCP/UDP port list (WIP)
+### DietPi TCP/UDP port usage list (WIP)
 
 The following list gives the port numbers which are allocated by the software packages installed via the `DietPi-Software` installer.
 

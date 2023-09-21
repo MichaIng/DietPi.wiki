@@ -7,6 +7,7 @@
 **Extend**
 
 - [DietPi-Software list](https://github.com/MichaIng/DietPi/wiki/DietPi-Software-list)
+- [DietPi TCP/UDP port usage list](https://github.com/MichaIng/DietPi/wiki/DietPi-TCP-UDP-port-usage-list)
 - [How to add a new software title](https://github.com/MichaIng/DietPi/wiki/How-to-add-a-new-software-title)
 - [How to create a DietPi image for Raspberry Pi](https://github.com/MichaIng/DietPi/wiki/How-to-create-a-DietPi-image-for-Raspberry-Pi)
 - [How to create a DietPi image for VirtualBox](https://github.com/MichaIng/DietPi/wiki/How-to-create-a-DietPi-image-for-VirtualBox)

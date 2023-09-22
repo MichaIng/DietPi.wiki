@@ -1,4 +1,4 @@
-### DietPi-Software list (WIP)
+### DietPi-Software list
 #### Collect useful information for developers
 - **ID**: DietPi-Software internal ID, which can be used for automated install: `dietpi-software install <id>`
 - **Title**: Software name

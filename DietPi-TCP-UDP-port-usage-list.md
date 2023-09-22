@@ -6,19 +6,22 @@ The following list gives the port numbers which are allocated by the software pa
 |-------|------------------|----|:---:|:---:|
 | 21 | ProFTPD | 94 | x | |
 | 21 | vsftpd | 95 | x | |
+| 22 | Dropbear | 104 | x | |
+| 22 | OpenSSH | 105 | x | |
 | 53 | Unbound | 182 | x | |
-| 80 | Nextcloud | 114 | x | |
-| 80 | ownCloud | 47 | x | |
 | 80 | FuguHub | 161 | x | |
-| 443 | Nextcloud | 114 | x | |
-| 443 | ownCloud | 47 | x | |
+| 80 | Certbot | 92 | x | |
 | 443 | FuguHub | 161 | x | |
+| 443 | Certbot | 92 | x | |
+| 443 | OpenVPN | 97 | x | |
 | 631 | CUPS | 187 | x | |
+| 943 | OpenVPN | 97 | x | |
 | 1090 | ADS-B Feeder | 141 | x | |
 | 1091 | ADS-B Feeder | 141 | x | |
 | 1092 | ADS-B Feeder | 141 | x | |
 | 1093 | ADS-B Feeder | 141 | x | |
 | 1094 | ADS-B Feeder | 141 | x | |
+| 1194 | OpenVPN | 97 | | x |
 | 1333 | myMPD | 148 | x | |
 | 1337 | ympd | 32 | x | |
 | 1339 | HAProxy | 98 | x | |
@@ -38,6 +41,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 4533 | Navidrome | 204 | x | x |
 | 5001 | OctoPrint | 153 | x | |
 | 5003 | IPFS Node | 186 | x | |
+| 5252 | DietPi-Dashboard | 200 | x | |
 | 5335 | Unbound | 182 | x | |
 | 5901 | TigerVNC Server | 28 | x | |
 | 6680 | Mopidy | 118 | x | |
@@ -54,6 +58,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 9001 | vaultwarden | 183 | x | |
 | 8080 | SABnzbd | 139 | x | |
 | 8080 | Airsonic-Advanced | 33 | x | |
+| 8080 | Tomcat | -- | x | |
 | 8081 | Medusa | 116 | x | |
 | 8082 | mjpg-streamer | 137 | x | |
 | 8083 | AdGuard Home | 126 | x | |
@@ -78,15 +83,19 @@ The following list gives the port numbers which are allocated by the software pa
 | 8754 | ADS-B Feeder | 141 | x | |
 | 8765 | motionEye | 136 | x | |
 | 8787 | Readarr | 203 | x | |
+| 8888 | RPi-Monitor | 66 | x | |
 | 8989 | Sonarr | 144 | x | |
 | 9000 | Logitech Media Server | 35 | x | |
 | 9001 | MinIO | 158 | x | |
 | 9002 | Portainer | 185 | x | |
 | 9004 | MinIO | 158 | x | |
 | 9091 | Transmission | 44 | x | |
+| 9100 | Prometheus Node Exporter | 99 | x | |
 | 9117 | Jackett | 147 | x | |
 | 9443 | Blynk Server | 131 | x | |
 | 9696 | Prowlarr | 151 | x | |
+| 10000 | Webmin | 115 | x | |
+| 19999 | Netdata | 65 | x | |
 | 25565 | PaperMC | 181 | x | |
 | 25575 | PaperMC | 181 | x | |
 | 30053 | ADS-B Feeder | 141 | x | |

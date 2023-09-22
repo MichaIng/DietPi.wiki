@@ -104,5 +104,3 @@ The following list gives the port numbers which are allocated by the software pa
 | 55414 | UrBackup | 111 | x | |
 | 58846 | Deluge | 45 | x | |
 | 64738 | Murmur | 43 | x | |
-
-| x | x | x | x | |

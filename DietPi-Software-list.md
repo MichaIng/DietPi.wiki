@@ -154,6 +154,7 @@
 | 138 | VirtualHere | Binary | | https://virtualhere.com/usb_server_software | | |
 | 139 | SABnzbd | tarball | master | https://github.com/sabnzbd/sabnzbd/releases | | 6.23 |
 | 140 | Domoticz | tarball | stable | https://www.domoticz.com/downloads/ | | |
+| 141 | ADS-B Feeder | Git clone | | https://github.com/dirkhh/adsb-feeder-image/tree/dietpi | | |
 | 142 | MicroK8s | snap | latest | https://microk8s.io/ | | | 
 | 143 | Koel | tarball  | latest | https://github.com/phanan/koel/releases | | 6.12 |
 | 144 | Sonarr | APT (official)<br>ARMv8: tarball (official) | | http://apt.sonarr.tv/dists/develop/<br>http://download.sonarr.tv/v2/develop/mono/ | | 6.18 |
@@ -223,3 +224,4 @@
 | 209 | Restic | binary | latest | https://github.com/restic/restic/releases | | |
 | 210 | MediaWiki | archive | latest | https://www.mediawiki.org/wiki/Download | | |
 | 211 | Homebridge| APT (official) | | https://repo.homebridge.io/dists/stable/main/binary-amd64/Packages | | |
+| 212 | Kavita | tarball | latest | https://github.com/Kareadita/Kavita/releases | | |

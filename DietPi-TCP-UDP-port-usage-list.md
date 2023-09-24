@@ -53,9 +53,9 @@ The following list gives the port numbers which are allocated by the software pa
 | 7575 | VirtualHere | 138 | x | |
 | 7878 | Radarr | 145 | x | |
 | 8000 | IceCast | 135 | x | |
+| 8001 | vaultwarden | 183 | x | |
 | 8002 | WebIOPi | 71 | x | |
 | 8003 | Koel | 143 | x | |
-| 9001 | vaultwarden | 183 | x | |
 | 8080 | SABnzbd | 139 | x | |
 | 8080 | Airsonic-Advanced | 33 | x | |
 | 8080 | Tomcat | -- | x | |

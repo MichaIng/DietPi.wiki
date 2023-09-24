@@ -21,10 +21,11 @@ The following list gives the port numbers which are allocated by the software pa
 | 1092 | ADS-B Feeder | 141 | x | |
 | 1093 | ADS-B Feeder | 141 | x | |
 | 1094 | ADS-B Feeder | 141 | x | |
+| 1099 | ADS-B Feeder | 141 | x | |
 | 1194 | OpenVPN | 97 | | x |
 | 1333 | myMPD | 148 | x | |
 | 1337 | ympd | 32 | x | |
-| 1339 | HAProxy | 98 | x | |
+| 1338 | HAProxy | 98 | x | |
 | 1339 | Cuberite | 52 | x | |
 | 1340 | qBittorrent | 46 | x | |
 | 1780 | Snapcast Server | 191 | x | |

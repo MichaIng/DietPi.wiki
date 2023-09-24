@@ -30,6 +30,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 1780 | Snapcast Server | 191 | x | |
 | 1880 | Node-RED | 122 | x | |
 | 1883 | Mosquitto | 123 | x | |
+| 2036 | Kavita | 212 | x | |
 | 2037 | Komga | 179 | x | |
 | 2038 | Ubooquity | 80 | x | |
 | 2039 | Ubooquity | 80 | x | |

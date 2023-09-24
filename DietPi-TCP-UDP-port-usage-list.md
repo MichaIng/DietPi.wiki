@@ -8,7 +8,8 @@ The following list gives the port numbers which are allocated by the software pa
 | 21 | vsftpd | 95 | x | |
 | 22 | Dropbear | 104 | x | |
 | 22 | OpenSSH | 105 | x | |
-| 53 | Unbound | 182 | x | |
+| 53 | Unbound | 182 | | x |
+| 53 | AdGuard Home | 126 | | x |
 | 80 | FuguHub | 161 | x | |
 | 80 | Certbot | 92 | x | |
 | 443 | FuguHub | 161 | x | |
@@ -38,13 +39,14 @@ The following list gives the port numbers which are allocated by the software pa
 | 2049 | NFS | 109 | x | |
 | 3000 | Gogs | 49 | x | x |
 | 3000 | Gitea | 165 | x | x |
-| 3001 | Grafana | 77 | x | x |
-| 3389 | XRDP | 29 | x | x |
-| 4533 | Navidrome | 204 | x | x |
+| 3001 | Grafana | 77 | x | |
+| 3389 | XRDP | 29 | x | |
+| 4533 | Navidrome | 204 | x | |
 | 5001 | OctoPrint | 153 | x | |
 | 5003 | IPFS Node | 186 | x | |
 | 5252 | DietPi-Dashboard | 200 | x | |
-| 5335 | Unbound | 182 | x | |
+| 5335 | Unbound | 182 | | x |
+| 5335 | AdGuard Home | 126 | | x |
 | 5901 | TigerVNC Server | 28 | x | |
 | 6680 | Mopidy | 118 | x | |
 | 6767 | Bazarr | 180 | x | |

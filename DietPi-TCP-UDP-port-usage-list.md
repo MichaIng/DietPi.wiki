@@ -33,7 +33,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 2037 | Komga | 179 | x | |
 | 2038 | Ubooquity | 80 | x | |
 | 2039 | Ubooquity | 80 | x | |
-| 2094 | NFS | 109 | x | |
+| 2049 | NFS | 109 | x | |
 | 3000 | Gogs | 49 | x | x |
 | 3000 | Gitea | 165 | x | x |
 | 3001 | Grafana | 77 | x | x |

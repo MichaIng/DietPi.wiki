@@ -12,11 +12,13 @@ The following list gives the port numbers which are allocated by the software pa
 | 53 | AdGuard Home | 126 | | x |
 | 80 | FuguHub | 161 | x | |
 | 80 | Certbot | 92 | x | |
+| 80 | Apache2 | 83 | x | |
+| 80 | nginx | 85 | x | |
+| 80 | Lighttpd | 84 | x | |
+| 80 | HAProxy | 98 | x | |
 | 443 | FuguHub | 161 | x | |
 | 443 | Certbot | 92 | x | |
-| 443 | OpenVPN | 97 | x | |
 | 631 | CUPS | 187 | x | |
-| 943 | OpenVPN | 97 | x | |
 | 1090 | ADS-B Feeder | 141 | x | |
 | 1091 | ADS-B Feeder | 141 | x | |
 | 1092 | ADS-B Feeder | 141 | x | |
@@ -42,6 +44,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 3001 | Grafana | 77 | x | |
 | 3389 | XRDP | 29 | x | |
 | 4533 | Navidrome | 204 | x | |
+| 5000 | Shairport Sync | 37 | | |
 | 5001 | OctoPrint | 153 | x | |
 | 5003 | IPFS Node | 186 | x | |
 | 5252 | DietPi-Dashboard | 200 | x | |
@@ -51,6 +54,10 @@ The following list gives the port numbers which are allocated by the software pa
 | 6680 | Mopidy | 118 | x | |
 | 6767 | Bazarr | 180 | x | |
 | 6789 | NZBGet | 149 | x | |
+| 6881 | qBittorrent | 46 | x | |
+| 6881 | rTorrent | 107 | x | |
+| 6882 | Deluge | 45 | x | |
+| 7000 | frp | 171 | x | |
 | 7396 | Folding@Home | 2 | x | |
 | 7400 | frp | 171 | x | |
 | 7500 | frp | 171 | x | |

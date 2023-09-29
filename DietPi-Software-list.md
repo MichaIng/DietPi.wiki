@@ -98,7 +98,7 @@
 | 82  | LLMP | META | | | | |
 | 83  | Apache2 | APT | | | | |
 | 84  | Lighttpd | APT | | | | |
-| 85  | Nginx | APT | | | | |
+| 85  | nginx | APT | | | | |
 | 86  | Roon Extension Manager | Installer | | | | |
 | 87  | SQLite | APT | | | | |
 | 88  | MariaDB | APT | | | | |

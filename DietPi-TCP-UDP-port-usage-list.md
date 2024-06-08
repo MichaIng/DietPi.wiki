@@ -41,6 +41,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 2049 | NFS | 109 | x | |
 | 3000 | Gogs | 49 | x | x |
 | 3000 | Gitea | 165 | x | x |
+| 3000 | Forgejo | 177 | x | x |
 | 3001 | Grafana | 77 | x | |
 | 3389 | XRDP | 29 | x | |
 | 4533 | Navidrome | 204 | x | |

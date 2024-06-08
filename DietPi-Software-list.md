@@ -190,7 +190,7 @@
 | 174 | GIMP | APT | | | | |
 | 175 | Xfce4 Power | APT | | | | |
 | 176 | Mycroft AI | Git clone | master | https://github.com/MycroftAI/mycroft-core.git | | |
-| 177 | Forgejo | Gitea clone |  | https://codeberg.org/api/v1/repos/forgejo/forgejo/releases/latest | reinstall | 9.5 |
+| 177 | Forgejo | | | https://codeberg.org/api/v1/repos/forgejo/forgejo/releases/latest | reinstall | 9.5 |
 | 178 | Jellyfin | APT (official repo) | | https://repo.jellyfin.org/debian/ | | |
 | 179 | Komga | jar | latest | https://api.github.com/repos/gotson/komga/releases/latest | | |
 | 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |

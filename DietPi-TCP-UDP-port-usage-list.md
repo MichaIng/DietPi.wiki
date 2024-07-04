@@ -52,6 +52,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 5335 | Unbound | 182 | | x |
 | 5335 | AdGuard Home | 126 | | x |
 | 5901 | TigerVNC Server | 28 | x | |
+| 6667 | soju | 213 | x | |
 | 6680 | Mopidy | 118 | x | |
 | 6767 | Bazarr | 180 | x | |
 | 6789 | NZBGet | 149 | x | |

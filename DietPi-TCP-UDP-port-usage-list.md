@@ -77,8 +77,9 @@ The following list gives the port numbers which are allocated by the software pa
 | 8083 | AdGuard Home | 126 | x | |
 | 8084 | File Browser | 198 | x | |
 | 8085 | HTPC Manager | 155 | x | |
-| 8086 | InfluxDB | 74 | x | |
+| 8086 | InfluxDB (DB) | 74 | x | |
 | 8087 | IPFS Node | 186 | x | |
+| 8088 | InfluxDB (RPC) | 74 | x | |
 | 8090 | YaCy | 133 | x | |
 | 8096 | Emby | 41 | x | |
 | 8097 | Jellyfin | 178 | x | |

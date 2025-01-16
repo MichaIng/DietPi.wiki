@@ -181,7 +181,7 @@
 | 165 | Gitea | Binary | latest | https://api.github.com/repos/go-gitea/gitea/releases/latest | | 6.25 |
 | 166 | PI-SPC | WiringPi | | | | 6.8 |
 | 167 | Raspotify | APT (official repo) | | https://dtcooper.github.io/raspotify/#hard-installation | | |
-| 168 | Nextcloud Talk | Nextcloud store | | apps.nextcloud.com | | |
+| 168 | Nextcloud Talk | Nextcloud store | | https://apps.nextcloud.com | | |
 | 169 | Google AIY | Git clone | | https://github.com/google/aiyprojects-raspbian | | |
 | 170 | UnRAR | APT, Raspbian: self-hosted | | | | |
 | 171 | frp | tarball | | https://github.com/fatedier/frp/blob/dev/README.md | | |

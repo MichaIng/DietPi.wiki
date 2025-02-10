@@ -17,24 +17,13 @@
 | 1   | Samba Client | APT | | | | |
 | 2   | Folding@Home | DEB | latest | https://download.foldingathome.org/ | reinstall | 6.31 |
 | 3   | MC | APT | | | | |
-| 4   | Vifm | APT | | | | |
 | 5   | ALSA | APT | | | |
 | 6   | X.Org X server | APT | | | | |
 | 7   | FFmpeg | APT | | | | |
 | 8   | Java JDK | APT | | | | |
 | 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | reinstall | |
-| 10  | iftop | APT | | | | |
-| 11  | IPTraf | APT | | | | |
-| 12  | Iperf | APT | | | | |
-| 13  | MTR-Tiny | APT | | | | |
-| 14  | nLoad | APT | | | | |
-| 15  | tcpdump | APT | | | | |
 | 16  | microblog.pub | git | | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
 | 17  | Git | APT | | | | |
-| 18  | Emacs | APT | | | | |
-| 19  | Jed | APT | | | | |
-| 20  | Vim | APT | | | | |
-| 21  | Vim-Tiny | APT | | | | |
 | 22  | QuiteRSS | APT | | | | |
 | 23  | LXDE | APT | | | | |
 | 24  | MATE | APT | | | | |
@@ -140,7 +129,6 @@
 | 124 | NAA Daemon | DEB | latest | https://www.signalyst.eu/bins/naa/linux/ | | 6.20 |
 | 125 | Synapse | pip | | | | |
 | 126 | AdGuard Home | tarball | latest | https://github.com/AdguardTeam/AdGuardHome/releases | | |
-| 127 | Neovim | APT | | | | |
 | 128 | MPD | APT | | | | 6.20 |
 | 129 | O!MPD | tarball | master | | | 6.25 |
 | 130 | Python 3 pip | Installer | latest | https://bootstrap.pypa.io/get-pip.py | | |

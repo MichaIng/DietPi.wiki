@@ -13,7 +13,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 80 | FuguHub | 161 | x | |
 | 80 | Certbot | 92 | x | |
 | 80 | Apache2 | 83 | x | |
-| 80 | nginx | 85 | x | |
+| 80 | Nginx | 85 | x | |
 | 80 | Lighttpd | 84 | x | |
 | 80 | HAProxy | 98 | x | |
 | 443 | FuguHub | 161 | x | |
@@ -80,6 +80,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 8086 | InfluxDB (DB) | 74 | x | |
 | 8087 | IPFS Node | 186 | x | |
 | 8088 | InfluxDB (RPC) | 74 | x | |
+| 8089 | Pi-hole | 93 | x | |
 | 8090 | YaCy | 133 | x | |
 | 8096 | Emby | 41 | x | |
 | 8097 | Jellyfin | 178 | x | |

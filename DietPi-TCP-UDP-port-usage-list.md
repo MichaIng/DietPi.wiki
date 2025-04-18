@@ -93,6 +93,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 8424 | Domoticz | 140 | x | |
 | 8443 | MineOS | 53 | x | |
 | 8444 | openHAB | 206 | x | |
+| 8489 | Pi-hole | 93 | x | |
 | 8581 | Homebridge | 211 | x | |
 | 8686 | Lidarr | 106 | x | |
 | 8754 | ADS-B Feeder | 141 | x | |

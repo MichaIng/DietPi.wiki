@@ -17,11 +17,13 @@
 | 1   | Samba Client | APT | | | | |
 | 2   | Folding@Home | DEB | latest | https://download.foldingathome.org/ | reinstall | 6.31 |
 | 3   | MC | APT | | | | |
+| 4   | fish | APT | | | | |
 | 5   | ALSA | APT | | | |
 | 6   | X.Org X server | APT | | | | |
 | 7   | FFmpeg | APT | | | | |
 | 8   | Java JDK | APT | | | | |
 | 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | reinstall | |
+| 10  | Amiberry-Lite | APT (own repo) | 5.8.8 | https://github.com/BlitterStudio/amiberry-lite/releases | | |
 | 16  | microblog.pub | git | | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
 | 17  | Git | APT | | | | |
 | 22  | QuiteRSS | APT | | | | |
@@ -38,8 +40,8 @@
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 8.0 |
 | 34  | PHP Composer | Binary | latest | https://getcomposer.org/composer-stable.phar | | |
 | 35  | Lyrion Music Server | DEB | latest 8.2 | http://downloads.slimdevices.com/ | | 6.5 |
-| 36  | Squeezelite | DEB (own builds) | 1.9.9-1411 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
-| 37  | Shairport Sync | DEB (own builds) | 4.1.1 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
+| 36  | Squeezelite | APT (own repo) | 1.9.9-1411 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
+| 37  | Shairport Sync | APT (own repo) | 4.1.1 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
 | 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
 | 39  | ReadyMedia | APT | | | | 6.12 |
 | 40  | Ampache | tarball | master | https://github.com/ampache/ampache | reinstall | |
@@ -110,7 +112,7 @@
 | 105 | OpenSSH Server | APT | | | | |
 | 106 | Lidarr | tarball | latest | https://api.github.com/repos/Lidarr/Lidarr/releases | | 6.18 |
 | 107 | rTorrent | tarball | latest | https://api.github.com/repos/Novik/ruTorrent/releases/latest | reinstall | |
-| 108 | Amiberry | DEB (own builds) | 5.6.0 | https://github.com/midwan/amiberry/releases | reinstall | 6.33 |
+| 108 | Amiberry | APT (own repo) | 7.0.8 | https://github.com/BlitterStudio/amiberry/releases | | |
 | 109 | NFS Server | APT | | | | |
 | 110 | NFS Client | APT | | | | |
 | 111 | UrBackup Server | DEB | latest | https://hndl.urbackup.org/Server/latest/ | | 6.4 |
@@ -164,7 +166,7 @@
 | 160 | Allo GUI | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.18 |
 | 161 | FuguHub | Installer | | https://fuguhub.com/download.lsp | | |
 | 162 | Docker | APT (official) | | https://download.docker.com/linux/debian/dists/ | | |
-| 163 | GMediaRender | DEB (own builds) | 0.0.9 | https://github.com/hzeller/gmrender-resurrect/releases | | 6.27 |
+| 163 | GMediaRender | APT (own repo) | 0.0.9 | https://github.com/hzeller/gmrender-resurrect/releases | | |
 | 164 | Nukkit | Binary | last stable | https://ci.nukkitx.com/job/NukkitX/job/Nukkit/job/master/lastStableBuild/artifact/target/nukkit-1.0-SNAPSHOT.jar | | |
 | 165 | Gitea | Binary | latest | https://api.github.com/repos/go-gitea/gitea/releases/latest | | 6.25 |
 | 166 | PI-SPC | WiringPi | | | | 6.8 |

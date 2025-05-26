@@ -172,14 +172,12 @@
 | 166 | PI-SPC | WiringPi | | | | 6.8 |
 | 167 | Raspotify | APT (official repo) | | https://dtcooper.github.io/raspotify/#hard-installation | | |
 | 168 | Nextcloud Talk | Nextcloud store | | https://apps.nextcloud.com | | |
-| 169 | Google AIY | Git clone | | https://github.com/google/aiyprojects-raspbian | | |
 | 170 | UnRAR | APT, Raspbian: self-hosted | | | | |
 | 171 | frp | tarball | | https://github.com/fatedier/frp/blob/dev/README.md | | |
 | 172 | WireGuard | APT (Bullseye repo) | | | | |
 | 173 | LXQt | APT | | | | |
 | 174 | GIMP | APT | | | | |
 | 175 | Xfce4 Power | APT | | | | |
-| 176 | Mycroft AI | Git clone | master | https://github.com/MycroftAI/mycroft-core.git | | |
 | 177 | Forgejo | Binary | latest | https://codeberg.org/api/v1/repos/forgejo/forgejo/releases/latest | reinstall | 9.5 |
 | 178 | Jellyfin | APT (official repo) | | https://repo.jellyfin.org/debian/ | | |
 | 179 | Komga | jar | latest | https://api.github.com/repos/gotson/komga/releases/latest | | |

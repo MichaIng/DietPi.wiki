@@ -23,7 +23,8 @@
 | 7   | FFmpeg | APT | | | | |
 | 8   | Java JDK | APT | | | | |
 | 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | reinstall | |
-| 10  | Amiberry-Lite | APT (own repo) | 5.8.8 | https://github.com/BlitterStudio/amiberry-lite/releases | | |
+| 10  | Amiberry-Lite | APT (own repo) | latest | https://github.com/BlitterStudio/amiberry-lite/releases | | |
+| 11  | GZDoom | APT (own repo) | latest | https://github.com/ZDoom/gzdoom | | |
 | 16  | microblog.pub | git | | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
 | 17  | Git | APT | | | | |
 | 22  | QuiteRSS | APT | | | | |

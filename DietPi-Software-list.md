@@ -42,7 +42,7 @@
 | 34  | PHP Composer | Binary | latest | https://getcomposer.org/composer-stable.phar | | |
 | 35  | Lyrion Music Server | DEB | latest | http://downloads.slimdevices.com/ | | 6.5 |
 | 36  | Squeezelite | APT (own repo) | latest | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
-| 37  | Shairport Sync | APT (own repo) | 4.1.1 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
+| 37  | Shairport Sync | APT (own repo) | latest | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
 | 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
 | 39  | ReadyMedia | APT | | | | 6.12 |
 | 40  | Ampache | tarball | master | https://github.com/ampache/ampache | reinstall | |

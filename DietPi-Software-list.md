@@ -25,7 +25,7 @@
 | 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | reinstall | |
 | 10  | Amiberry-Lite | APT (own repo) | latest | https://github.com/BlitterStudio/amiberry-lite/releases | | |
 | 11  | GZDoom | APT (own repo) | latest | https://github.com/ZDoom/gzdoom | | |
-| 16  | microblog.pub | git | | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
+| 16  | microblog.pub | git | Python: v3.11.13 | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
 | 17  | Git | APT | | | | |
 | 22  | QuiteRSS | APT | | | | |
 | 23  | LXDE | APT | | | | |
@@ -161,7 +161,7 @@
 | 154 | Roon Server | tarball | | https://help.roonlabs.com/portal/en/kb/articles/linux-install#Downloads | | 6.12 |
 | 155 | HTPC Manager | Git clone | master2 | https://github.com/HTPC-Manager/HTPC-Manager | | |
 | 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
-| 157 | Home Assistant | pip | Python: v3.10.11 | | | 6.27 |
+| 157 | Home Assistant | pip | Python: v3.13.5 | | | 6.27 |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
 | 159 | Allo GUI full | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.18 |
 | 160 | Allo GUI | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.18 |

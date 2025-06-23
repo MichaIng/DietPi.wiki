@@ -59,7 +59,7 @@
 | 51  | OpenTyrian | Binary (own build) | 2.1 | https://github.com/opentyrian/opentyrian/releases | | |
 | 52  | Cuberite | tarball | latest | | | |
 | 53  | MineOS | Git clone | | https://github.com/hexparrot/mineos-node | | |
-| 54  | phpBB | tarball | 3.3.10  | https://www.phpbb.com/downloads/ | web UI | |
+| 54  | phpBB | tarball | latest | https://www.phpbb.com/downloads/ | web UI | |
 | 55  | WordPress | tarball | latest | https://wordpress.org/download/ | | |
 | 56  | Single File PHP Gallery | zip | latest | https://sye.dk/sfpg/?latest | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
@@ -103,7 +103,7 @@
 | 95  | vsftpd | APT | | | | |
 | 96  | Samba Server | APT | | | | 6.20 |
 | 97  | OpenVPN | APT | | | | |
-| 98  | HAProxy | Source build | 2.7.6 | https://www.haproxy.org/download/ | reinstall | 6.29 |
+| 98  | HAProxy | Source build | latest 3.x | https://www.haproxy.org/download/ | reinstall | 6.29 |
 | 99  | Prometheus Node Exporter | tarball | latest | https://api.github.com/repos/prometheus/node_exporter/releases/latest | | |
 | 100 | PiJuice | APT | | | | |
 | 101 | Logrotate | APT | | | | |
@@ -167,7 +167,7 @@
 | 160 | Allo GUI | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.18 |
 | 161 | FuguHub | Installer | | https://fuguhub.com/download.lsp | | |
 | 162 | Docker | APT (official) | | https://download.docker.com/linux/debian/dists/ | | |
-| 163 | GMediaRender | APT (own repo) | 0.0.9 | https://github.com/hzeller/gmrender-resurrect/releases | | |
+| 163 | GMediaRender | APT (own repo) | latest | https://github.com/hzeller/gmrender-resurrect/releases | | |
 | 164 | Nukkit | Binary | last stable | https://ci.nukkitx.com/job/NukkitX/job/Nukkit/job/master/lastStableBuild/artifact/target/nukkit-1.0-SNAPSHOT.jar | | |
 | 165 | Gitea | Binary | latest | https://api.github.com/repos/go-gitea/gitea/releases/latest | | 6.25 |
 | 166 | PI-SPC | WiringPi | | | | 6.8 |
@@ -185,7 +185,7 @@
 | 180 | Bazarr | Git clone | master | https://github.com/morpheus65535/bazarr.git | | |
 | 181 | PaperMC | jar | lastest | https://papermc.io/ci/ | | |
 | 182 | Unbound | APT | | | | |
-| 183 | vaultwarden | DEB (own builds) | v1.28.1 | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
+| 183 | vaultwarden | DEB (own builds) | latest | https://api.github.com/repos/dani-garcia/vaultwarden/releases/latest | | 7.2 |
 | 184 | Tor Relay | APT | | | | |
 | 185 | Portainer | docker run | | | | |
 | 186 | IPFS Node | binary | latest | https://dist.ipfs.io/go-ipfs | | |

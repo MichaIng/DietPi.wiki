@@ -113,7 +113,7 @@
 | 105 | OpenSSH Server | APT | | | | |
 | 106 | Lidarr | tarball | latest | https://api.github.com/repos/Lidarr/Lidarr/releases | | 6.18 |
 | 107 | rTorrent | tarball | latest | https://api.github.com/repos/Novik/ruTorrent/releases/latest | reinstall | |
-| 108 | Amiberry | APT (own repo) | 7.0.8 | https://github.com/BlitterStudio/amiberry/releases | | |
+| 108 | Amiberry | APT (own repo) | latest | https://github.com/BlitterStudio/amiberry/releases | | |
 | 109 | NFS Server | APT | | | | |
 | 110 | NFS Client | APT | | | | |
 | 111 | UrBackup Server | DEB | latest | https://hndl.urbackup.org/Server/latest/ | | 6.4 |

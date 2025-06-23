@@ -124,7 +124,7 @@
 | 116 | Medusa | tarball | master | https://github.com/pymedusa/Medusa | | 6.12 |
 | 117 | PiVPN | Installer | | https://install.pivpn.io | |
 | 118 | Mopidy | APT (official repo) | | https://docs.mopidy.com/en/latest/installation/debian/ | | 6.5 |
-| 119 | CAVA | DEB (own builds) | 0.6.1 | https://github.com/karlstav/cava/releases | | 6.9 |
+| 119 | CAVA | APT | | | | 6.9 |
 | 120 | RealVNC Server | APT | | | | 6.9 |
 | 121 | Roon Bridge | tarball | | http://kb.roonlabs.com/LinuxInstall | | 6.18 |
 | 122 | Node-RED | NPM | | | | |

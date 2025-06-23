@@ -35,13 +35,13 @@
 | 27  | TasmoAdmin | tarball | master | https://github.com/reloxx13/TasmoAdmin | internal | skip |
 | 28  | TigerVNC Server | APT | | | | 6.9 |
 | 29  | XRDP | APT | | | | 6.8 |
-| 30  | NoMachine | DEB (official) | 8.6.1_3 | https://downloads.nomachine.com/ | reinstall | |
+| 30  | NoMachine | DEB (official) | latest | https://downloads.nomachine.com/ | reinstall | |
 | 31  | Kodi | APT | | | | 6.1 |
 | 32  | ympd | DEB (own builds) | latest commit | https://github.com/SuperBFG7/ympd/tree/master | | 8.19 | 
 | 33  | Airsonic | Binary | latest | https://api.github.com/repos/airsonic/airsonic/releases/latest | | 8.0 |
 | 34  | PHP Composer | Binary | latest | https://getcomposer.org/composer-stable.phar | | |
-| 35  | Lyrion Music Server | DEB | latest 8.2 | http://downloads.slimdevices.com/ | | 6.5 |
-| 36  | Squeezelite | APT (own repo) | 1.9.9-1411 | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
+| 35  | Lyrion Music Server | DEB | latest | http://downloads.slimdevices.com/ | | 6.5 |
+| 36  | Squeezelite | APT (own repo) | latest | https://github.com/ralph-irving/squeezelite | reinstall | 6.31 |
 | 37  | Shairport Sync | APT (own repo) | 4.1.1 | https://github.com/mikebrady/shairport-sync/releases | reinstall | 6.20 | 
 | 38  | FreshRSS | tarball | master | https://github.com/FreshRSS/FreshRSS | reinstall | |
 | 39  | ReadyMedia | APT | | | | 6.12 |
@@ -54,7 +54,7 @@
 | 46  | qBittorrent | APT | | | | |
 | 47  | ownCloud | tarball | latest | https://download.owncloud.org/community/ | internal | 6.23 |
 | 48  | Pydio | tarball | latest | https://download.pydio.com/pub/core/ci/ | | 6.23 |
-| 49  | Gogs | tarball (ARMv6: own 7z) | ARMv6: 0.13.0 | https://github.com/gogits/gogs/releases | | |
+| 49  | Gogs | tarball (ARMv6: own 7z) | latest | https://github.com/gogits/gogs/releases | | |
 | 50  | Syncthing | tarball | latest | https://api.github.com/repos/syncthing/syncthing/releases/latest | | 6.27 |
 | 51  | OpenTyrian | Binary (own build) | 2.1 | https://github.com/opentyrian/opentyrian/releases | | |
 | 52  | Cuberite | tarball | latest | | | |

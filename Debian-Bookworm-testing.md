@@ -12,7 +12,7 @@
     - Not a temporary state but removed on purpose as it became obsolete with Linux v4.15 an up: https://bugs.debian.org/1003903
         With Bookworm we hence need to place `crda` with `wireless-regdb` itself. This breaks images with older kernel. Odroid XU4 will be updated to at least Linux 5.4 until then, Sparky SBC and NanoPi M2 most likely not. We could keep up support with an own package build or the one from Bullseye, but probably it is time to stop supporting SBCs where kernel development is stalled. For NanoPi M2 there is Linux 4.4 possible and we may simply try to run the Debian installer on it. Both SBCs are EOL/"discontinued", not produced or sold anymore.
     - Done with: https://github.com/MichaIng/DietPi/commit/959c5b8
-- [ ] Replace [p7zip](https://packages.debian.org/p7zip) with [7zip](https://packages.debian.org/7zip). Probably enable the same for older Debian versions with own package builds.
+- [x] Replace [p7zip](https://packages.debian.org/p7zip) with [7zip](https://packages.debian.org/7zip). Probably enable the same for older Debian versions with own package builds.
 - [x] Look at `kmod` update, which might affect the `dietpi-config` sound card selection: https://salsa.debian.org/md/kmod/-/commit/23cbe66
     ```
     kmod (30+20220630-2) unstable; urgency=medium

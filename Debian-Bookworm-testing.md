@@ -5,7 +5,7 @@
 - https://wiki.debian.org/DebianReleases
 
 ### Tasks
-- [ ] Deprecated OpenVPN settings in public VPN providers configs, to test once OpenVPN 2.6.x is pushed to Bookworm: https://github.com/MichaIng/DietPi/issues/4732#issuecomment-918611204
+- [x] Deprecated OpenVPN settings in public VPN providers configs, to test once OpenVPN 2.6.x is pushed to Bookworm: https://github.com/MichaIng/DietPi/issues/4732#issuecomment-918611204
 - [x] Migrate deprecated OpenSSH settings: https://github.com/MichaIng/DietPi/issues/5592#issuecomment-1465199730
 - [x] Add DietPi Ed25519 SSH host keys<s>, probably ECDSA when there is a Debian version with `curl` < `libssh2` supporting it but not Ed25519</s>: https://github.com/MichaIng/DietPi/commit/2ad8672
 - [x] `crda` package currently missing, likely a temporary state, but needs to be monitored: https://tracker.debian.org/pkg/crda

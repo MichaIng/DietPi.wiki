@@ -1,29 +1,10 @@
 ### Release information
 - https://release.debian.org/ 
-- https://release.debian.org/bookworm/freeze_policy.html
-- https://wiki.debian.org/DebianBookworm
+- https://release.debian.org/trixie/freeze_policy.html
+- https://wiki.debian.org/DebianTrixie
 - https://wiki.debian.org/DebianReleases
 
 ### Tasks
-- [x] Deprecated OpenVPN settings in public VPN providers configs, to test once OpenVPN 2.6.x is pushed to Bookworm: https://github.com/MichaIng/DietPi/issues/4732#issuecomment-918611204
-- [x] Migrate deprecated OpenSSH settings: https://github.com/MichaIng/DietPi/issues/5592#issuecomment-1465199730
-- [x] Add DietPi Ed25519 SSH host keys<s>, probably ECDSA when there is a Debian version with `curl` < `libssh2` supporting it but not Ed25519</s>: https://github.com/MichaIng/DietPi/commit/2ad8672
-- [x] `crda` package currently missing, likely a temporary state, but needs to be monitored: https://tracker.debian.org/pkg/crda
-    - Not a temporary state but removed on purpose as it became obsolete with Linux v4.15 an up: https://bugs.debian.org/1003903
-        With Bookworm we hence need to place `crda` with `wireless-regdb` itself. This breaks images with older kernel. Odroid XU4 will be updated to at least Linux 5.4 until then, Sparky SBC and NanoPi M2 most likely not. We could keep up support with an own package build or the one from Bullseye, but probably it is time to stop supporting SBCs where kernel development is stalled. For NanoPi M2 there is Linux 4.4 possible and we may simply try to run the Debian installer on it. Both SBCs are EOL/"discontinued", not produced or sold anymore.
-    - Done with: https://github.com/MichaIng/DietPi/commit/959c5b8
-- [x] Replace [p7zip](https://packages.debian.org/p7zip) with [7zip](https://packages.debian.org/7zip). Probably enable the same for older Debian versions with own package builds.
-- [x] Look at `kmod` update, which might affect the `dietpi-config` sound card selection: https://salsa.debian.org/md/kmod/-/commit/23cbe66
-    ```
-    kmod (30+20220630-2) unstable; urgency=medium
-
-      [ Witold Baryluk ]
-      * Allow USB audio devices to be the first sound device, because nowadays
-        they are more common and this is what the other distributions do.
-
-     -- Marco d'Itri <md@linux.it>  Tue, 12 Jul 2022 01:58:34 +0200
-    ```
-    EDIT: Nothing changed in this regards.
 - [ ] Add support for new kernel SMB server `ksmbd` module, which has userland tools available since Bookworm (Bullseye backports): https://packages.debian.org/en/bookworm/ksmbd-tools
 - [ ] Add support for new kernel NTFS3 driver: https://github.com/MichaIng/DietPi/issues/5129
 
@@ -34,24 +15,16 @@
 | 1   | Samba Client | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |
 | 2   | Folding@Home | 🈯 2023-05-28 | **not supported** | **not supported** | 🈯 2023-05-28 | **not supported** |
 | 3   | MC | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
-| 4   | Vifm | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
+| 4   | fish | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
 | 5   | ALSA | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |
 | 6   | X.Org X server | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |
 | 7   | FFmpeg | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |
 | 8   | Java JDK | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
 | 9   | Node.js | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |
-| 10  | iftop | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
-| 11  | IPTraf | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
-| 12  | Iperf | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
-| 13  | MTR-Tiny | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
-| 14  | nLoad | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
-| 15  | tcpdump | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
+| 10  | Amiberry-Lite | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
+| 11  | GZDoom | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
 | 16  | microblog.pub | 🈯 2023-04-26 | 🈯 2023-04-26 | 🈯 2023-04-26 | 🈯 2023-04-26 | 🈺 2023-04-26 (slow) |
 | 17  | Git | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |
-| 18  | Emacs | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
-| 19  | Jed | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
-| 20  | Vim | 🈯 | 🈯 | 🈯 | 🈯 | 🈯 |
-| 21  | Vim-Tiny | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
 | 22  | QuiteRSS | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 | 🈯 2023-05-28 |
 | 23  | LXDE | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |
 | 24  | MATE | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 | 🈯 2023-05-29 |

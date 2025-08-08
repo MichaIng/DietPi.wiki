@@ -8,16 +8,18 @@ The following list gives the port numbers which are allocated by the software pa
 | 21 | vsftpd | 95 | x | |
 | 22 | Dropbear | 104 | x | |
 | 22 | OpenSSH | 105 | x | |
-| 53 | Unbound | 182 | | x |
+| 53 | Tor Hotspot | 61 | | x |
+| 53 | Pi-hole | 93 | | x |
 | 53 | AdGuard Home | 126 | | x |
-| 80 | FuguHub | 161 | x | |
-| 80 | Certbot | 92 | x | |
-| 80 | Apache2 | 83 | x | |
+| 53 | Unbound | 182 | | x |
+| 67 | WiFi Hotspot | 60 | | x |
+| 80 | Apache | 83 | x | |
 | 80 | Nginx | 85 | x | |
 | 80 | Lighttpd | 84 | x | |
 | 80 | HAProxy | 98 | x | |
-| 443 | FuguHub | 161 | x | |
+| 80 | FuguHub | 161 | x | |
 | 443 | Certbot | 92 | x | |
+| 443 | FuguHub | 161 | x | |
 | 631 | CUPS | 187 | x | |
 | 1090 | ADS-B Feeder | 141 | x | |
 | 1091 | ADS-B Feeder | 141 | x | |
@@ -86,7 +88,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 8097 | Jellyfin | 178 | x | |
 | 8112 | Deluge | 45 | x | |
 | 8123 | Home Assistant | 157 | x | |
-| 8124 | Domoticz | 140 | x | |
+| 8124 | Domoticz (until DietPi v9.16) | 140 | x | |
 | 8181 | Tautulli | 146 | x | |
 | 8200 | ReadyMedia | 39 | x | |
 | 8384 | Syncthing | 50 | x | |
@@ -105,6 +107,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 9001 | MinIO | 158 | x | |
 | 9002 | Portainer | 185 | x | |
 | 9004 | MinIO | 158 | x | |
+| 9040 | Tor Hotspot | 61 | x | |
 | 9091 | Transmission | 44 | x | |
 | 9100 | Prometheus Node Exporter | 99 | x | |
 | 9117 | Jackett | 147 | x | |
@@ -119,4 +122,4 @@ The following list gives the port numbers which are allocated by the software pa
 | 51413 | Transmission | 44 | x | x |
 | 55414 | UrBackup | 111 | x | |
 | 58846 | Deluge | 45 | x | |
-| 64738 | Murmur | 43 | x | |
+| 64738 | Mumble Server | 43 | x | |

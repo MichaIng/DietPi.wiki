@@ -1,7 +1,7 @@
 **Project management**
 
 - [Iteration plans](https://github.com/MichaIng/DietPi/wiki/Iteration-plans)
-- [Debian Bookworm testing](https://github.com/MichaIng/DietPi/wiki/Debian-Bookworm-testing)
+- [Debian Trixie testing](https://github.com/MichaIng/DietPi/wiki/Debian-Trixie-testing)
 - [KUDOS to Dan Knight](https://github.com/MichaIng/DietPi/wiki/KUDOS-to-Dan-Knight)
 
 **Extend**

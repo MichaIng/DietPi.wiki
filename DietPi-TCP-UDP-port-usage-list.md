@@ -113,6 +113,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 9117 | Jackett | 147 | x | |
 | 9443 | Blynk Server | 131 | x | |
 | 9696 | Prowlarr | 151 | x | |
+| 9999 | ADS-B Feeder | 141 | x | |
 | 10000 | Webmin | 115 | x | |
 | 19999 | Netdata | 65 | x | |
 | 25565 | PaperMC | 181 | x | |

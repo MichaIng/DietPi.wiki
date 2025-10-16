@@ -51,6 +51,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 5001 | OctoPrint | 153 | x | |
 | 5003 | IPFS Node | 186 | x | |
 | 5252 | DietPi-Dashboard | 200 | x | |
+| 5299 | LazyLibrarian | 169 | x | |
 | 5335 | Unbound | 182 | | x |
 | 5335 | AdGuard Home | 126 | | x |
 | 5353 | DietPi-Dashboard | 200 | x | |

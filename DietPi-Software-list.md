@@ -173,6 +173,7 @@
 | 166 | PI-SPC | WiringPi | | | | 6.8 |
 | 167 | Raspotify | APT (official repo) | | https://dtcooper.github.io/raspotify/#hard-installation | | |
 | 168 | Nextcloud Talk | Nextcloud store | | https://apps.nextcloud.com | | |
+| 169 | LazyLibrarian | pip | | https://github.com/lazylibrarian/LazyLibrarian | | |
 | 170 | UnRAR | APT, Raspbian: self-hosted | | | | |
 | 171 | frp | tarball | | https://github.com/fatedier/frp/blob/dev/README.md | | |
 | 172 | WireGuard | APT (Bullseye repo) | | | | |

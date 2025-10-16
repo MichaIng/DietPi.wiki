@@ -53,6 +53,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 5252 | DietPi-Dashboard | 200 | x | |
 | 5335 | Unbound | 182 | | x |
 | 5335 | AdGuard Home | 126 | | x |
+| 5353 | DietPi-Dashboard | 200 | x | |
 | 5901 | TigerVNC Server | 28 | x | |
 | 6667 | soju | 213 | x | |
 | 6680 | Mopidy | 118 | x | |

@@ -161,7 +161,7 @@
 | 154 | Roon Server | tarball | | https://help.roonlabs.com/portal/en/kb/articles/linux-install#Downloads | | 6.12 |
 | 155 | HTPC Manager | Git clone | master2 | https://github.com/HTPC-Manager/HTPC-Manager | | |
 | 156 | Steam | APT<br>ARM: DPKG (self-hosted) | ARM: 1.0.0.68-1 | ARM: https://packages.debian.org/bullseye/steam | | |
-| 157 | Home Assistant | pip | Python: v3.13.5 | | | 6.27 |
+| 157 | Home Assistant | pip | Python: v3.13.8 | | | 6.27 |
 | 158 | Minio | Binary | latest | https://dl.minio.io/server/minio/release/ | reinstall | |
 | 159 | Allo GUI full | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.18 |
 | 160 | Allo GUI | tarball | latest | https://api.github.com/repos/MichaIng/DietPi-AlloGUI/tags | reinstall | 8.18 |

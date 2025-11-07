@@ -132,6 +132,7 @@
 | 124 | NAA Daemon | DEB | latest | https://www.signalyst.eu/bins/naa/linux/ | | 6.20 |
 | 125 | Synapse | pip | | | | |
 | 126 | AdGuard Home | tarball | latest | https://github.com/AdguardTeam/AdGuardHome/releases | | |
+| 127 | BirdNET-Go | tarball | | https://github.com/tphakala/birdnet-go/releases | | Nightly Build 20251028 |
 | 128 | MPD | APT | | | | 6.20 |
 | 129 | O!MPD | tarball | master | | | 6.25 |
 | 130 | Python 3 pip | Installer | latest | https://bootstrap.pypa.io/get-pip.py | | |

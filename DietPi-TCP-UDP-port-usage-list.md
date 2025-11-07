@@ -91,6 +91,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 8112 | Deluge | 45 | x | |
 | 8123 | Home Assistant | 157 | x | |
 | 8124 | Domoticz (until DietPi v9.16) | 140 | x | |
+| 8127 | BirdNET-Go | 127 | x | |
 | 8181 | Tautulli | 146 | x | |
 | 8200 | ReadyMedia | 39 | x | |
 | 8384 | Syncthing | 50 | x | |

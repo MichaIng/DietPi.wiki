@@ -116,7 +116,7 @@
 | 108 | Amiberry | APT (own repo) | latest | https://github.com/BlitterStudio/amiberry/releases | | |
 | 109 | NFS Server | APT | | | | |
 | 110 | NFS Client | APT | | | | |
-| 111 | UrBackup Server | DEB | latest | https://hndl.urbackup.org/Server/latest/ | | 6.4 |
+| 111 | UrBackup Server | APT (official repo) | | https://download.opensuse.org/repositories/home:/uroni/ | | 6.4 |
 | 112 | DXX-Rebirth | 7z (own build) | 0.58.1 | https://github.com/dxx-rebirth/dxx-rebirth | | |
 | 113 | Chromium | APT | | | | 6.19 |
 | 114 | Nextcloud | tarball | latest | https://download.nextcloud.com/server/releases/ | | 6.23 |

@@ -1,3 +1,8 @@
+### December 2025 (version 9.20)
+* [DietPi Code Milestone v9.20](https://github.com/MichaIng/DietPi/milestone/156) - Open & Closed issues Coding
+* [DietPi Docs Milestone v9.20](https://github.com/MichaIng/DietPi-Docs/milestone/47) - Open & Closed issues Documentation
+* [Release plan](https://github.com/MichaIng/DietPi/issues/7827) covering preparation / beta / release / post-release actions
+
 ### November 2025 (version 9.19)
 * [DietPi Code Milestone v9.19](https://github.com/MichaIng/DietPi/milestone/155) - Open & Closed issues Coding
 * [DietPi Docs Milestone v9.19](https://github.com/MichaIng/DietPi-Docs/milestone/46) - Open & Closed issues Documentation

@@ -120,6 +120,9 @@ The following list gives the port numbers which are allocated by the software pa
 | 9999 | ADS-B Feeder (first start only) | 141 | x | |
 | 10000 | Webmin | 115 | x | |
 | 19999 | Netdata | 65 | x | |
+| 21115 | RustDesk Server | 12 | x | |
+| 21116 | RustDesk Server | 12 | x | x |
+| 21117 | RustDesk Server | 12 | x | |
 | 25565 | PaperMC | 181 | x | |
 | 25575 | PaperMC | 181 | x | |
 | 30053 | ADS-B Feeder | 141 | x | |

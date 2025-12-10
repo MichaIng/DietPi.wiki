@@ -25,6 +25,7 @@
 | 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | reinstall | |
 | 10  | Amiberry-Lite | APT (own repo) | latest | https://github.com/BlitterStudio/amiberry-lite/releases | | |
 | 11  | GZDoom | APT (own repo) | latest | https://github.com/ZDoom/gzdoom | | |
+| 12  | RustDesk Server | APT | | https://github.com/rustdesk/rustdesk/releases | | |
 | 16  | microblog.pub | git | Python: v3.11.13 | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
 | 17  | Git | APT | | | | |
 | 22  | QuiteRSS | APT | | | | |

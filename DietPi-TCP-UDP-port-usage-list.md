@@ -123,6 +123,8 @@ The following list gives the port numbers which are allocated by the software pa
 | 21115 | RustDesk Server | 12 | x | |
 | 21116 | RustDesk Server | 12 | x | x |
 | 21117 | RustDesk Server | 12 | x | |
+| 21118 | RustDesk Server | 12 | x | |
+| 21119 | RustDesk Server | 12 | x | |
 | 25565 | PaperMC | 181 | x | |
 | 25575 | PaperMC | 181 | x | |
 | 30053 | ADS-B Feeder | 141 | x | |

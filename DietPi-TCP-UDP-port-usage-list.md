@@ -18,8 +18,12 @@ The following list gives the port numbers which are allocated by the software pa
 | 80 | Lighttpd | 84 | x | |
 | 80 | HAProxy | 98 | x | |
 | 80 | FuguHub | 161 | x | |
+| 137 | Samba Server | 96 | | x |
+| 138 | Samba Server | 96 | | x |
+| 139 | Samba Server | 96 | x | |
 | 443 | Certbot | 92 | x | |
 | 443 | FuguHub | 161 | x | |
+| 445 | Samba Server | 96 | x | |
 | 631 | CUPS | 187 | x | |
 | 1090 | ADS-B Feeder | 141 | x | |
 | 1091 | ADS-B Feeder | 141 | x | |

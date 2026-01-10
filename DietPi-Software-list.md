@@ -65,7 +65,6 @@
 | 56  | Single File PHP Gallery | zip | latest | https://sye.dk/sfpg/?latest | | |
 | 57  | BaiKal | tarball | master | https://github.com/fruux/Baikal | | |
 | 58  | Tailscale | APT (official) | | | | |
-| 59  | RPi Cam Web Interface | tarball | master | https://github.com/silvanmelchior/RPi_Cam_Web_Interface/ | | 6.3 |
 | 60  | hostapd | APT | | | | |
 | 61  | Tor Hotspot | APT | | | | |
 | 62  | Box86 | Source build | latest | https://api.github.com/repos/ptitSeb/box86/tags | | |

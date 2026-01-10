@@ -25,7 +25,7 @@
 | 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | reinstall | |
 | 10  | Amiberry-Lite | APT (own repo) | latest | https://github.com/BlitterStudio/amiberry-lite/releases | | |
 | 11  | GZDoom | APT (own repo) | latest | https://github.com/ZDoom/gzdoom | | |
-| 12  | RustDesk Server | APT | | https://github.com/rustdesk/rustdesk/releases | | |
+| 12  | RustDesk Server | APT | | https://github.com/rustdesk/rustdesk/releases | reinstall | |
 | 16  | microblog.pub | git | Python: v3.11.13 | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
 | 17  | Git | APT | | | | |
 | 22  | QuiteRSS | APT | | | | |
@@ -182,6 +182,7 @@
 | 173 | LXQt | APT | | | | |
 | 174 | GIMP | APT | | | | |
 | 175 | Xfce4 Power | APT | | | | |
+| 176 | Uptime Kuma | APT | latest | https://github.com/louislam/uptime-kuma/releases | reinstall | |
 | 177 | Forgejo | Binary | latest | https://codeberg.org/api/v1/repos/forgejo/forgejo/releases/latest | reinstall | 9.5 |
 | 178 | Jellyfin | APT (official repo) | | https://repo.jellyfin.org/debian/ | | |
 | 179 | Komga | jar | latest | https://api.github.com/repos/gotson/komga/releases/latest | | |

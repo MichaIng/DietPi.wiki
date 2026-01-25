@@ -53,9 +53,8 @@
 | 44  | Transmission | APT | | | | |
 | 45  | Deluge | APT | | | | 6.22 |
 | 46  | qBittorrent | APT | | | | |
-| 47  | ownCloud | tarball | latest | https://download.owncloud.org/community/ | internal | 6.23 |
-| 48  | Pydio | tarball | latest | https://download.pydio.com/pub/core/ci/ | | 6.23 |
-| 49  | Gogs | tarball (ARMv6: own 7z) | latest | https://github.com/gogits/gogs/releases | | |
+| 47  | ownCloud Infinite Scale | tarball | latest | https://github.com/owncloud/ocis/releases | reinstall | |
+| 49  | Gogs | tarball (ARMv6/7/RISC-V: own 7z) | latest | https://github.com/gogits/gogs/releases | | |
 | 50  | Syncthing | tarball | latest | https://api.github.com/repos/syncthing/syncthing/releases/latest | | 6.27 |
 | 51  | OpenTyrian | Binary (own build) | 2.1 | https://github.com/opentyrian/opentyrian/releases | | |
 | 52  | Cuberite | tarball | latest | | | |

@@ -133,6 +133,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 9091 | Transmission | 44 | x | |
 | 9100 | Prometheus Node Exporter | 99 | x | |
 | 9117 | Jackett | 147 | x | |
+| 9200 | ownCloud | 47 | x | |
 | 9442 | Portainer | 185 | x | |
 | 9443 | Blynk Server | 131 | x | |
 | 9696 | Prowlarr | 151 | x | |

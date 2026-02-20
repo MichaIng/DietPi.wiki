@@ -103,6 +103,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 8088 | InfluxDB (RPC) | 74 | x | |
 | 8089 | Pi-hole | 93 | x | |
 | 8090 | YaCy | 133 | x | |
+| 8091 | WhoDB | 214 | x | |
 | 8096 | Emby | 41 | x | |
 | 8097 | Jellyfin | 178 | x | |
 | 8112 | Deluge | 45 | x | |

@@ -218,3 +218,4 @@
 | 211 | Homebridge| APT (official) | | https://repo.homebridge.io/dists/stable/main/binary-amd64/Packages | | |
 | 212 | Kavita | tarball | latest | https://github.com/Kareadita/Kavita/releases | | |
 | 213 | soju | source build | latest | https://github.com/emersion/soju | reinstall | |
+| 214 | WhoDB | APT (official) |  | https://github.com/clidey/whodb | reinstall | |

@@ -26,6 +26,7 @@
 | 10  | Amiberry-Lite | APT (own repo) | latest | https://github.com/BlitterStudio/amiberry-lite/releases | | |
 | 11  | GZDoom | APT (own repo) | latest | https://github.com/ZDoom/gzdoom | | |
 | 12  | RustDesk Server | APT | | https://github.com/rustdesk/rustdesk/releases | reinstall | |
+| 12  | RustDesk Client (WIP - DietPi v10.2)| APT | | https://github.com/rustdesk/rustdesk/releases | reinstall | |
 | 16  | microblog.pub | git | Python: v3.11.13 | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
 | 17  | Git | APT | | | | |
 | 22  | QuiteRSS | APT | | | | |
@@ -219,3 +220,4 @@
 | 212 | Kavita | tarball | latest | https://github.com/Kareadita/Kavita/releases | | |
 | 213 | soju | source build | latest | https://github.com/emersion/soju | reinstall | |
 | 214 | WhoDB | binary | latest | https://github.com/clidey/whodb | reinstall | |
+| 213 | Immich (WIP - DietPi v10.2)| source build | latest | https://github.com/immich-app/immich | reinstall | |

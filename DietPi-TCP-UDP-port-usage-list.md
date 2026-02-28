@@ -48,6 +48,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 2038 | Ubooquity | 80 | x | |
 | 2039 | Ubooquity | 80 | x | |
 | 2049 | NFS | 109 | x | |
+| 2238 | Immich | 215 | x | |
 | 3000 | Gogs | 49 | x | x |
 | 3000 | Gitea | 165 | x | x |
 | 3000 | Forgejo | 177 | x | x |

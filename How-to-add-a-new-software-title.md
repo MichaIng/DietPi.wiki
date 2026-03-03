@@ -94,3 +94,16 @@ fi
 - Similar to install/config code but runs when software the title has been selected for uninstall.
 - Purge related APT/DEB packages, remove created services, users, files and directories.
 - The `Remove_Service` function is a shortcut for removing any systemd and init.d service given by the first argument. The second argument is an optional username which shall be removed, or `1` if it matches the service name. The 3rd argument is an optional group name to remove, or `1` if it matches the service name.
+
+## Miscellaneous code additions
+Add needed parts in these files:
+- [.github/workflows/dietpi-software.bash](https://github.com/MichaIng/DietPi/blob/dev/.github/workflows/dietpi-software.bash)
+- [.github/workflows/update_urls.bash](https://github.com/MichaIng/DietPi/blob/dev/.github/workflows/update_urls.bash)
+- [.meta/dietpi-survey_report](https://github.com/MichaIng/DietPi/blob/dev/.meta/dietpi-survey_report)
+- [README.md‎](https://github.com/MichaIng/DietPi/blob/dev/README.md)
+- In case of a program installation installing a service: [dietpi/dietpi-services](https://github.com/MichaIng/DietPi/blob/dev/dietpi/dietpi-services)
+
+
+## Documentation
+For every software option, a documentation part in https://dietpi.com/docs is needed.
+Therefore add the "Docs change require" label to the DietPi code Pull Request. Additionally add at least an issue in https://github.com/MichaIng/DietPi-Docs/issues.

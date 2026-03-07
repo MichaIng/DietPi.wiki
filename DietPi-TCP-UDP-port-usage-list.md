@@ -54,6 +54,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 3000 | Forgejo | 177 | x | x |
 | 3001 | Grafana | 77 | x | |
 | 3002 | Uptime Kuma | 176 | x | |
+| 3003 | Immich Machine Learning | 216 | x | |
 | 3306 | MariaDB | 88 | x | |
 | 3389 | XRDP | 29 | x | |
 | 3478 | Nextcloud Talk (Coturn) | 168 | x | x |

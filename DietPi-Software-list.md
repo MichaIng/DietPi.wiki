@@ -220,4 +220,6 @@
 | 212 | Kavita | tarball | latest | https://github.com/Kareadita/Kavita/releases | | |
 | 213 | soju | source build | latest | https://github.com/emersion/soju | reinstall | |
 | 214 | WhoDB | binary | latest | https://github.com/clidey/whodb | reinstall | |
-| 215 | Immich (WIP - DietPi v10.2)| source build | latest | https://github.com/immich-app/immich | reinstall | |
+| 215 | Immich (WIP - DietPi v10.2) | source build | latest | https://github.com/immich-app/immich | reinstall | |
+| 216 | Immich Machine Learning -  (WIP - DietPi v10.2) | source build | latest | https://github.com/immich-app/immich | reinstall | |
+| 217 | UV - (WIP - DietPi v10.2) | tarball | latest | https://github.com/astral-sh/uv | reinstall | |

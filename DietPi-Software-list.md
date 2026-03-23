@@ -25,8 +25,8 @@
 | 9   | Node.js | Installer > tarball | latest | https://github.com/MichaIng/nodejs-linux-installer | reinstall | |
 | 10  | Amiberry-Lite | APT (own repo) | latest | https://github.com/BlitterStudio/amiberry-lite/releases | | |
 | 11  | GZDoom | APT (own repo) | latest | https://github.com/ZDoom/gzdoom | | |
-| 12  | RustDesk Server | APT | | https://github.com/rustdesk/rustdesk/releases | reinstall | |
-| 13  | RustDesk Client (WIP - DietPi v10.2)| APT | | https://github.com/rustdesk/rustdesk/releases | reinstall | |
+| 12  | RustDesk Server | DEB (official) | | https://github.com/rustdesk/rustdesk/releases | reinstall | |
+| 13  | RustDesk Client | DEB (official) | | https://github.com/rustdesk/rustdesk/releases | reinstall | |
 | 16  | microblog.pub | git | Python: v3.11.13 | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
 | 17  | Git | APT | | | | |
 | 22  | QuiteRSS | APT | | | | |
@@ -220,6 +220,6 @@
 | 212 | Kavita | tarball | latest | https://github.com/Kareadita/Kavita/releases | | |
 | 213 | soju | source build | latest | https://github.com/emersion/soju | reinstall | |
 | 214 | WhoDB | binary | latest | https://github.com/clidey/whodb | reinstall | |
-| 215 | Immich (WIP - DietPi v10.2) | source build | latest | https://github.com/immich-app/immich | reinstall | |
-| 216 | Immich Machine Learning -  (WIP - DietPi v10.2) | source build | latest | https://github.com/immich-app/immich | reinstall | |
-| 217 | UV - (WIP - DietPi v10.2) | tarball | latest | https://github.com/astral-sh/uv | reinstall | |
+| 215 | Immich | source build | latest | https://github.com/immich-app/immich | reinstall | |
+| 216 | Immich Machine Learning | source build | latest | https://github.com/immich-app/immich | reinstall | |
+| 217 | UV | tarball | latest | https://github.com/astral-sh/uv | reinstall | |

@@ -29,7 +29,6 @@
 | 13  | RustDesk Client | DEB (official) | | https://github.com/rustdesk/rustdesk/releases | reinstall | |
 | 16  | microblog.pub | git | Python: v3.11.13 | https://git.sr.ht/~tsileo/microblog.pub | `microblog-pub update` | |
 | 17  | Git | APT | | | | |
-| 22  | QuiteRSS | APT | | | | |
 | 23  | LXDE | APT | | | | |
 | 24  | MATE | APT | | | | |
 | 25  | Xfce | APT | | | | |

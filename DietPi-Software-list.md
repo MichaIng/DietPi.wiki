@@ -222,3 +222,4 @@
 | 215 | Immich | source build | latest | https://github.com/immich-app/immich | reinstall | |
 | 216 | Immich Machine Learning | source build | latest | https://github.com/immich-app/immich | reinstall | |
 | 217 | UV | tarball | latest | https://github.com/astral-sh/uv | reinstall | |
+| 218 | Prometheus | tarball | latest | https://api.github.com/repos/prometheus/prometheus/releases/latest | reinstall | |

@@ -133,6 +133,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 9004 | MinIO | 158 | x | |
 | 9040 | Tor Hotspot | 61 | x | |
 | 9051 | Tor Relay | 184 | x | |
+| 9090 | Prometheus | 218 | x | |
 | 9091 | Transmission | 44 | x | |
 | 9100 | Prometheus Node Exporter | 99 | x | |
 | 9117 | Jackett | 147 | x | |

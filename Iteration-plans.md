@@ -1,7 +1,7 @@
 ### July 2026 (version 10.6)
 * [DietPi Code Milestone v10.6](https://github.com/MichaIng/DietPi/milestone/163) - Open & Closed issues Coding
 * [DietPi Docs Milestone v10.6](https://github.com/MichaIng/DietPi-Docs/milestone/53) - Open & Closed issues Documentation
-* [Release plan](https://github.com/MichaIng/DietPi/issues/8104) covering preparation / beta / release / post-release actions
+* [Release plan](https://github.com/MichaIng/DietPi/issues/8191) covering preparation / beta / release / post-release actions
 
 ### June 2026 (version 10.5)
 * [DietPi Code Milestone v10.5](https://github.com/MichaIng/DietPi/milestone/162) - Open & Closed issues Coding

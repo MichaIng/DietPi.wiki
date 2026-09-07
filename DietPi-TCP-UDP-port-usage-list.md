@@ -86,6 +86,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 7400 | frp | 171 | x | |
 | 7500 | frp | 171 | x | |
 | 7575 | VirtualHere | 138 | x | |
+| 7745 | HomeBox | 219 | x | |
 | 7878 | Radarr | 145 | x | |
 | 8000 | Icecast | 135 | x | |
 | 8001 | vaultwarden | 183 | x | |
@@ -144,6 +145,9 @@ The following list gives the port numbers which are allocated by the software pa
 | 9993 | ZeroTier | 201 | x | |
 | 9999 | ADS-B Feeder (first start only) | 141 | x | |
 | 10000 | Webmin | 115 | x | |
+| 10081 | Scrypted | 220 | x | |
+| 10443 | Scrypted | 220 | x | |
+| 11080 | Scrypted | 220 | x | |
 | 19132 | Nukkit | 164 | | x |
 | 19999 | Netdata | 65 | x | |
 | 21115 | RustDesk Server | 12 | x | |

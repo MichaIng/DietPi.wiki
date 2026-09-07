@@ -223,3 +223,5 @@
 | 216 | Immich Machine Learning | source build | latest | https://github.com/immich-app/immich | reinstall | |
 | 217 | UV | tarball | latest | https://github.com/astral-sh/uv | reinstall | |
 | 218 | Prometheus | tarball | latest | https://api.github.com/repos/prometheus/prometheus/releases/latest | reinstall | |
+| 219 | HomeBox | tarball | latest | https://api.github.com/repos/sysadminsmedia/homebox/releases/latest | reinstall | |
+| 220 | Scrypted | NPM | latest | https://api.github.com/repos/koush/scrypted/releases/latest | reinstall | |

@@ -27,7 +27,6 @@ The following list gives the port numbers which are allocated by the software pa
 | 443 | Tor Relay (ORPort) | 184 | x | |
 | 445 | Samba Server | 96 | x | |
 | 631 | CUPS | 187 | x | |
-| 7745 | HomeBox | x | |
 | 1090 | ADS-B Feeder | 141 | x | |
 | 1091 | ADS-B Feeder | 141 | x | |
 | 1092 | ADS-B Feeder | 141 | x | |

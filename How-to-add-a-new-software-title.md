@@ -4,17 +4,22 @@
 #### Related function: `Software_Arrays_Init()`
 #### Example:
 ```sh
-software_id=23
+software_id='lxde'
 aSOFTWARE_NAME[$software_id]='LXDE'
 aSOFTWARE_DESC[$software_id]='ultra lightweight desktop'
 aSOFTWARE_CATX[$software_id]=0
 aSOFTWARE_DOCS[$software_id]='https://dietpi.com/docs/software/desktop/#lxde'
-aSOFTWARE_DEPS[$software_id]='5 6 browser'
+aSOFTWARE_DEPS[$software_id]='alsa x11 browser'
 ```
 
 #### software_id
-Choose a free unique software ID. On a current DietPi system run `dietpi-software free` to list currently unused IDs.
-Run `dietpi-software list` to list all software titles with their ID.
+The software ID is the software name in lower case, with all dashes, dots, underscores, spaces and other special characters removed, e.g. "Node-RED" becomes `nodered`, and "LXDE" becomes `lxde`. It must be unique, so check that no existing software title resolves to the same ID: Run `dietpi-software list` to list all software titles with their ID.
+New software titles do not get a numeric ID, and the legacy mapping `aSOFTWARE_ID_LEGACY` does not need to be extended. It only exists to keep the numeric IDs of existing software titles working.
+If a shorter ID is preferable, e.g. `lms` instead of `lyrionmusicserver` for "Lyrion Music Server", add an alias for the full name right below it, so that the full name is still accepted as input:
+```sh
+software_id='lms'
+aSOFTWARE_ALIAS[lyrionmusicserver]=$software_id
+```
 
 #### aSOFTWARE_NAME[$software_id]
 Add the name to be displayed in the DietPi-Software install menu.
@@ -31,9 +36,9 @@ It can be added via our DietPi-Docs repository: https://github.com/MichaIng/Diet
 Include the full URL that points to the documentation, including the header anchor (e.g. `#lxde`).
 
 #### aSOFTWARE_DEPS[$software_id]
-Add software titles that need to be installed as dependency, as space-separated list of software IDs. This example will install ALSA (ID: 5), X.Org X server (ID: 6), and offers users a choice for installing a web browser, as usual dependencies for any desktop:
+Add software titles that need to be installed as dependency, as space-separated list of software IDs (names). This example will install ALSA (ID: `alsa`), X.Org X server (ID: `x11`), and offers users a choice for installing a web browser, as usual dependencies for any desktop:
 ```sh
-aSOFTWARE_DEPS[$software_id]='5 6 browser'
+aSOFTWARE_DEPS[$software_id]='alsa x11 browser'
 ```
 
 #### aSOFTWARE_INTERACTIVE[$software_id]=1
@@ -56,7 +61,7 @@ E.g. to disable the install option for all non-RPi (0-9 are reserved for RPi):
 #### Related functions: `Install_Software()`
 #### Example:
 ```sh
-if To_Install 41 emby-server # Emby Server
+if To_Install emby emby-server
 then
 	case $G_HW_ARCH in
 		2) local arch='armhf';;
@@ -64,8 +69,8 @@ then
 		*) local arch='amd64';;
 	esac
 
-	local fallback_url="https://github.com/MediaBrowser/Emby.Releases/releases/download/4.7.10.0/emby-server-deb_4.7.10.0_$arch.deb"
-	Download_Install "$(curl -sSfL 'https://api.github.com/repos/MediaBrowser/Emby.Releases/releases/latest' | mawk -F\" "/\"browser_download_url\": .*\/emby-server-deb_[^\"\/]*_$arch\.deb\"/{print \$4}")"
+	local fallback_url="https://github.com/MediaBrowser/Emby.Releases/releases/download/4.10.2.0/emby-server-deb_4.10.2.0_$arch.deb"
+	Download_Install "$(curl -sSfL 'https://api.github.com/repos/MediaBrowser/Emby.Releases/releases/latest' | grep -Po "\"browser_download_url\": *\"\K[^\"]*\/emby-server-deb_[^\"\/]*_$arch\.deb(?=\")")"
 	G_EXEC systemctl stop emby-server
 
 	# User: The DEB package install overrides this, hence the method needs to be changed when using an APT repository!
@@ -74,7 +79,7 @@ then
 	Download_Test_Media
 fi
 ```
-- The first argument passed to `To_Install` needs to match the `software_id` chosen above.
+- The first argument passed to `To_Install` needs to match the software ID (`software_id`) chosen above.
 - The second argument is optional and the software's service name. This is used to unmask the service before starting the installation and to enable it after all installs have finished. These are often only failsafe steps since usually the service is not masked and enabled automatically when installed via DEB package.
 - `G_CHECK_URL "$INSTALL_URL_ADDRESS"` can be used to check if the URL is actually available.
 - `Download_Install "<URL>"` includes the URL check, downloads the resource and automatically installs DEB packages or extracts archives, based on file type.
@@ -85,7 +90,7 @@ fi
 #### Related function: `Uninstall_Software()`
 #### Example:
 ```sh
-if To_Uninstall 52 # Cuberite
+if To_Uninstall cuberite
 then
 	Remove_Service cuberite 1 1 # removes the "cuberite.service" ($1), a user ($2) and a group ($3) with the same name
 	[[ -d '/mnt/dietpi_userdata/cuberite' ]] && G_EXEC rm -R /mnt/dietpi_userdata/cuberite

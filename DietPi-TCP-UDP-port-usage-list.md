@@ -55,10 +55,12 @@ The following list gives the port numbers which are allocated by the software pa
 | 3001 | Grafana | `grafana` | x | |
 | 3002 | Uptime Kuma | `uptimekuma` | x | |
 | 3003 | Immich Machine Learning | `immichml` | x | |
+| 3004 | Yovomi | `yuvomi` | x | |
 | 3306 | MariaDB | `mariadb` | x | |
 | 3389 | XRDP | `xrdp` | x | |
 | 3478 | Nextcloud Talk (Coturn) | `nextcloudtalk` | x | x |
 | 4000 | NoMachine | `nomachine` | x | |
+| 4002 | SolidPing | 'solidping' | x | |
 | 4533 | Navidrome | `navidrome` | x | |
 | 5000 | Shairport Sync | `shairportsync` | x | |
 | 5001 | OctoPrint | `octoprint` | x | |
@@ -93,6 +95,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 8002 | WebIOPi | `webiopi` | x | |
 | 8003 | Koel | `koel` | x | |
 | 8008 | Synapse | `synapse` | x | |
+| 8010 | Paperless-ngx | `paperlessngx` | x | |
 | 8080 | SABnzbd | `sabnzbd` | x | |
 | 8080 | Airsonic-Advanced | `airsonic` | x | |
 | 8080 | Tomcat | -- | x | |
@@ -136,7 +139,7 @@ The following list gives the port numbers which are allocated by the software pa
 | 9051 | Tor Relay | `torrelay` | x | |
 | 9090 | Prometheus | `prometheus` | x | |
 | 9091 | Transmission | `transmission` | x | |
-| 9100 | Prometheus Node Exporter | `prometheusnodeexporter` | x | |
+| 9100 | Prometheus Node Exporter | `prometheusexporter` | x | |
 | 9117 | Jackett | `jackett` | x | |
 | 9200 | ownCloud Infinite Scale | `ocis` | x | |
 | 9442 | Portainer | `portainer` | x | |

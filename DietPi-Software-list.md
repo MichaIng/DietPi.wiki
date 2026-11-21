@@ -91,7 +91,7 @@
 | `apache` | 83 | Apache | APT | | | | |
 | `lighttpd` | 84 | Lighttpd | APT | | | | |
 | `nginx` | 85 | Nginx | APT | | | | |
-| `roonextensionmanager` | 86 | Roon Extension Manager | Installer | | | | |
+| `roonextmanager` | 86 | Roon Extension Manager | Installer | | | | |
 | `sqlite` | 87 | SQLite | APT | | | | |
 | `mariadb` | 88 | MariaDB | APT | | | | |
 | `php` | 89 | PHP | APT | | | | 6.23 |
@@ -104,7 +104,7 @@
 | `sambaserver` | 96 | Samba Server | APT | | | | 6.20 |
 | `openvpn` | 97 | OpenVPN | APT | | | | |
 | `haproxy` | 98 | HAProxy | APT (own repo) | latest 3.x | https://www.haproxy.org/download/ | | 10.8 |
-| `prometheusnodeexporter` | 99 | Prometheus Node Exporter | tarball | latest | https://api.github.com/repos/prometheus/node_exporter/releases/latest | | |
+| `prometheusexporter` | 99 | Prometheus Node Exporter | tarball | latest | https://api.github.com/repos/prometheus/node_exporter/releases/latest | | |
 | `pijuice` | 100 | PiJuice | APT | | | | |
 | `logrotate` | 101 | Logrotate | APT | | | | |
 | `rsyslog` | 102 | Rsyslog | APT | | | | |

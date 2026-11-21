@@ -219,10 +219,14 @@
 | `homebridge` | 211 | Homebridge | APT (official) | | https://repo.homebridge.io/dists/stable/main/binary-amd64/Packages | | |
 | `kavita` | 212 | Kavita | tarball | latest | https://github.com/Kareadita/Kavita/releases | | |
 | `soju` | 213 | soju | source build | latest | https://github.com/emersion/soju | reinstall | |
-| `whodb` | 214 | WhoDB | binary | latest | https://github.com/clidey/whodb | reinstall | |
+| `whodb` | 214 | WhoDB | binary | latest | https://github.com/clidey/whodb/releases | reinstall | |
 | `immich` | 215 | Immich | source build | latest | https://github.com/immich-app/immich | reinstall | |
 | `immichml` | 216 | Immich Machine Learning | source build | latest | https://github.com/immich-app/immich | reinstall | |
 | `uv` | 217 | uv | tarball | latest | https://github.com/astral-sh/uv | reinstall | |
 | `prometheus` | 218 | Prometheus | tarball | latest | https://api.github.com/repos/prometheus/prometheus/releases/latest | reinstall | |
 | `homebox` | 219 | HomeBox | tarball | latest | https://api.github.com/repos/sysadminsmedia/homebox/releases/latest | reinstall | |
 | `scrypted` | 220 | Scrypted | NPM | latest | https://api.github.com/repos/koush/scrypted/releases/latest | reinstall | |
+| `paperlessngx` | - | Paperpess-ngx | pip | latest | https://github.com/paperless-ngx/paperless-ngx/releases | reinstall | |
+| `yuvomi` | - | Yuvomi | tarball | latest | https://github.com/ulsklyc/yuvomi/releases | reinstall | |
+| `solidping` | - | SolidPing | binary | latest | https://github.com/fclairamb/solidping/releases | reinstall | |
+| `podman` | - | Podman | APT | | | `apt upgrade` | |
